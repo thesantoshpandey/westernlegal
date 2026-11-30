@@ -9,7 +9,7 @@ Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. 
 - الإتمام عن طريقنا، إيجار سنوي حتى £30,000 | £395 | تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £1,845). نسخ التوقيع، وجمع التوقيعات كتابةً، وتأريخ عقد الإيجار، وتأكيد الإتمام. وإذا كان العقد مستثنى من حماية بقاء المستأجر (security of tenure)، يشمل ذلك إشعار التحذير وإقرار المستأجر.
 - الإتمام عن طريقنا، إيجار سنوي من £30,001 إلى £60,000 | £650 | تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £2,100). النطاق نفسه.
 - الإتمام عن طريقنا، إيجار سنوي يزيد على £60,000 | £1,000 | تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £2,450). النطاق نفسه، بما في ذلك تنسيق عدة مستندات أو أطراف عند الإتمام.
-- إذن التنازل أو التأجير من الباطن أو التعديل | ابتداءً من £850 | المشورة والتفاوض على شروط الموافقة مع المالك أو المستأجر حتى الصيغة المتفق عليها؛ وحين يكون الإذن صكاً يعده محامٍ مرخّص نكلّفه.
+- إذن التنازل أو التأجير من الباطن أو التعديل | ابتداءً من £850 | المشورة والتفاوض على شروط الموافقة مع المالك أو المستأجر حتى الصيغة المتفق عليها؛ وحين يكون الإذن صكاً يعده محامٍ مرخّص نكلّفه. ويُضاف الإتمام عن طريقنا بحسب شريحة الإيجار السنوي: £395 حتى £30,000، و£650 من £30,001 إلى £60,000، و£1,000 لما يزيد على £60,000. وحيث لا يوجد إيجار سوقي (rack rent)، يكون الإتمام £650، أو £1,000 عند الحاجة إلى موافقة جهة الإقراض أو مشاركة أكثر من طرفين.
 - تقييم إشعار المادة 25 (قانون المالك والمستأجر لسنة 1954) | £495 | قراءة الإشعار والعقد، والتحقق من صحة الإشعار، وتحديد تاريخ الإنهاء والموعد النهائي أمام المحكمة، ورأي مكتوب في خياراتكم.
 - التجديد والإصلاحات المستحقة عند انتهاء الإيجار والإنهاء بسبب الإخلال | ابتداءً من £850 | الجانب النزاعي من عقود الإيجار التجارية، يُسعَّر لكل حالة.
 - اتفاقية المساهمين أو المشروع المشترك | ابتداءً من £1,650 | أحكام السيطرة والتخارج والجمود ونقل الأسهم.
@@ -62,7 +62,7 @@ Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. 
 - Completion handled by us, annual rent up to £30,000 | £395 | Added to the agreed form fee (£1,845 in total). Signing versions, signatures collected in writing, lease dated and completion confirmed. Where the lease is contracted out of security of tenure, the warning notice and the tenant's declaration are included.
 - Completion handled by us, annual rent £30,001 to £60,000 | £650 | Added to the agreed form fee (£2,100 in total). Same scope as above.
 - Completion handled by us, annual rent over £60,000 | £1,000 | Added to the agreed form fee (£2,450 in total). Same scope as above, including coordinating several documents or parties at completion.
-- Variation or surrender, advised and negotiated | from £850 | The commercial terms advised and negotiated to agreed form; the deed itself is prepared by an instructed authorised solicitor.
+- Variation or surrender, advised and negotiated | from £850 | The commercial terms advised and negotiated to agreed form; the deed itself is prepared by an instructed authorised solicitor. Completion handled by us is added by annual rent band: £395 up to £30,000, £650 for £30,001 to £60,000, £1,000 over £60,000. Where there is no rack rent, completion is £650, or £1,000 where a lender's consent or more than two parties are involved.
 
 ## Commercial Lease Solicitor  (/commercial-lease-solicitor)
 - Lease review & risk report (tenant or landlord) | from £750 | Full markup of the draft lease plus a plain-English report on repair, rent review, break, alienation and guarantee risk, with recommended amendments.
@@ -70,8 +70,8 @@ Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. 
 - Completion handled by us, annual rent up to £30,000 | £395 | Added to the agreed form fee (£1,845 in total). Signing versions, signatures collected in writing, lease dated and completion confirmed. Where the lease is contracted out of security of tenure, the warning notice and the tenant's declaration are included.
 - Completion handled by us, annual rent £30,001 to £60,000 | £650 | Added to the agreed form fee (£2,100 in total). Same scope as above.
 - Completion handled by us, annual rent over £60,000 | £1,000 | Added to the agreed form fee (£2,450 in total). Same scope as above, including coordinating several documents or parties at completion.
-- Licence to assign, underlet or alter, advised and negotiated | from £850 | Consent terms advised and negotiated with the landlord or tenant to agreed form; where the licence is a deed, an instructed authorised solicitor prepares it.
-- Variation or surrender, advised and negotiated | from £850 | The commercial terms advised and negotiated to agreed form; the deed itself is prepared by an instructed authorised solicitor.
+- Licence to assign, underlet or alter, advised and negotiated | from £850 | Consent terms advised and negotiated with the landlord or tenant to agreed form; where the licence is a deed, an instructed authorised solicitor prepares it. Completion handled by us is added by annual rent band: £395 up to £30,000, £650 for £30,001 to £60,000, £1,000 over £60,000. Where there is no rack rent, completion is £650, or £1,000 where a lender's consent or more than two parties are involved.
+- Variation or surrender, advised and negotiated | from £850 | The commercial terms advised and negotiated to agreed form; the deed itself is prepared by an instructed authorised solicitor. Completion handled by us is added by annual rent band: £395 up to £30,000, £650 for £30,001 to £60,000, £1,000 over £60,000. Where there is no rack rent, completion is £650, or £1,000 where a lender's consent or more than two parties are involved.
 - Licence to occupy, drafted or reviewed | from £550 | Short term occupation without granting a tenancy: exclusivity, termination, and the drafting that keeps it a licence rather than a lease by accident.
 - Heads of terms, drafted or reviewed | from £450 | Get the commercial deal right before the lease is drafted; the cheapest point to win every later argument.
 - Section 25 notice assessment | £495 | Notice and lease read, 1954 Act and validity checked, termination date and court deadline identified, written view on your options.
@@ -317,7 +317,7 @@ Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. 
 - Negotiation and settlement correspondence | from £495 | The exchange run to a documented conclusion, with the payment terms and releases drafted so the deal holds.
 
 ## Licence to Assign, Alter or Underlet  (/licence-to-assign-alter-underlet)
-- Licence to assign, underlet or alter, advised and negotiated | from £850 | Consent terms advised and negotiated with the landlord or tenant to agreed form; where the licence is a deed, an instructed authorised solicitor prepares it.
+- Licence to assign, underlet or alter, advised and negotiated | from £850 | Consent terms advised and negotiated with the landlord or tenant to agreed form; where the licence is a deed, an instructed authorised solicitor prepares it. Completion handled by us is added by annual rent band: £395 up to £30,000, £650 for £30,001 to £60,000, £1,000 over £60,000. Where there is no rack rent, completion is £650, or £1,000 where a lender's consent or more than two parties are involved.
 - Licence to occupy, drafted or reviewed | from £550 | Short term occupation without granting a tenancy: exclusivity, termination, and the drafting that keeps it a licence rather than a lease by accident.
 
 ## Netherlands  (/netherlands)
