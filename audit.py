@@ -111,6 +111,8 @@ for f in [x for x in glob.glob('*.html') if x not in LEGAL]:
     s=txt(f)
     sched=set(re.findall(r'£[\d,]+',' '.join(re.findall(r'<td class="fee"><b>(.*?)</b></td>',s))))
     if not sched: continue
+    # figures printed in a priced row itself (rent bands, totals in the scope column, 30 Nov 2026) count as in the schedule
+    sched|=set(x.rstrip(',') for x in re.findall(r'£[\d,]+',' '.join(re.findall(r'<tr>(?:(?!</tr>).)*<td class="fee">(?:(?!</tr>).)*</tr>',s,re.S))))
     body=re.sub(r'<table.*?</table>','',s,flags=re.S)
     for a in set(re.findall(r'£[\d,]+(?=[^0-9])',body)):
         if a.rstrip(',') not in sched|GLOBAL|KEEP:

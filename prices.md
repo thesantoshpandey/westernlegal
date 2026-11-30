@@ -1,12 +1,14 @@
 # Western Legal master price list
-Generated 2026-11-30 from the live schedules. 399 rows across 66 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
 - مراجعة عقد الإيجار وتقرير المخاطر (للمالك أو المستأجر) | ابتداءً من £750 | تعليقات كاملة على مسودة العقد وتقرير بلغة واضحة عن الإصلاح ومراجعة الأجرة وحق الإنهاء والتنازل والضمانات، مع التعديلات المقترحة.
 - الشروط الأولية للاتفاق (Heads of terms)، صياغة أو مراجعة | ابتداءً من £450 | ضبط الصفقة التجارية قبل صياغة العقد، وهي أقل المراحل تكلفةً لكسب كل خلاف لاحق.
 - عقد إيجار جديد أو تجديد حتى الصيغة المتفق عليها | ابتداءً من £1,450 | من الشروط الأولية إلى الصيغة النهائية المتفق عليها: المشورة والتفاوض مع الطرف الآخر، مع تكليف محامٍ مرخّص بإعداد الصك والتعامل مع السجل العقاري حيث يتطلب القانون ذلك.
-- التفاوض حتى الإتمام | ابتداءً من £2,450 | إدارة الصفقة كاملة: التفاوض والصيغة المتفق عليها والإتمام، بالتنسيق مع المحامي المرخّص الذي يعد الصك ويتولى التسجيل.
+- الإتمام عن طريقنا، إيجار سنوي حتى £30,000 | £395 | تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £1,845). نسخ التوقيع، وجمع التوقيعات كتابةً، وتأريخ عقد الإيجار، وتأكيد الإتمام. وإذا كان العقد مستثنى من حماية بقاء المستأجر (security of tenure)، يشمل ذلك إشعار التحذير وإقرار المستأجر.
+- الإتمام عن طريقنا، إيجار سنوي من £30,001 إلى £60,000 | £650 | تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £2,100). النطاق نفسه.
+- الإتمام عن طريقنا، إيجار سنوي يزيد على £60,000 | £1,000 | تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £2,450). النطاق نفسه، بما في ذلك تنسيق عدة مستندات أو أطراف عند الإتمام.
 - إذن التنازل أو التأجير من الباطن أو التعديل | ابتداءً من £850 | المشورة والتفاوض على شروط الموافقة مع المالك أو المستأجر حتى الصيغة المتفق عليها؛ وحين يكون الإذن صكاً يعده محامٍ مرخّص نكلّفه.
 - تقييم إشعار المادة 25 (قانون المالك والمستأجر لسنة 1954) | £495 | قراءة الإشعار والعقد، والتحقق من صحة الإشعار، وتحديد تاريخ الإنهاء والموعد النهائي أمام المحكمة، ورأي مكتوب في خياراتكم.
 - التجديد والإصلاحات المستحقة عند انتهاء الإيجار والإنهاء بسبب الإخلال | ابتداءً من £850 | الجانب النزاعي من عقود الإيجار التجارية، يُسعَّر لكل حالة.
@@ -57,12 +59,17 @@ Generated 2026-11-30 from the live schedules. 399 rows across 66 pages. No VAT. 
 ## Commercial Lease Renewal Solicitor  (/commercial-lease-renewal)
 - Section 25 notice assessment | £495 | Notice and lease read, 1954 Act and validity checked, termination date and court deadline identified, written view on your options.
 - New lease or renewal, settled to agreed form | from £1,450 | Heads of terms to agreed final form: terms advised and negotiated with the other side, with an authorised solicitor instructed to prepare the deed and deal with Land Registry where the law requires.
+- Completion handled by us, annual rent up to £30,000 | £395 | Added to the agreed form fee (£1,845 in total). Signing versions, signatures collected in writing, lease dated and completion confirmed. Where the lease is contracted out of security of tenure, the warning notice and the tenant's declaration are included.
+- Completion handled by us, annual rent £30,001 to £60,000 | £650 | Added to the agreed form fee (£2,100 in total). Same scope as above.
+- Completion handled by us, annual rent over £60,000 | £1,000 | Added to the agreed form fee (£2,450 in total). Same scope as above, including coordinating several documents or parties at completion.
 - Variation or surrender, advised and negotiated | from £850 | The commercial terms advised and negotiated to agreed form; the deed itself is prepared by an instructed authorised solicitor.
 
 ## Commercial Lease Solicitor  (/commercial-lease-solicitor)
 - Lease review & risk report (tenant or landlord) | from £750 | Full markup of the draft lease plus a plain-English report on repair, rent review, break, alienation and guarantee risk, with recommended amendments.
 - New lease or renewal, settled to agreed form | from £1,450 | Heads of terms to agreed final form: terms advised and negotiated with the other side, with an authorised solicitor instructed to prepare the deed and deal with Land Registry where the law requires.
-- Negotiated through to completion | from £2,450 | The whole transaction managed: negotiation, agreed form, and completion coordinated with the instructed authorised solicitor who prepares the deed and handles registration.
+- Completion handled by us, annual rent up to £30,000 | £395 | Added to the agreed form fee (£1,845 in total). Signing versions, signatures collected in writing, lease dated and completion confirmed. Where the lease is contracted out of security of tenure, the warning notice and the tenant's declaration are included.
+- Completion handled by us, annual rent £30,001 to £60,000 | £650 | Added to the agreed form fee (£2,100 in total). Same scope as above.
+- Completion handled by us, annual rent over £60,000 | £1,000 | Added to the agreed form fee (£2,450 in total). Same scope as above, including coordinating several documents or parties at completion.
 - Licence to assign, underlet or alter, advised and negotiated | from £850 | Consent terms advised and negotiated with the landlord or tenant to agreed form; where the licence is a deed, an instructed authorised solicitor prepares it.
 - Variation or surrender, advised and negotiated | from £850 | The commercial terms advised and negotiated to agreed form; the deed itself is prepared by an instructed authorised solicitor.
 - Licence to occupy, drafted or reviewed | from £550 | Short term occupation without granting a tenancy: exclusivity, termination, and the drafting that keeps it a licence rather than a lease by accident.
@@ -233,7 +240,9 @@ Generated 2026-11-30 from the live schedules. 399 rows across 66 pages. No VAT. 
 ## Heads of Terms Solicitor  (/heads-of-terms-commercial-lease)
 - Heads of terms, drafted or reviewed | from £450 | Get the commercial deal right before the lease is drafted; the cheapest point to win every later argument.
 - New lease or renewal, settled to agreed form | from £1,450 | Heads of terms to agreed final form: terms advised and negotiated with the other side, with an authorised solicitor instructed to prepare the deed and deal with Land Registry where the law requires.
-- Negotiated through to completion | from £2,450 | The whole transaction managed: negotiation, agreed form, and completion coordinated with the instructed authorised solicitor who prepares the deed and handles registration.
+- Completion handled by us, annual rent up to £30,000 | £395 | Added to the agreed form fee (£1,845 in total). Signing versions, signatures collected in writing, lease dated and completion confirmed. Where the lease is contracted out of security of tenure, the warning notice and the tenant's declaration are included.
+- Completion handled by us, annual rent £30,001 to £60,000 | £650 | Added to the agreed form fee (£2,100 in total). Same scope as above.
+- Completion handled by us, annual rent over £60,000 | £1,000 | Added to the agreed form fee (£2,450 in total). Same scope as above, including coordinating several documents or parties at completion.
 
 ## GMC, NMC, GDC & HCPC Defence Solicitor  (/healthcare-regulatory-defence)
 - Initial response to the regulator | from £2,500 | The first letter is the most important document in the case: your account framed properly, insight demonstrated, escalation headed off where possible.

@@ -7,7 +7,7 @@
   "Instant pay exists for UK trade mark filing only (one, two or three classes). Everything else is quote first.",
   "If a figure is not in this file it is not a Western Legal price."
  ],
- "count": 399,
+ "count": 408,
  "rows": [
   {
    "page": "/ar",
@@ -33,9 +33,23 @@
   {
    "page": "/ar",
    "page_title": "محامٍ في إنجلترا وويلز لعملاء الخليج",
-   "product": "التفاوض حتى الإتمام",
-   "scope": "إدارة الصفقة كاملة: التفاوض والصيغة المتفق عليها والإتمام، بالتنسيق مع المحامي المرخّص الذي يعد الصك ويتولى التسجيل.",
-   "fee": "ابتداءً من £2,450"
+   "product": "الإتمام عن طريقنا، إيجار سنوي حتى £30,000",
+   "scope": "تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £1,845). نسخ التوقيع، وجمع التوقيعات كتابةً، وتأريخ عقد الإيجار، وتأكيد الإتمام. وإذا كان العقد مستثنى من حماية بقاء المستأجر (security of tenure)، يشمل ذلك إشعار التحذير وإقرار المستأجر.",
+   "fee": "£395"
+  },
+  {
+   "page": "/ar",
+   "page_title": "محامٍ في إنجلترا وويلز لعملاء الخليج",
+   "product": "الإتمام عن طريقنا، إيجار سنوي من £30,001 إلى £60,000",
+   "scope": "تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £2,100). النطاق نفسه.",
+   "fee": "£650"
+  },
+  {
+   "page": "/ar",
+   "page_title": "محامٍ في إنجلترا وويلز لعملاء الخليج",
+   "product": "الإتمام عن طريقنا، إيجار سنوي يزيد على £60,000",
+   "scope": "تُضاف إلى أتعاب الصيغة المتفق عليها (المجموع £2,450). النطاق نفسه، بما في ذلك تنسيق عدة مستندات أو أطراف عند الإتمام.",
+   "fee": "£1,000"
   },
   {
    "page": "/ar",
@@ -320,6 +334,27 @@
   {
    "page": "/commercial-lease-renewal",
    "page_title": "Commercial Lease Renewal Solicitor",
+   "product": "Completion handled by us, annual rent up to £30,000",
+   "scope": "Added to the agreed form fee (£1,845 in total). Signing versions, signatures collected in writing, lease dated and completion confirmed. Where the lease is contracted out of security of tenure, the warning notice and the tenant's declaration are included.",
+   "fee": "£395"
+  },
+  {
+   "page": "/commercial-lease-renewal",
+   "page_title": "Commercial Lease Renewal Solicitor",
+   "product": "Completion handled by us, annual rent £30,001 to £60,000",
+   "scope": "Added to the agreed form fee (£2,100 in total). Same scope as above.",
+   "fee": "£650"
+  },
+  {
+   "page": "/commercial-lease-renewal",
+   "page_title": "Commercial Lease Renewal Solicitor",
+   "product": "Completion handled by us, annual rent over £60,000",
+   "scope": "Added to the agreed form fee (£2,450 in total). Same scope as above, including coordinating several documents or parties at completion.",
+   "fee": "£1,000"
+  },
+  {
+   "page": "/commercial-lease-renewal",
+   "page_title": "Commercial Lease Renewal Solicitor",
    "product": "Variation or surrender, advised and negotiated",
    "scope": "The commercial terms advised and negotiated to agreed form; the deed itself is prepared by an instructed authorised solicitor.",
    "fee": "from £850"
@@ -341,9 +376,23 @@
   {
    "page": "/commercial-lease-solicitor",
    "page_title": "Commercial Lease Solicitor",
-   "product": "Negotiated through to completion",
-   "scope": "The whole transaction managed: negotiation, agreed form, and completion coordinated with the instructed authorised solicitor who prepares the deed and handles registration.",
-   "fee": "from £2,450"
+   "product": "Completion handled by us, annual rent up to £30,000",
+   "scope": "Added to the agreed form fee (£1,845 in total). Signing versions, signatures collected in writing, lease dated and completion confirmed. Where the lease is contracted out of security of tenure, the warning notice and the tenant's declaration are included.",
+   "fee": "£395"
+  },
+  {
+   "page": "/commercial-lease-solicitor",
+   "page_title": "Commercial Lease Solicitor",
+   "product": "Completion handled by us, annual rent £30,001 to £60,000",
+   "scope": "Added to the agreed form fee (£2,100 in total). Same scope as above.",
+   "fee": "£650"
+  },
+  {
+   "page": "/commercial-lease-solicitor",
+   "page_title": "Commercial Lease Solicitor",
+   "product": "Completion handled by us, annual rent over £60,000",
+   "scope": "Added to the agreed form fee (£2,450 in total). Same scope as above, including coordinating several documents or parties at completion.",
+   "fee": "£1,000"
   },
   {
    "page": "/commercial-lease-solicitor",
@@ -1244,9 +1293,23 @@
   {
    "page": "/heads-of-terms-commercial-lease",
    "page_title": "Heads of Terms Solicitor",
-   "product": "Negotiated through to completion",
-   "scope": "The whole transaction managed: negotiation, agreed form, and completion coordinated with the instructed authorised solicitor who prepares the deed and handles registration.",
-   "fee": "from £2,450"
+   "product": "Completion handled by us, annual rent up to £30,000",
+   "scope": "Added to the agreed form fee (£1,845 in total). Signing versions, signatures collected in writing, lease dated and completion confirmed. Where the lease is contracted out of security of tenure, the warning notice and the tenant's declaration are included.",
+   "fee": "£395"
+  },
+  {
+   "page": "/heads-of-terms-commercial-lease",
+   "page_title": "Heads of Terms Solicitor",
+   "product": "Completion handled by us, annual rent £30,001 to £60,000",
+   "scope": "Added to the agreed form fee (£2,100 in total). Same scope as above.",
+   "fee": "£650"
+  },
+  {
+   "page": "/heads-of-terms-commercial-lease",
+   "page_title": "Heads of Terms Solicitor",
+   "product": "Completion handled by us, annual rent over £60,000",
+   "scope": "Added to the agreed form fee (£2,450 in total). Same scope as above, including coordinating several documents or parties at completion.",
+   "fee": "£1,000"
   },
   {
    "page": "/healthcare-regulatory-defence",
