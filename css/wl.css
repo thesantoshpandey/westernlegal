@@ -1253,3 +1253,7 @@ form.lead #f-has option{color:#13294B;background:#fff}
   .hero .wrap>div,.hero .wrap>div>*,.qq,.qqform{min-width:0;max-width:100%}
   p,li,td,dd{overflow-wrap:break-word}  /* long email addresses (complaints page, iPhone SE) */
 }
+
+/* home page register item (30 Nov 2026): one verify button instead of a paragraph */
+.proof.proof4 a.vbtn{display:table;margin-top:10px;padding:5px 12px;border:1px solid var(--tape);color:var(--tape);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.04em;border-radius:2px}
+.proof.proof4 a.vbtn:hover{background:var(--tape);color:#0E2145}

@@ -14,8 +14,8 @@ BODY_OPEN = SHELL[SHELL.find('<body'):HEADER_START]
 
 TP = ('<p class="tpline" style="order:2;margin:10px 0 0;font-size:14px;font-weight:600;letter-spacing:.01em">'
       '<a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener" '
-      'style="color:#E8B54A;text-decoration:none"><span aria-hidden="true">★★★★★</span> '
-      'Rated 5 stars on Trustpilot by every client who has reviewed us</a></p>')
+      'style="color:#E8B54A;text-decoration:none">'
+      'Rated <span role="img" aria-label="5 stars">★★★★★</span> consistently on Trustpilot</a></p>')
 
 STAMP = SHELL[SHELL.find('<svg class="stamp"'):SHELL.find('</svg>', SHELL.find('<svg class="stamp"')) + 6]
 CONTACT = SHELL[SHELL.find('<section id="contact"'):FOOTER_START]
