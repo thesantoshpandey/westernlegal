@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "source": "https://westernlegal.co.uk schedules",
  "rules": [
   "Quote only what appears here, at the fee shown. 'from' means the base tier; anything beyond the stated scope is quoted in writing before work.",
@@ -7,7 +7,7 @@
   "Instant pay exists for UK trade mark filing only (one, two or three classes). Everything else is quote first.",
   "If a figure is not in this file it is not a Western Legal price."
  ],
- "count": 408,
+ "count": 427,
  "rows": [
   {
    "page": "/ar",
@@ -2090,52 +2090,94 @@
   },
   {
    "page": "/schweiz",
-   "page_title": "UK Marke und englisches Recht für Schweizer Firmen",
-   "product": "Britische Marke, eine Klasse",
-   "scope": "Anmeldung beim UKIPO innerhalb von 48 Stunden nach Beauftragung, mit britischer Zustelladresse",
-   "fee": "ab CHF 850"
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Aktionärbindungsvertrag",
+   "scope": "Unter den Aktionären einer AG oder den Gesellschaftern einer GmbH: Stimmbindung, Vorkaufsrechte, Mitverkaufsrecht und Mitnahmepflicht (Tag along, Drag along), Pattsituationen, Bewertung beim Ausstieg.",
+   "fee": "ab £1,650"
   },
   {
    "page": "/schweiz",
-   "page_title": "UK Marke und englisches Recht für Schweizer Firmen",
-   "product": "Jede weitere Klasse",
-   "scope": "Bei der Anmeldung hinzugefügt",
-   "fee": "CHF 375"
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Beschlüsse und Protokolle",
+   "scope": "Beschlüsse und Protokolle von Verwaltungsrat, Geschäftsführung, Generalversammlung oder Gesellschafterversammlung.",
+   "fee": "ab £295"
   },
   {
    "page": "/schweiz",
-   "page_title": "UK Marke und englisches Recht für Schweizer Firmen",
-   "product": "Verteidigung im Widerspruchsverfahren",
-   "scope": "TM8 und Beweisrunden, Festpreis für die gesamte Verteidigung",
-   "fee": "CHF 1'850"
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Term Sheet oder Absichtserklärung",
+   "scope": "Entworfen oder geprüft, bevor die Verhandlung über den Vertrag beginnt.",
+   "fee": "ab £650"
   },
   {
    "page": "/schweiz",
-   "page_title": "UK Marke und englisches Recht für Schweizer Firmen",
-   "product": "Geheimhaltungsvereinbarung (NDA)",
-   "scope": "Entwurf oder Prüfung nach englischem Recht",
-   "fee": "ab CHF 375"
-  },
-  {
-   "page": "/schweiz",
-   "page_title": "UK Marke und englisches Recht für Schweizer Firmen",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
    "product": "Vertragsprüfung mit Änderungen",
-   "scope": "Vertriebs-, Liefer-, Lizenz-, SaaS- oder Dienstleistungsverträge, mit schriftlichem Risikobericht und Verhandlungspunkten",
-   "fee": "ab CHF 900"
+   "scope": "Vertriebsvertrag, Liefervertrag, Lizenzvertrag oder Dienstleistungsvertrag, mit schriftlichem Risikobericht und Änderungen.",
+   "fee": "ab £595"
   },
   {
    "page": "/schweiz",
-   "page_title": "UK Marke und englisches Recht für Schweizer Firmen",
-   "product": "Allgemeine Geschäftsbedingungen",
-   "scope": "Kunden- oder Lieferanten-AGB nach englischem Recht",
-   "fee": "ab CHF 995"
-  },
-  {
-   "page": "/schweiz",
-   "page_title": "UK Marke und englisches Recht für Schweizer Firmen",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
    "product": "Individueller Handelsvertrag",
-   "scope": "Nach Ihren kaufmännischen Konditionen entworfen",
-   "fee": "ab CHF 1'900"
+   "scope": "Nach Ihren kaufmännischen Bedingungen entworfen.",
+   "fee": "ab £1,250"
+  },
+  {
+   "page": "/schweiz",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Allgemeine Geschäftsbedingungen",
+   "scope": "AGB für Kunden oder Lieferanten.",
+   "fee": "ab £650"
+  },
+  {
+   "page": "/schweiz",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Geheimhaltungsvereinbarung (NDA)",
+   "scope": "Entwurf oder Prüfung.",
+   "fee": "ab £245"
+  },
+  {
+   "page": "/schweiz",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Geschäftsmietvertrag geprüft",
+   "scope": "Mietvertrag für Geschäftsräume geprüft, mit schriftlichem Bericht zu Mietzins, Dauer, Optionen, Unterhalt und Rückgabe.",
+   "fee": "ab £750"
+  },
+  {
+   "page": "/schweiz",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Geschäftsmietvertrag verhandelt",
+   "scope": "Neuer Mietvertrag oder Verlängerung, verhandelt bis zur vereinbarten Fassung.",
+   "fee": "ab £1,450"
+  },
+  {
+   "page": "/schweiz",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Datenschutzberatung",
+   "scope": "Schriftliche Antwort zu DSG und DSGVO für Ihr Unternehmen.",
+   "fee": "ab £395"
+  },
+  {
+   "page": "/schweiz",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Datenschutzerklärung",
+   "scope": "Datenschutzerklärung und Verzeichnis der Bearbeitungstätigkeiten nach DSG und DSGVO.",
+   "fee": "ab £595"
+  },
+  {
+   "page": "/schweiz",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Vertrag über die Auftragsbearbeitung",
+   "scope": "Mit Dienstleistern und Kunden, nach DSG und DSGVO.",
+   "fee": "ab £550"
+  },
+  {
+   "page": "/schweiz",
+   "page_title": "Schriftliche Rechtsberatung für Unternehmen in der Schweiz",
+   "product": "Datenbekanntgabe ins Ausland",
+   "scope": "Übermittlung in die EU, ins Vereinigte Königreich oder in Drittstaaten, mit den nötigen Garantien.",
+   "fee": "ab £750"
   },
   {
    "page": "/settlement-agreements",
@@ -2320,6 +2362,97 @@
    "fee": "from EUR 1,115"
   },
   {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Convention d’actionnaires",
+   "scope": "Entre les actionnaires d’une SA ou les associés d’une Sàrl : droits de vote, droits de préemption, droit et obligation de sortie conjointe (tag along, drag along), blocage, évaluation à la sortie.",
+   "fee": "dès £1,650"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Décisions des organes",
+   "scope": "Décisions et comptes rendus du conseil d’administration, de la gérance, de l’assemblée générale ou de l’assemblée des associés.",
+   "fee": "dès £295"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Term sheet ou lettre d’intention",
+   "scope": "Rédigé ou revu avant la négociation du contrat.",
+   "fee": "dès £650"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Revue de contrat avec modifications",
+   "scope": "Contrat de distribution, de fourniture, de licence ou de services, avec rapport écrit sur les risques et modifications.",
+   "fee": "dès £595"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Contrat commercial sur mesure",
+   "scope": "Rédigé selon vos conditions commerciales.",
+   "fee": "dès £1,250"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Conditions générales",
+   "scope": "Conditions générales pour clients ou fournisseurs.",
+   "fee": "dès £650"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Accord de confidentialité (NDA)",
+   "scope": "Rédaction ou revue.",
+   "fee": "dès £245"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Bail commercial revu",
+   "scope": "Bail pour locaux commerciaux revu, avec rapport écrit sur le loyer, la durée, les options, l’entretien et la restitution.",
+   "fee": "dès £750"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Bail commercial négocié",
+   "scope": "Nouveau bail ou renouvellement, négocié jusqu’à la version convenue.",
+   "fee": "dès £1,450"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Conseil en protection des données",
+   "scope": "Réponse écrite sur la LPD et le RGPD pour votre entreprise.",
+   "fee": "dès £395"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Déclaration de protection des données",
+   "scope": "Déclaration et registre des activités de traitement selon la LPD et le RGPD.",
+   "fee": "dès £595"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Contrat de traitement des données",
+   "scope": "Avec vos prestataires et vos clients, selon la LPD et le RGPD.",
+   "fee": "dès £550"
+  },
+  {
+   "page": "/suisse",
+   "page_title": "Conseil juridique écrit pour les entreprises en Suisse",
+   "product": "Communication de données à l’étranger",
+   "scope": "Transferts vers l’Union européenne ou vers des États tiers, avec les garanties nécessaires.",
+   "fee": "dès £750"
+  },
+  {
    "page": "/sv",
    "page_title": "Varumärke i Storbritannien och engelsk rätt",
    "product": "Brittiskt varumärke, en klass",
@@ -2426,94 +2559,94 @@
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "UK trademark, one class",
-   "scope": "Filed at the UKIPO within 48 hours of instruction. Swiss and EU registrations do not cover the United Kingdom.",
-   "fee": "from CHF 850"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "Shareholder agreement (Aktionärbindungsvertrag)",
+   "scope": "Between the shareholders of an AG or the members of a GmbH: voting, rights of first refusal, tag along and drag along, deadlock, valuation on exit.",
+   "fee": "from £1,650"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "Each additional class",
-   "scope": "Added at filing.",
-   "fee": "CHF 375"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "Board and shareholder resolutions",
+   "scope": "Resolutions and minutes of the board, the management, the general meeting or the members’ meeting.",
+   "fee": "from £295"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "Trademark opposition defence",
-   "scope": "TM8 and evidence rounds, fixed for the whole defence.",
-   "fee": "CHF 1,850"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "Term sheet or letter of intent",
+   "scope": "Drafted or reviewed before negotiation of the main agreement begins.",
+   "fee": "from £650"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "NDA or confidentiality agreement",
-   "scope": "Drafted or reviewed under English law.",
-   "fee": "from CHF 375"
-  },
-  {
-   "page": "/switzerland",
-   "page_title": "Switzerland",
+   "page_title": "Written legal advice for businesses in Switzerland",
    "product": "Contract review and markup",
-   "scope": "Distribution, supply, licensing, SaaS or services agreements reviewed with a written risk report and negotiation points.",
-   "fee": "from CHF 900"
+   "scope": "Distribution, supply, licence or services agreement, with a written risk report and amendments.",
+   "fee": "from £595"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
+   "page_title": "Written legal advice for businesses in Switzerland",
    "product": "Bespoke commercial agreement",
-   "scope": "Drafted from your commercial terms under English law.",
-   "fee": "from CHF 1,900"
+   "scope": "Drafted from your commercial terms.",
+   "fee": "from £1,250"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
+   "page_title": "Written legal advice for businesses in Switzerland",
    "product": "Terms and conditions",
-   "scope": "Customer or supplier terms built for English law.",
-   "fee": "from CHF 995"
+   "scope": "Customer or supplier terms.",
+   "fee": "from £650"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "Shareholder or partnership agreement",
-   "scope": "Control, exit, deadlock and transfer provisions.",
-   "fee": "from CHF 2,500"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "NDA or confidentiality agreement",
+   "scope": "Drafted or reviewed.",
+   "fee": "from £245"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "Swiss trademark via the Madrid Protocol",
-   "scope": "Switzerland designated from your existing UK base registration. The cleanest route to Swiss protection.",
-   "fee": "from CHF 1,900"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "Commercial lease review",
+   "scope": "Lease of business premises reviewed, with a written report on rent, term, options, maintenance and return of the premises.",
+   "fee": "from £750"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "Swiss national trademark filing",
-   "scope": "Filed at the Swiss Federal Institute of Intellectual Property, with a Swiss correspondent providing the required domestic address for service.",
-   "fee": "from CHF 950"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "Commercial lease negotiated",
+   "scope": "New lease or renewal, negotiated to agreed form.",
+   "fee": "from £1,450"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "Demand letter to a Swiss debtor",
-   "scope": "Formal demand on an English law claim, with a deadline and the enforcement route stated.",
-   "fee": "from CHF 525"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "Data protection advisory",
+   "scope": "A written answer on the DSG and the GDPR for your business.",
+   "fee": "from £395"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "Swiss data protection assessment",
-   "scope": "Whether the Act applies to you, whether a Swiss representative is genuinely required, and the gap between your GDPR documentation and Swiss duties.",
-   "fee": "from CHF 995"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "Privacy notice and records",
+   "scope": "Privacy notice and record of processing activities under the DSG and the GDPR.",
+   "fee": "from £595"
   },
   {
    "page": "/switzerland",
-   "page_title": "Switzerland",
-   "product": "Swiss data protection documentation pack",
-   "scope": "Notices, records of processing and breach procedure brought into line with Swiss requirements.",
-   "fee": "from CHF 1,900"
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "Data processing agreement",
+   "scope": "With your service providers and customers, under the DSG and the GDPR.",
+   "fee": "from £550"
+  },
+  {
+   "page": "/switzerland",
+   "page_title": "Written legal advice for businesses in Switzerland",
+   "product": "International transfers",
+   "scope": "Transfers to the EU, the UK or third countries, with the safeguards they need.",
+   "fee": "from £750"
   },
   {
    "page": "/tr",

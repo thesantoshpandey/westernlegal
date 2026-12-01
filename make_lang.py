@@ -10,7 +10,7 @@ NEED = {"en": ("What do you need? One line is enough (optional)", "What do you n
 import json, html, re
 
 V_CSS = '20261130a'
-V_WL = '20261022a'
+V_WL = '20261201a'
 V_CONSENT = '20261022a'
 V_TRACK = '20260917b'
 MARK = 'WL-2026-10-22'
@@ -84,7 +84,8 @@ TPTEXT = {"en": f"Rated {S5} consistently on Trustpilot",
           "fi": f"Arvioitu Trustpilotissa johdonmukaisesti {S5}",
           "tr": f"Trustpilot'ta sürekli {S5} ile değerlendirildi",
           "ja": f"Trustpilotで一貫して{S5}の評価",
-          "ar": f"تقييم {S5} باستمرار على Trustpilot"}
+          "ar": f"تقييم {S5} باستمرار على Trustpilot",
+          "fr": f"Noté {S5} de manière constante sur Trustpilot"}
 
 
 def tpline(lang):
@@ -221,7 +222,7 @@ def de_common(cur, sym, n):
 DE = de_common('EUR', 'Euro', {})
 DE.update(
     lang='de', slug='de', desk='germany', area='DE', locale='de_DE', cur='EUR', crumb='Deutschland',
-    alts=[('de-CH', 'schweiz')],
+    alts=[],
     title='UK Marke anmelden und englisches Recht | Festpreise in EUR',
     desc='Britische Markenanmeldung, Verträge nach englischem Recht und Forderungen gegen britische Firmen. Solicitor (England und Wales), Festpreise in EUR.',
     matter='Germany desk enquiry (de)',
@@ -477,7 +478,7 @@ FI = dict(
         ('Arvonlisävero', 'Arvonlisäveroa ei veloiteta.')]),
 )
 
-PAGES = [DE, CH, NL, SV, FI]
+PAGES = [DE, NL, SV, FI]   # /schweiz is built by build_swiss.py from 1 Dec 2026, with /suisse and /switzerland
 
 if __name__ == '__main__':
     for P in PAGES:

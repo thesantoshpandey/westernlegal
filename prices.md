@@ -1,5 +1,5 @@
 # Western Legal master price list
-Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-12-01 from the live schedules. 427 rows across 67 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
@@ -381,14 +381,20 @@ Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. 
 - Defamation pre-action letter | from £1,250 | A letter of claim compliant with the pre-action protocol, drafted to be taken seriously.
 - Response to a claim against you | from £995 | You have received a defamation or takedown letter: a measured, protective response.
 
-## UK Marke und englisches Recht für Schweizer Firmen  (/schweiz)
-- Britische Marke, eine Klasse | ab CHF 850 | Anmeldung beim UKIPO innerhalb von 48 Stunden nach Beauftragung, mit britischer Zustelladresse
-- Jede weitere Klasse | CHF 375 | Bei der Anmeldung hinzugefügt
-- Verteidigung im Widerspruchsverfahren | CHF 1'850 | TM8 und Beweisrunden, Festpreis für die gesamte Verteidigung
-- Geheimhaltungsvereinbarung (NDA) | ab CHF 375 | Entwurf oder Prüfung nach englischem Recht
-- Vertragsprüfung mit Änderungen | ab CHF 900 | Vertriebs-, Liefer-, Lizenz-, SaaS- oder Dienstleistungsverträge, mit schriftlichem Risikobericht und Verhandlungspunkten
-- Allgemeine Geschäftsbedingungen | ab CHF 995 | Kunden- oder Lieferanten-AGB nach englischem Recht
-- Individueller Handelsvertrag | ab CHF 1'900 | Nach Ihren kaufmännischen Konditionen entworfen
+## Schriftliche Rechtsberatung für Unternehmen in der Schweiz  (/schweiz)
+- Aktionärbindungsvertrag | ab £1,650 | Unter den Aktionären einer AG oder den Gesellschaftern einer GmbH: Stimmbindung, Vorkaufsrechte, Mitverkaufsrecht und Mitnahmepflicht (Tag along, Drag along), Pattsituationen, Bewertung beim Ausstieg.
+- Beschlüsse und Protokolle | ab £295 | Beschlüsse und Protokolle von Verwaltungsrat, Geschäftsführung, Generalversammlung oder Gesellschafterversammlung.
+- Term Sheet oder Absichtserklärung | ab £650 | Entworfen oder geprüft, bevor die Verhandlung über den Vertrag beginnt.
+- Vertragsprüfung mit Änderungen | ab £595 | Vertriebsvertrag, Liefervertrag, Lizenzvertrag oder Dienstleistungsvertrag, mit schriftlichem Risikobericht und Änderungen.
+- Individueller Handelsvertrag | ab £1,250 | Nach Ihren kaufmännischen Bedingungen entworfen.
+- Allgemeine Geschäftsbedingungen | ab £650 | AGB für Kunden oder Lieferanten.
+- Geheimhaltungsvereinbarung (NDA) | ab £245 | Entwurf oder Prüfung.
+- Geschäftsmietvertrag geprüft | ab £750 | Mietvertrag für Geschäftsräume geprüft, mit schriftlichem Bericht zu Mietzins, Dauer, Optionen, Unterhalt und Rückgabe.
+- Geschäftsmietvertrag verhandelt | ab £1,450 | Neuer Mietvertrag oder Verlängerung, verhandelt bis zur vereinbarten Fassung.
+- Datenschutzberatung | ab £395 | Schriftliche Antwort zu DSG und DSGVO für Ihr Unternehmen.
+- Datenschutzerklärung | ab £595 | Datenschutzerklärung und Verzeichnis der Bearbeitungstätigkeiten nach DSG und DSGVO.
+- Vertrag über die Auftragsbearbeitung | ab £550 | Mit Dienstleistern und Kunden, nach DSG und DSGVO.
+- Datenbekanntgabe ins Ausland | ab £750 | Übermittlung in die EU, ins Vereinigte Königreich oder in Drittstaaten, mit den nötigen Garantien.
 
 ## Settlement Agreements for Employers  (/settlement-agreements)
 - Settlement agreement for one exit | from £650 | Drafted for the employer: payment and its timing, notice and holiday pay, references, confidentiality, return of property, the waiver of claims and the section 203 conditions, with the approach to the protected conversation advised before you have it.
@@ -424,6 +430,21 @@ Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. 
 - Construction adjudication | from EUR 2,280 | Payment disputes under the Construction Act, decision typically in 28 days.
 - Domain name disputes | from EUR 1,115 | UDRP and Nominet DRS complaints, decided on the papers.
 
+## Conseil juridique écrit pour les entreprises en Suisse  (/suisse)
+- Convention d’actionnaires | dès £1,650 | Entre les actionnaires d’une SA ou les associés d’une Sàrl : droits de vote, droits de préemption, droit et obligation de sortie conjointe (tag along, drag along), blocage, évaluation à la sortie.
+- Décisions des organes | dès £295 | Décisions et comptes rendus du conseil d’administration, de la gérance, de l’assemblée générale ou de l’assemblée des associés.
+- Term sheet ou lettre d’intention | dès £650 | Rédigé ou revu avant la négociation du contrat.
+- Revue de contrat avec modifications | dès £595 | Contrat de distribution, de fourniture, de licence ou de services, avec rapport écrit sur les risques et modifications.
+- Contrat commercial sur mesure | dès £1,250 | Rédigé selon vos conditions commerciales.
+- Conditions générales | dès £650 | Conditions générales pour clients ou fournisseurs.
+- Accord de confidentialité (NDA) | dès £245 | Rédaction ou revue.
+- Bail commercial revu | dès £750 | Bail pour locaux commerciaux revu, avec rapport écrit sur le loyer, la durée, les options, l’entretien et la restitution.
+- Bail commercial négocié | dès £1,450 | Nouveau bail ou renouvellement, négocié jusqu’à la version convenue.
+- Conseil en protection des données | dès £395 | Réponse écrite sur la LPD et le RGPD pour votre entreprise.
+- Déclaration de protection des données | dès £595 | Déclaration et registre des activités de traitement selon la LPD et le RGPD.
+- Contrat de traitement des données | dès £550 | Avec vos prestataires et vos clients, selon la LPD et le RGPD.
+- Communication de données à l’étranger | dès £750 | Transferts vers l’Union européenne ou vers des États tiers, avec les garanties nécessaires.
+
 ## Varumärke i Storbritannien och engelsk rätt  (/sv)
 - Brittiskt varumärke, en klass | från SEK 7 100 | Ansökan hos UKIPO inom 48 timmar efter uppdrag, med brittisk delgivningsadress
 - Varje ytterligare klass | SEK 3 100 | Läggs till vid ansökan
@@ -449,20 +470,20 @@ Generated 2026-11-30 from the live schedules. 408 rows across 66 pages. No VAT. 
 ## Swiss Tax Opinion in English  (/swiss-tax)
 - Swiss tax opinion, one question | from CHF 2,500 | A written opinion on one defined Swiss tax question, on your facts, cited to the federal Act, the cantonal tax law and any double tax agreement that applies.
 
-## Switzerland  (/switzerland)
-- UK trademark, one class | from CHF 850 | Filed at the UKIPO within 48 hours of instruction. Swiss and EU registrations do not cover the United Kingdom.
-- Each additional class | CHF 375 | Added at filing.
-- Trademark opposition defence | CHF 1,850 | TM8 and evidence rounds, fixed for the whole defence.
-- NDA or confidentiality agreement | from CHF 375 | Drafted or reviewed under English law.
-- Contract review and markup | from CHF 900 | Distribution, supply, licensing, SaaS or services agreements reviewed with a written risk report and negotiation points.
-- Bespoke commercial agreement | from CHF 1,900 | Drafted from your commercial terms under English law.
-- Terms and conditions | from CHF 995 | Customer or supplier terms built for English law.
-- Shareholder or partnership agreement | from CHF 2,500 | Control, exit, deadlock and transfer provisions.
-- Swiss trademark via the Madrid Protocol | from CHF 1,900 | Switzerland designated from your existing UK base registration. The cleanest route to Swiss protection.
-- Swiss national trademark filing | from CHF 950 | Filed at the Swiss Federal Institute of Intellectual Property, with a Swiss correspondent providing the required domestic address for service.
-- Demand letter to a Swiss debtor | from CHF 525 | Formal demand on an English law claim, with a deadline and the enforcement route stated.
-- Swiss data protection assessment | from CHF 995 | Whether the Act applies to you, whether a Swiss representative is genuinely required, and the gap between your GDPR documentation and Swiss duties.
-- Swiss data protection documentation pack | from CHF 1,900 | Notices, records of processing and breach procedure brought into line with Swiss requirements.
+## Written legal advice for businesses in Switzerland  (/switzerland)
+- Shareholder agreement (Aktionärbindungsvertrag) | from £1,650 | Between the shareholders of an AG or the members of a GmbH: voting, rights of first refusal, tag along and drag along, deadlock, valuation on exit.
+- Board and shareholder resolutions | from £295 | Resolutions and minutes of the board, the management, the general meeting or the members’ meeting.
+- Term sheet or letter of intent | from £650 | Drafted or reviewed before negotiation of the main agreement begins.
+- Contract review and markup | from £595 | Distribution, supply, licence or services agreement, with a written risk report and amendments.
+- Bespoke commercial agreement | from £1,250 | Drafted from your commercial terms.
+- Terms and conditions | from £650 | Customer or supplier terms.
+- NDA or confidentiality agreement | from £245 | Drafted or reviewed.
+- Commercial lease review | from £750 | Lease of business premises reviewed, with a written report on rent, term, options, maintenance and return of the premises.
+- Commercial lease negotiated | from £1,450 | New lease or renewal, negotiated to agreed form.
+- Data protection advisory | from £395 | A written answer on the DSG and the GDPR for your business.
+- Privacy notice and records | from £595 | Privacy notice and record of processing activities under the DSG and the GDPR.
+- Data processing agreement | from £550 | With your service providers and customers, under the DSG and the GDPR.
+- International transfers | from £750 | Transfers to the EU, the UK or third countries, with the safeguards they need.
 
 ## Türk Şirketleri için İngiltere'de Marka ve Sözleşme  (/tr)
 - Ortaklar sözleşmesi (shareholders' agreement) | £1,650'den itibaren | Çıkış hükümleri, drag along ve tag along hakları, önemli kararlarda onay, kilitlenme (deadlock) gibi uyuşmazlıkta işe yarayan hükümler

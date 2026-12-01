@@ -316,6 +316,8 @@
             ok: function (e) { return '<b>Mottaget.</b> Ni får ert fasta pris via ' + (e ? 'E-post' : 'WhatsApp') + '. Svar inom en timme under brittisk kontorstid.'; } },
       ar: { name: 'يرجى كتابة الاسم.', contact: 'يرجى كتابة البريد الإلكتروني أو رقم واتساب.', has: 'يرجى اختيار ما لديكم.', by: 'يرجى كتابة الموعد النهائي للتوقيع أو الرد.', sending: 'جارٍ الإرسال…', fail: 'تعذّر الإرسال. يرجى مراسلتنا عبر واتساب.',
             ok: function (e) { return '<b>تم الاستلام.</b> يصلكم عرض الأتعاب الثابتة بالإنجليزية عبر ' + (e ? 'البريد الإلكتروني' : 'واتساب') + '. نرد خلال ساعة في أوقات العمل في المملكة المتحدة.'; } },
+      fr: { name: 'Veuillez indiquer votre nom.', contact: 'Veuillez indiquer votre courriel ou votre numéro WhatsApp.', has: 'Veuillez choisir ce dont vous disposez.', by: 'Veuillez indiquer la date limite de signature ou de réponse.', sending: 'Envoi en cours…', fail: 'L’envoi n’a pas abouti. Merci de nous écrire sur WhatsApp.',
+            ok: function (e) { return '<b>Bien reçu.</b> Votre prix fixe vous parvient par ' + (e ? 'courriel' : 'WhatsApp') + '. Réponse dans l’heure pendant les heures de bureau britanniques.'; } },
       fi: { name: 'Kirjoittakaa nimenne.', contact: 'Kirjoittakaa sähköpostiosoitteenne tai WhatsApp-numeronne.', has: 'Valitkaa, mitä teillä on.', by: 'Antakaa allekirjoituksen tai vastauksen määräpäivä.', sending: 'Lähetetään…', fail: 'Lähetys ei onnistunut. Kirjoittakaa meille WhatsAppissa.',
             ok: function (e) { return '<b>Vastaanotettu.</b> Saatte kiinteän hinnan ' + (e ? 'sähköpostilla' : 'WhatsAppissa') + '. Vastaamme tunnin sisällä Britannian toimistoaikana.'; } }
     })[d.lang] || null;
