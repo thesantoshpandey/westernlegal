@@ -19,7 +19,7 @@ for f in PAGES:
     if d: fail('structure',f'{f}: div imbalance {d}')
     if len(re.findall(r'<h1',s))!=1 and f not in NOINDEX:
         fail('structure',f'{f}: {len(re.findall(r"<h1",s))} h1 tags')
-    if 'lang="en-GB"' not in s: fail('structure',f'{f}: missing lang')
+    if not re.search(r'<html[^>]*\blang="[a-zA-Z]{2}',s): fail('structure',f'{f}: missing lang')   # any page language (1 Dec 2026: de-CH, fr-CH, en-CH Swiss pages)
     if 'name="viewport"' not in s: fail('structure',f'{f}: missing viewport')
 
 # ---------- meta ----------
@@ -158,7 +158,9 @@ for f in PAGES:
     bare=len(re.findall(r'SRA[- ]regulated',re.sub(r'SRA-regulated solicitor','',s)))
     if bare: fail('compliance',f'{f}: {bare} bare "SRA-regulated"')
     if re.search(r'Regulated by the Solicitors Regulation Authority(?!;)',s): fail('compliance',f'{f}: firm-level SRA claim')
-    if f.split('/')[-1] not in LEGAL and re.search(r'\b[Ii]ndia\b|\bDelhi\b|\bNRI\b',s):
+    # the Swiss pages carry the title "Advocate (India)" by Santosh's brief of 1 Dec 2026; no other India reference anywhere
+    s_ = s.replace('Advocate (India)', '') if f in ('schweiz.html', 'suisse.html', 'switzerland.html') else s
+    if f.split('/')[-1] not in LEGAL and re.search(r'\b[Ii]ndia\b|\bDelhi\b|\bNRI\b',s_):
         fail('compliance',f'{f}: India reference')
     if 'id="contact"' in s and 'professional indemnity insurance of' not in s and f not in NOINDEX:
         warn('compliance',f'{f}: no PII disclosure line')

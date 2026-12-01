@@ -7,7 +7,7 @@ phone, GBP only, Saudi Arabia not solicited."""
 import re
 src = open('make_lang.py', encoding='utf-8').read()
 exec(src[:src.find('# ---------------------------------------------------------------- content')])
-V_CSS, V_WL, V_CONSENT, V_TRACK, MARK = '20261130a', '20261127b', '20261117a', '20261113a', 'WL-2026-11-27'
+V_CSS, V_WL, V_CONSENT, V_TRACK, MARK = '20261130a', '20261201a', '20261117a', '20261113a', 'WL-2026-11-27'
 HEAD_TRACK = HEAD_TRACK.replace('consent.js?v=20261022a', 'consent.js?v=' + V_CONSENT).replace('tracking.js?v=20260917b', 'tracking.js?v=' + V_TRACK)
 NEED['ar'] = ('ما الذي تحتاجونه؟ سطر واحد يكفي (اختياري)', 'ما الذي تحتاجونه (اختياري)')
 
