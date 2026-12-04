@@ -61,12 +61,22 @@
 .hb-intro{max-width:800px;margin-bottom:56px}
 .hb h2{font-size:52px;line-height:1.04}
 .hb .hb-intro p{margin-top:20px;font-size:18px;max-width:680px;text-align:justify}
-.hb .hb-intro a,.hb .hb-side a{color:var(--bone);text-underline-offset:4px}
-.hb-k{display:block;font-size:13px;font-weight:400;color:var(--mist);letter-spacing:.02em}
+.hb .hb-intro a{color:var(--bone);text-underline-offset:4px}
+.hb-k{display:block;font-size:13px;font-weight:400;color:var(--brass);letter-spacing:.02em}
 
-/* speed statement beside the five facts */
-.hb-split{display:grid;grid-template-columns:1.15fr .85fr;gap:96px;align-items:start}
-.hb .hb-statement{font-family:var(--serif);font-size:40px;line-height:1.16;color:var(--bone);font-weight:300;text-align:left !important}
+/* photographs: every one is pulled into the night palette so they read as one set with the hero */
+.hb-ph{position:relative;overflow:hidden;background:#0A1830;isolation:isolate}
+.hb-ph img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08) brightness(.92)}
+.hb-ph::after{content:"";position:absolute;inset:0;background:#123A7A;mix-blend-mode:color;opacity:.6;pointer-events:none}
+.hb-ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,20,40,.1),rgba(8,20,40,.45));pointer-events:none}
+.hb-ph-fill{position:absolute;inset:0}
+
+/* speed: the writing desk beside the promise */
+.hb-split{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:stretch}
+.hb-ph-tall{min-height:560px}
+.hb-ph-tall img{object-position:12% 50%}
+.hb-split>div:last-child{display:flex;flex-direction:column;justify-content:center}
+.hb .hb-statement{font-family:var(--serif);font-size:40px;line-height:1.16;color:var(--bone);font-weight:300;text-align:left !important;margin-bottom:40px}
 .hb-facts>div{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:16px 0;border-top:1px solid var(--hair)}
 .hb-facts>div:last-child{border-bottom:1px solid var(--hair)}
 .hb-facts dt{font-size:14px;font-weight:400;color:var(--brass)}
@@ -74,44 +84,79 @@
 .hb-facts dd a{color:var(--bone);text-underline-offset:3px}
 .hb-facts dd .vbtn{display:inline;border:0;padding:0;margin-left:6px;background:none;color:var(--bone);text-decoration:underline;font-size:inherit}
 
-/* reviews: one rail, read sideways */
-.hb-rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x proximity;padding:0 max(24px,calc((100vw - 1120px)/2 + 24px)) 16px;scroll-padding-left:max(24px,calc((100vw - 1120px)/2 + 24px));scrollbar-width:thin;scrollbar-color:var(--hair2) transparent}
-.hb-rail figure{flex:0 0 400px;scroll-snap-align:start;border-top:1px solid var(--brass);padding-top:24px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
-.hb-rail blockquote{font-family:var(--serif);font-size:22px;line-height:1.36;color:var(--bone);quotes:none;text-align:left;border:0;font-style:normal}
-.hb-rail figcaption{display:flex;justify-content:space-between;font-size:14px;color:var(--mist)}
-.hb-rail figcaption span{color:var(--slate);font-weight:400}
+/* reviews: cards on a rail */
+.hb-rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:0 max(24px,calc((100vw - 1120px)/2 + 24px)) 20px;scroll-padding-left:max(24px,calc((100vw - 1120px)/2 + 24px));scrollbar-width:thin;scrollbar-color:var(--hair2) transparent}
+.hb-rail figure{flex:0 0 400px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--hair);border-top:1px solid var(--brass);padding:28px;display:flex;flex-direction:column;gap:20px}
+.hb-stars{color:var(--brass);font-size:15px;letter-spacing:3px}
+.hb-rail blockquote{flex:1;font-family:var(--serif);font-size:21px;line-height:1.36;color:var(--bone);quotes:none;text-align:left;border:0;font-style:normal}
+.hb-rail figcaption{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--mist);border-top:1px solid var(--hair);padding-top:16px}
+.hb-rail figcaption span{color:var(--bone);font-weight:400}
 .hb-rail figcaption a{text-underline-offset:3px}
 
-/* ledger: heading in the margin, entries ruled like a schedule */
-.hb-ledger{display:grid;grid-template-columns:4fr 8fr;gap:64px;align-items:start}
-.hb-ledger>h2,.hb-ledger>div:first-child:not(.hb-rows),.hb-ledger>.hb-gname{position:sticky;top:104px}
-.hb .hb-side{margin-top:20px;font-size:16px}
+/* track record: the library holds the heading, the record runs beside it */
+.hb-trackgrid{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.hb-trackside{position:sticky;top:96px;min-height:640px;display:flex;align-items:flex-end;padding:40px}
+.hb-trackside .hb-ph::before{background:linear-gradient(180deg,rgba(8,20,40,.05) 30%,rgba(8,20,40,.92) 100%)}
+.hb .hb-trackside h2{position:relative;z-index:2;font-size:48px}
 .hb-rows{border-top:1px solid var(--hair2)}
-.hb-entry{display:grid;grid-template-columns:168px 1fr;gap:32px;padding:28px 0;border-bottom:1px solid var(--hair)}
-.hb-entry .hb-k{padding-top:10px}
-.hb .hb-entry h3{font-size:30px;line-height:1.12;margin-bottom:10px}
+.hb-entry{padding:28px 0;border-bottom:1px solid var(--hair)}
+.hb .hb-entry h3{font-size:30px;line-height:1.12;margin:8px 0 10px}
+.hb .hb-entry.hb-lead h3{font-size:44px;line-height:1.05;margin-bottom:14px}
 .hb .hb-entry p{text-align:justify}
 
-.hb-group{padding:8px 0 56px}
-.hb-group+.hb-group{border-top:0}
-.hb .hb-gname{font-size:30px;line-height:1.1;color:var(--bone);padding-top:20px}
-.hb-row{position:relative;display:grid;grid-template-columns:1fr 232px;gap:32px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--hair);transition:background-color .15s var(--ease)}
-.hb .hb-row h4{font-size:26px;line-height:1.15;margin-bottom:6px}
-.hb-row h4 a{text-decoration:none}
-.hb-row h4 a::after{content:"";position:absolute;inset:0}
-.hb .hb-row p{font-size:15px;line-height:1.6;text-align:left !important;max-width:520px}
-.hb-fee{position:relative;z-index:1;text-align:right;font-size:14px;line-height:1.5;font-weight:400;color:var(--brass);font-variant-numeric:tabular-nums lining-nums}
+/* practice: six groups, one open at a time, each under its own photograph */
+.hb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.hb-tabs button{appearance:none;height:44px;padding:0 16px;border:1px solid var(--hair2);border-radius:2px;background:transparent;color:var(--slate);
+  font:400 15px/1 "Montserrat",system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:10px;
+  transition:background-color .15s var(--ease),color .15s var(--ease),border-color .15s var(--ease)}
+.hb-tabs button span{font-size:13px;color:var(--mist);font-variant-numeric:tabular-nums}
+.hb-tabs button:hover{border-color:var(--brass);color:var(--bone)}
+.hb-tabs button[aria-selected=true]{background:var(--brass);border-color:var(--brass);color:#0A1830;font-weight:500}
+.hb-tabs button[aria-selected=true] span{color:#0A1830}
+.hb:not(.hb-js) .hb-tabs{display:none}
+.hb-panel{margin-bottom:48px}
+.hb-js .hb-panel{margin-bottom:0}
+.hb-banner{position:relative;height:280px;display:flex;align-items:flex-end;padding:32px}
+.hb-banner .hb-ph::before{background:linear-gradient(180deg,rgba(8,20,40,.05) 20%,rgba(8,20,40,.9) 100%)}
+.hb .hb-banner h3{position:relative;z-index:2;font-size:44px;line-height:1}
+#pg-brand-intellectual-property .hb-ph img{transform:scale(1.7);transform-origin:0 40%}
+.hb-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hair);border:1px solid var(--hair);border-top:0}
+.hb-card{position:relative;background:var(--panel);padding:28px 28px 24px;display:flex;flex-direction:column;min-height:216px;transition:background-color .15s var(--ease)}
+.hb .hb-card h4{font-size:26px;line-height:1.12;margin-bottom:10px}
+.hb-card h4 a{text-decoration:none;transition:color .15s var(--ease)}
+.hb-card h4 a::after{content:"";position:absolute;inset:0}
+.hb .hb-card p{flex:1;font-size:15px;line-height:1.6;text-align:left !important}
+.hb-fee{position:relative;z-index:1;margin-top:20px;padding-top:14px;border-top:1px solid var(--hair);font-size:14px;line-height:1.5;font-weight:400;color:var(--brass);font-variant-numeric:tabular-nums lining-nums;min-height:36px}
+.hb-fee:empty{border-top-color:transparent}
 .hb-fee a{color:var(--bone);text-underline-offset:3px}
-.hb-tag{color:var(--mist)}
-@media (hover:hover){
-  .hb-row:hover{background:rgba(245,243,238,.035)}
-  .hb-row:hover h4 a{color:var(--brass)}
-}
-.hb-row h4 a{transition:color .15s var(--ease)}
+@media (hover:hover){.hb-card:hover{background:#13294F}.hb-card:hover h4 a{color:var(--brass)}}
 
-.hb-three{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;border-top:1px solid var(--hair2);padding-top:32px}
-.hb .hb-three h3{font-size:30px;line-height:1.12;margin:12px 0}
+/* why: one band, three reasons */
+.hb-ph-band{height:260px;margin-bottom:8px}
+.hb-three{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;padding-top:32px}
+.hb .hb-three h3{font-size:30px;line-height:1.12;margin:10px 0 12px}
 .hb .hb-three p{text-align:justify}
+
+/* guides: one lead story, four beside it */
+.hb-intro-row{max-width:none;display:flex;justify-content:space-between;align-items:flex-end;gap:48px}
+.hb-intro-row>div{max-width:800px}
+.hb .hb-more{flex:none;height:48px;padding:0 20px;border:1px solid var(--hair2);border-radius:2px;display:inline-flex;align-items:center;font-size:15px;font-weight:400;color:var(--bone);text-decoration:none;transition:border-color .15s var(--ease)}
+.hb .hb-more:hover{border-color:var(--brass)}
+.hb-guides{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.hb-guide{position:relative}
+.hb-guide-lead{min-height:520px;display:flex;align-items:flex-end;padding:36px}
+.hb-guide-lead .hb-ph::before{background:linear-gradient(180deg,rgba(8,20,40,.1) 20%,rgba(8,20,40,.94) 100%)}
+.hb-guide-lead>div:not(.hb-ph){position:relative;z-index:2;max-width:440px}
+.hb .hb-guide-lead h3{font-size:38px;line-height:1.06;margin:8px 0 12px}
+.hb-guidelist{display:flex;flex-direction:column}
+.hb-guidelist .hb-guide{display:grid;grid-template-columns:148px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--hair);flex:1;align-items:center}
+.hb-guidelist .hb-guide:first-child{border-top:1px solid var(--hair2)}
+.hb-ph-thumb{height:100px}
+.hb .hb-guidelist h3{font-size:24px;line-height:1.14;margin:4px 0 6px}
+.hb .hb-guide p{font-size:15px;line-height:1.55;text-align:left !important}
+.hb-guide h3 a{text-decoration:none;transition:color .15s var(--ease)}
+.hb-guide h3 a::after{content:"";position:absolute;inset:0;z-index:3}
+@media (hover:hover){.hb-guide:hover h3 a{color:var(--brass)}}
 
 /* the existing contact section, brought into the same voice */
 .hb #contact{padding:112px 0;border-top:1px solid var(--hair)}
@@ -131,8 +176,10 @@
   .hb-quote form.qqform{grid-template-columns:1fr 1fr}
   .hb-quote form.qqform textarea{grid-column:1/-1}
   .hb-quote form.qqform .btn{grid-column:1/-1;width:100%}
-  .hb-split,.hb-ledger{grid-template-columns:1fr;gap:32px}
-  .hb-ledger>h2,.hb-ledger>div:first-child:not(.hb-rows),.hb-ledger>.hb-gname{position:static}
+  .hb-split,.hb-trackgrid,.hb-guides{grid-template-columns:1fr;gap:32px}
+  .hb-ph-tall{min-height:320px}
+  .hb-trackside{position:relative;top:0;min-height:360px}
+  .hb-cards{grid-template-columns:1fr 1fr}
   .hb-three{grid-template-columns:1fr;gap:32px}
 }
 @media(max-width:700px){
@@ -151,19 +198,32 @@
   .hb-quote form.qqform{grid-template-columns:1fr}
   .hb-quote form.qqform textarea{grid-column:auto}
   .hb-sec,.hb #contact{padding:64px 0}
-  .hb h2,.hb #contact h2{font-size:34px}
-  .hb .hb-statement{font-size:28px}
+  .hb h2,.hb #contact h2,.hb .hb-trackside h2{font-size:34px}
+  .hb .hb-statement{font-size:28px;margin-bottom:24px}
   .hb-intro{margin-bottom:32px}
   .hb .hb-intro p,.hb .hb-entry p,.hb .hb-three p{text-align:left;font-size:16px}
+  .hb-ph-tall{min-height:240px}
   .hb-facts>div{grid-template-columns:112px 1fr;gap:16px}
-  .hb-rail{padding:0 20px 12px;gap:16px}
-  .hb-rail figure{flex-basis:84vw}
+  .hb-rail{padding:0 20px 12px;gap:12px;scroll-padding-left:20px}
+  .hb-rail figure{flex-basis:84vw;padding:20px}
   .hb-rail blockquote{font-size:20px}
-  .hb-entry{grid-template-columns:1fr;gap:4px;padding:24px 0}
-  .hb-entry .hb-k{padding-top:0}
-  .hb .hb-entry h3,.hb .hb-three h3,.hb .hb-gname{font-size:26px}
-  .hb-row{grid-template-columns:1fr;gap:8px;padding:16px 0}
-  .hb .hb-row h4{font-size:22px}
-  .hb-fee{text-align:left}
-  .hb-group{padding-bottom:32px}
+  .hb-trackside{min-height:260px;padding:24px}
+  .hb .hb-entry h3,.hb .hb-three h3{font-size:26px}
+  .hb .hb-entry.hb-lead h3{font-size:32px}
+  .hb-tabs{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px 16px;padding:0 20px 4px;scrollbar-width:none}
+  .hb-tabs button{flex:none}
+  .hb-banner{height:180px;padding:20px}
+  .hb .hb-banner h3{font-size:32px}
+  .hb-cards{grid-template-columns:1fr}
+  .hb-card{min-height:0;padding:20px}
+  .hb .hb-card h4{font-size:24px}
+  .hb-ph-band{height:160px}
+  .hb-intro-row{display:block}
+  .hb .hb-more{margin-top:20px}
+  .hb-guide-lead{min-height:380px;padding:24px}
+  .hb .hb-guide-lead h3{font-size:30px}
+  .hb-guidelist .hb-guide{grid-template-columns:96px 1fr;gap:16px}
+  .hb-ph-thumb{height:72px}
+  .hb .hb-guidelist h3{font-size:21px}
+  .hb-guidelist .hb-guide p{display:none}
 }
