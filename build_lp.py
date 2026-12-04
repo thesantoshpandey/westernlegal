@@ -27,7 +27,92 @@ LANES = {
    wa_text='Hi, I need a commercial lease solicitor. I saw your ad.',
    img=('/img/hero-commercial-lease-2609.jpg','A commercial office building under fit out'),
  ),
+ 'shareholders-agreement-solicitor': dict(
+   title='Shareholders agreement solicitor, fixed fee in writing',
+   term='shareholders agreement solicitor',
+   h1='Need a shareholders agreement solicitor?',
+   sub='Fixed fee, in writing, fast. A solicitor of England and Wales drafts or reviews your shareholders or partnership agreement remotely, with the fee agreed before anything starts.',
+   matter='Shareholders agreement',
+   page='/shareholders-agreement',
+   lead=('Shareholder / partnership agreement', 'Shareholder / partnership agreement'),
+   fees=[('Shareholder or partnership agreement','Shareholder / partnership agreement'),('Heads of terms','Heads of terms'),('Board and shareholder resolutions','Board and shareholder resolutions')],
+   steps=[('Tell us the deal','Who holds what, who runs the company, and what you want to happen on exit, deadlock or a leaver. One line is enough to start.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Agreement in writing','Leaver provisions, drag and tag, reserved matters, deadlock and pre emption drafted to your deal, with matching articles where needed. Most work done the same day.')],
+   faqs=[('Do we need a shareholders agreement if we have articles?','Articles are public and generic. The agreement is private and decides the things that cause real fallouts: leavers, deadlock, reserved matters, valuation on exit.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need a shareholders agreement solicitor. I saw your ad.',
+   img=('/img/hero-corporate.jpg','A boardroom table'),
+ ),
+ 'debt-recovery-solicitor': dict(
+   title='Debt recovery solicitor, fixed fee letter before action',
+   term='debt recovery solicitor',
+   h1='Need a debt recovery solicitor?',
+   sub='Fixed fee, in writing, fast. A solicitor of England and Wales sends the letter before action, statutory demand or settlement correspondence on letterhead, with the fee agreed before anything starts.',
+   matter='Debt recovery',
+   page='/disputes-debt-recovery',
+   lead=('Letter before action', 'Letter before action'),
+   fees=[('Letter before action','Letter before action'),('Statutory demand','Statutory demand'),('Response to a letter of claim','Response to a letter of claim'),('Negotiated settlement','Negotiated settlement')],
+   steps=[('Send the invoice or claim','The invoice, contract or letter you have received, with the form or on WhatsApp. One line on what is owed is enough.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Letter on letterhead','A protocol compliant letter before action or statutory demand, the debt particularised and a deadline set. Most work done the same day.')],
+   faqs=[('What does a letter before action do?','It is the formal pre action step the court expects before a claim, on solicitor letterhead, with the debt set out and a deadline. Many debtors pay at this stage.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need a debt recovery solicitor. I saw your ad.',
+   img=('/img/fresh-disputes-debt-recovery.jpg','Invoices and a ledger on a desk'),
+ ),
+ 'defamation-solicitor': dict(
+   title='Defamation solicitor, fixed fee takedown and pre action letters',
+   term='defamation solicitor',
+   h1='Need a defamation solicitor?',
+   sub='Fixed fee, in writing, fast. A solicitor of England and Wales drafts the takedown letter, the defamation letter of claim or your response, with the fee agreed before anything starts.',
+   matter='Defamation and online takedown',
+   page='/reputation-defamation',
+   lead=('Takedown / GDPR erasure letter', 'Takedown / GDPR erasure letter'),
+   fees=[('Takedown or erasure letter','Takedown / GDPR erasure letter'),('Defamation pre action letter','Defamation pre-action letter'),('Response to a claim against you','Response to a claim against you')],
+   steps=[('Send the post, review or letter','A link or screenshot of what was published, or the letter you have received, with the form or on WhatsApp.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Letter on letterhead','To the platform, publisher or author, with the legal basis set out properly, or a measured response to the claim against you. Most work done the same day.')],
+   faqs=[('Can a review or post be taken down?','Often, where it is defamatory, breaches data protection or impersonates you. The letter sets out the basis the platform or publisher has to act on.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need a defamation solicitor. I saw your ad.',
+   img=('/img/hero-reputation.jpg','A newspaper and a phone on a desk'),
+ ),
+ 'gmc-solicitor': dict(
+   title='GMC, NMC and GDC defence solicitor, fixed fee in writing',
+   term='GMC, NMC or GDC solicitor',
+   h1='Need a GMC, NMC or GDC defence solicitor?',
+   sub='Fixed fee, in writing, fast. A solicitor of England and Wales prepares your response to the regulator, the written stage and interim order hearings, with the fee agreed before anything starts.',
+   matter='Healthcare regulatory defence',
+   page='/healthcare-regulatory-defence',
+   lead=('Initial response to the regulator', 'Initial response to the regulator'),
+   fees=[('Initial response to the regulator','Initial response to the regulator'),('Full written stage','Full written stage'),('Interim order hearing','Interim order hearing'),('Substantive hearing','Substantive hearing')],
+   steps=[('Send the regulator letter','The letter or email from the GMC, NMC, GDC or HCPC, with the form or on WhatsApp. Nothing else is needed to start.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Your response, framed properly','Your account set out, insight demonstrated, escalation headed off where possible. The first letter is the most important document in the case. Most work done the same day.')],
+   faqs=[('Should I reply to the regulator myself?','The first response frames the whole investigation. A response prepared with a solicitor sets out your account and insight in the way the regulator expects to see it.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The written stages are handled entirely by email and WhatsApp. Hearings are prepared the same way, with remote representation where permitted.')],
+   wa_text='Hi, I need a GMC defence solicitor. I saw your ad.',
+   img=('/img/fresh-healthcare-regulatory-defence.jpg','A clinician at a desk with papers'),
+ ),
+ 'construction-adjudication-solicitor': dict(
+   title='Construction adjudication solicitor, fixed fee in writing',
+   term='construction adjudication solicitor',
+   h1='Need a construction adjudication solicitor?',
+   sub='Fixed fee, in writing, fast. A solicitor of England and Wales reviews your payment notices, advises on the dispute to refer and runs the adjudication, with the fee agreed before anything starts.',
+   matter='Construction adjudication',
+   page='/construction-adjudication',
+   lead=('Adjudication strategy and merits note', 'Adjudication strategy and merits note'),
+   fees=[('Payment or pay less notice review','Payment / pay-less notice review'),('Adjudication strategy and merits note','Adjudication strategy and merits note'),('Notice of adjudication and referral','Notice of adjudication and referral'),('Full representation, referring party','Full representation, referring party'),('Responding party defence','Responding party defence'),('Enforcement and next steps','Enforcement and next steps')],
+   steps=[('Send the contract and the notices','The contract, the payment application and any notices served, with the form or on WhatsApp. One line on the dispute is enough.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Written view, then the documents','Prospects, the right dispute to refer, timetable and cost in writing, then the notice and referral drafted and served. Most work done the same day.')],
+   faqs=[('What is a smash and grab adjudication?','A claim for the sum applied for where no valid payment or pay less notice was served in time. The notices decide it, which is why they are checked first.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. Adjudication is a documents process on a 28 day timetable and is handled entirely in writing, by email and WhatsApp.')],
+   wa_text='Hi, I need a construction adjudication solicitor. I saw your ad.',
+   img=('/img/hero-construction-adjudication.jpg','A construction site with cranes'),
+ ),
+ 'trade-mark-solicitor': dict(
+   title='Trade mark solicitor, UK filing from £555 fixed fee',
+   term='trade mark solicitor',
+   h1='Need a trade mark solicitor?',
+   sub='Fixed fee, in writing, fast. A solicitor of England and Wales searches, files and defends your UK and international trade marks, with the fee agreed before anything starts and the UKIPO fee included.',
+   matter='UK trade mark',
+   page='/trademarks',
+   lead=('UK trademark, one class', 'UK trademark, one class'),
+   fees=[('UK trade mark, one class','UK trademark, one class'),('UK trade mark, two classes','UK trademark, two classes'),('UK trade mark, three classes','UK trademark, three classes'),('International filing, US and 100 countries','International / Madrid filing'),('Opposition defence','Opposition defence'),('Cease and desist letter','Cease & desist / enforcement letter')],
+   steps=[('Tell us the mark','The name or logo and what you sell. One line is enough.'),('Fixed fee in writing','The fee, the classes and the scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Searched and filed','Conflict search, specification drafted, filed at the UKIPO within 48 hours of instruction, objections answered, certificate delivered.')],
+   faqs=[('Does the fee include the UKIPO fee?','Yes. The one, two and three class fees include the official UKIPO class fees.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, from anywhere.')],
+   wa_text='Hi, I need a trade mark solicitor. I saw your ad.',
+   img=('/img/band-trademark-desk.jpg','A trade mark certificate on a desk'),
+ ),
 }
+
 
 def page_html(slug, L):
     lead = price(L['page'], L['lead'][1])
@@ -92,6 +177,11 @@ html.vb .lp .qq-fixed{{display:block}}
 .lp details:last-child{{border-bottom:1px solid var(--rule)}}
 .lp summary{{cursor:pointer;font-weight:600;font-size:16px}}
 .lp details p{{margin-top:10px;font-size:15px;text-align:justify}}
+.lp .consent-in{{padding:10px 24px;gap:14px;align-items:center}}
+.lp .consent-copy b{{display:none}}
+.lp .consent-copy .cc-long{{display:none}}
+.lp .consent-copy .cc-short{{display:block !important;font-size:13px}}
+.lp .consent-btns .btn{{padding:9px 16px;font-size:13.5px}}
 .lp footer.site{{padding:30px 0}}
 .lp footer.site .cols{{grid-template-columns:1fr}}
 .lp .legal-line{{font-size:12.5px;line-height:1.6;color:#B7C4D6;max-width:820px}}
