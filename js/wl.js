@@ -399,7 +399,7 @@
   if(!window.matchMedia('(max-width: 767px)').matches) return;
   /* frame 2: proof points move out of the hero into their own screen */
   var p4=document.querySelector('.hero .proof4'), fb=document.querySelector('section.fastband');
-  if(p4 && fb){ var k=fb.querySelector('.k'); if(k) k.textContent='WHY CLIENTS INSTRUCT US'; fb.appendChild(p4); }
+  if(p4 && fb){ var k=fb.querySelector('.k'); if(k) k.textContent='Why clients instruct us'; fb.appendChild(p4); }
   var rails=[document.getElementById('deck')].concat([].slice.call(document.querySelectorAll('.home .steps')),[document.querySelector('.arts')]);
   rails.forEach(function(r){
     if(!r) return;
