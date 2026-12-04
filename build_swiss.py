@@ -92,7 +92,7 @@ def build(P):
 <meta property="og:image" content="{SITE}/img/hero-city.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="content-version" content="真 {MARK}">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/hero-city.jpg" fetchpriority="high">
 <link rel="stylesheet" href="/css/wl.css?v={V_CSS}"><script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script><link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/logo-favicon.svg"><meta name="theme-color" content="#13294B">{HEAD_TRACK}{ml.STYLE}{EXTRA}</head>
 <body class="lx">

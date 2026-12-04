@@ -7,7 +7,7 @@ phone, GBP only, Saudi Arabia not solicited."""
 import re
 src = open('make_lang.py', encoding='utf-8').read()
 exec(src[:src.find('# ---------------------------------------------------------------- content')])
-V_CSS, V_WL, V_CONSENT, V_TRACK, MARK = '20261130a', '20261201a', '20261117a', '20261113a', 'WL-2026-11-27'
+V_CSS, V_WL, V_CONSENT, V_TRACK, MARK = '20261204a', '20261201a', '20261117a', '20261113a', 'WL-2026-11-27'
 HEAD_TRACK = HEAD_TRACK.replace('consent.js?v=20261022a', 'consent.js?v=' + V_CONSENT).replace('tracking.js?v=20260917b', 'tracking.js?v=' + V_TRACK)
 NEED['ar'] = ('ما الذي تحتاجونه؟ سطر واحد يكفي (اختياري)', 'ما الذي تحتاجونه (اختياري)')
 
@@ -91,7 +91,7 @@ CREDS = ('<section class="jsec" id="credentials"><div class="wrap"><span class="
          '<li><b>حق المثول أمام المحكمة المدنية والتجارية لمركز قطر للمال</b> بموجب المادة 30.1 من قواعد وإجراءات المحكمة، ما لم تقرر المحكمة خلاف ذلك.</li>'
          '</ul></div></section>\n')
 
-RTL = """<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+RTL = """<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet"><style>
 html[dir=rtl] body{font-family:'Montserrat','IBM Plex Sans Arabic',system-ui,sans-serif}
 html[dir=rtl] *{letter-spacing:0!important}
 html[dir=rtl] body.lx .hero h1,html[dir=rtl] body.lx h2{line-height:1.45}
