@@ -1257,3 +1257,53 @@ form.lead #f-has option{color:#13294B;background:#fff}
 /* home page register item (30 Nov 2026): one verify button instead of a paragraph */
 .proof.proof4 a.vbtn{display:table;margin-top:10px;padding:5px 12px;border:1px solid var(--tape);color:var(--tape);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.04em;border-radius:2px}
 .proof.proof4 a.vbtn:hover{background:var(--tape);color:#0E2145}
+
+/* ---- 4 Dec 2026: thinner type, navy unchanged (Santosh) ----
+   300 text and headlines, 400 small headings, 500 emphasis, prices and buttons */
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body *{font-weight:300 !important}
+h3,h4,.glabel,.step h3,.cell h3,.art-card h3{font-weight:400 !important}
+b,strong,.tpline,.tpline *,.qq-fee,.from,.from *,.rname,.tag,.track span,.step .n,.kicker,.eyebrow,.clocks b,.fastband .k,label,.form-ok b,
+.schedule td.fee,.schedule td.fee *{font-weight:500 !important}
+.btn,button,.actionbar a,a.vbtn{font-weight:500 !important;font-family:var(--sans) !important}
+input,textarea,select{font-family:var(--sans) !important}
+
+/* ---- 4 Dec 2026: justified text (Santosh) ----
+   paragraphs, list items and quotes justify; the last line sits at the start.
+   Centred notes keep centring; menus, the pay strip and the cookie notice keep their own alignment. */
+p,li,blockquote,dd,figcaption{text-align:justify;text-justify:inter-word}
+.fastnote p,.fastband p{text-align:center}
+nav li,header li,.dropmenu li,.paystrip li,.consent p,.actionbar li,.microbar li,.tmreviews p{text-align:inherit}
+
+/* ---- 4 Dec 2026: card icon and heading sit above; everything after the heading sits in an outlined box (Santosh) ----
+   Desktop: the box edge turns gold and the card rises 3px with a soft shadow while the pointer is on it.
+   Phones have no pointer: the same highlight shows while a finger presses the card. */
+.cell,.art-card,.step{border:0 !important;border-radius:0 !important;margin:0 !important;padding:0 0 4px !important;
+  background:transparent !important;box-shadow:none !important;transition:transform .2s ease,filter .2s ease !important}
+body.home .pgroup .cell,body.home .steps .step,body.home .arts .art-card{border:0 !important;background:transparent !important;padding:0 !important}
+:is(.cell,.art-card,.step) > h3{margin:12px 0 12px !important}
+:is(.cell,.art-card,.step) > h3 ~ :not(.cover){margin:0 !important;padding:0 20px 14px !important;
+  border-left:1px solid var(--hair) !important;border-right:1px solid var(--hair) !important;background:transparent;
+  transition:border-color .2s ease,background .2s ease}
+:is(.cell,.art-card,.step) > h3 + :not(.cover){border-top:1px solid var(--hair) !important;border-radius:4px 4px 0 0;padding-top:18px !important}
+:is(.cell,.art-card,.step) > h3 ~ :not(.cover):not(:has(~ :not(.cover))){border-bottom:1px solid var(--hair) !important;
+  border-bottom-left-radius:4px;border-bottom-right-radius:4px;padding-bottom:18px !important}
+.cell > h3 ~ .from{padding-top:12px !important;border-top:1px solid rgba(232,181,74,.18) !important}
+.tquote{border:1px solid var(--hair) !important;border-radius:4px !important;transition:border-color .2s ease,background .2s ease}
+:is(.cell,.art-card,.step):hover,:is(.cell,.art-card,.step):focus-within{background:transparent !important;box-shadow:none !important}
+@media (hover:hover){
+  :is(.cell,.art-card,.step):hover,:is(.cell,.art-card):focus-within{transform:translateY(-3px) !important;filter:drop-shadow(0 12px 16px rgba(0,0,0,.32))}
+  :is(.cell,.art-card,.step):hover > h3 ~ :not(.cover),:is(.cell,.art-card):focus-within > h3 ~ :not(.cover){border-left-color:var(--gold) !important;border-right-color:var(--gold) !important;background:rgba(255,255,255,.045) !important}
+  :is(.cell,.art-card,.step):hover > h3 + :not(.cover),:is(.cell,.art-card):focus-within > h3 + :not(.cover){border-top-color:var(--gold) !important}
+  :is(.cell,.art-card,.step):hover > h3 ~ :not(.cover):not(:has(~ :not(.cover))),:is(.cell,.art-card):focus-within > h3 ~ :not(.cover):not(:has(~ :not(.cover))){border-bottom-color:var(--gold) !important}
+  .tquote:hover,.rcard:hover{border-color:var(--gold) !important}
+}
+@media (hover:none){
+  :is(.cell,.art-card,.step):hover{transform:none !important;filter:none}
+  :is(.cell,.art-card,.step):active > h3 ~ :not(.cover){border-left-color:var(--gold) !important;border-right-color:var(--gold) !important;background:rgba(255,255,255,.06) !important}
+  :is(.cell,.art-card,.step):active > h3 + :not(.cover){border-top-color:var(--gold) !important}
+  :is(.cell,.art-card,.step):active > h3 ~ :not(.cover):not(:has(~ :not(.cover))){border-bottom-color:var(--gold) !important}
+}
+@media (prefers-reduced-motion:reduce){:is(.cell,.art-card,.step):hover{transform:none !important}}
+/* boxes in a row start level: headings take two lines of room and sit on their box */
+@media(min-width:761px){:is(.cell,.art-card,.step) > h3{min-height:2.6em;display:flex;align-items:flex-end}}

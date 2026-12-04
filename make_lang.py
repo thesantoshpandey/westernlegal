@@ -9,7 +9,7 @@ local lawyer title. Run: python3 make_lang.py"""
 NEED = {"en": ("What do you need? One line is enough (optional)", "What do you need (optional)"), "de": ("Worum geht es? Ein Satz genügt (optional)", "Worum geht es (optional)"), "nl": ("Waar gaat het om? Eén zin is genoeg (optioneel)", "Waar gaat het om (optioneel)"), "sv": ("Vad gäller det? En mening räcker (valfritt)", "Vad gäller det (valfritt)"), "fi": ("Mistä on kyse? Yksi lause riittää (vapaaehtoinen)", "Mistä on kyse (vapaaehtoinen)"), "tr": ("Konu nedir? Tek cümle yeterli (isteğe bağlı)", "Konu nedir (isteğe bağlı)"), "ja": ("ご用件（任意・一行で結構です）", "ご用件（任意）")}
 import json, html, re
 
-V_CSS = '20261130a'
+V_CSS = '20261204a'
 V_WL = '20261201a'
 V_CONSENT = '20261022a'
 V_TRACK = '20260917b'
@@ -125,7 +125,7 @@ def build(P):
 <meta property="og:image" content="https://westernlegal.co.uk/img/hero-city.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="content-version" content="真 {MARK}">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/hero-city.jpg" fetchpriority="high">
 <link rel="stylesheet" href="/css/wl.css?v={V_CSS}"><script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script><link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/logo-favicon.svg"><meta name="theme-color" content="#13294B">{HEAD_TRACK}{STYLE}</head>
 <body class="lx">
