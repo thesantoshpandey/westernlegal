@@ -25,6 +25,7 @@ LANES = {
    steps=[('Send the lease','Attach the draft lease or heads of terms with the form, or on WhatsApp. One line on what you need is enough.'),('Fixed fee in writing','You receive the fee and the scope by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Advice in writing','Marked up lease and a plain English report on repair, rent review, break, alienation and guarantee. Most work done the same day.')],
    faqs=[('Do I need a solicitor for a commercial lease?','A lease is often a five to ten year liability worth many multiples of the fee. Repair clauses, rent review, break conditions and personal guarantees are negotiable before signature and almost never after.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
    wa_text='Hi, I need a commercial lease solicitor. I saw your ad.',
+   img=('/img/hero-commercial-lease-2609.jpg','A commercial office building under fit out'),
  ),
 }
 
@@ -57,6 +58,8 @@ def page_html(slug, L):
 .lp .promises span{{font-size:13px;color:#C3D0E2;line-height:1.45;display:block}}
 .lp .proofrow{{margin-top:22px;font-family:var(--mono);font-size:12.5px;color:#C3D0E2;line-height:1.7}}
 .lp .proofrow a{{color:var(--gold);text-decoration:none}}
+.lp .lp-art{{margin-top:24px;border:1px solid rgba(232,181,74,.35);border-radius:6px;overflow:hidden}}
+.lp .lp-art img{{display:block;width:100%;height:230px;object-fit:cover}}
 .lp .qq{{display:block;order:0;margin:0;border:1px solid rgba(232,181,74,.45);border-radius:6px;padding:22px 22px 18px;background:rgba(255,255,255,.03)}}
 .lp .qq-head{{font-size:21px;font-weight:600;color:#fff;margin-bottom:4px}}
 .lp .qq-sub{{font-size:13.5px;color:#C3D0E2;margin-bottom:14px}}
@@ -92,7 +95,7 @@ html.vb .lp .qq-fixed{{display:block}}
 .lp footer.site{{padding:30px 0}}
 .lp footer.site .cols{{grid-template-columns:1fr}}
 .lp .legal-line{{font-size:12.5px;line-height:1.6;color:#B7C4D6;max-width:820px}}
-@media(max-width:860px){{.lp .hero{{padding:22px 0 30px}}.lp .hero .wrap{{display:flex;flex-direction:column;gap:0}}.lp .hero .wrap>div:first-child{{display:contents}}.lp .eyebrow{{order:0;display:block;margin-bottom:10px}}.lp h1{{order:1;font-size:30px}}.lp .hero p.lede{{order:2;margin-top:10px}}.lp .qq{{order:3;margin-top:16px}}.lp .promises{{order:4;margin-top:18px}}.lp .proofrow{{order:5;margin-top:14px}}.lp .promises{{grid-template-columns:1fr 1fr 1fr;gap:8px}}.lp .promises div{{padding:10px}}.lp .promises b{{font-size:13.5px}}.lp .promises span{{font-size:12px}}.lp .steps{{grid-template-columns:1fr}}.lp .hero p.lede{{font-size:16px}}.lp .qq{{padding:18px 16px 14px}}.lp .wa-top span{{display:none}}}}
+@media(max-width:860px){{.lp .hero{{padding:22px 0 30px}}.lp .hero .wrap{{display:flex;flex-direction:column;gap:0}}.lp .hero .wrap>div:first-child{{display:contents}}.lp .eyebrow{{order:0;display:block;margin-bottom:10px}}.lp h1{{order:1;font-size:30px}}.lp .hero p.lede{{order:2;margin-top:10px}}.lp .qq{{order:3;margin-top:16px}}.lp .promises{{order:4;margin-top:18px}}.lp .proofrow{{order:5;margin-top:14px}}.lp .lp-art{{order:6;margin-top:18px}}.lp .lp-art img{{height:190px}}.lp .promises{{grid-template-columns:1fr 1fr 1fr;gap:8px}}.lp .promises div{{padding:10px}}.lp .promises b{{font-size:13.5px}}.lp .promises span{{font-size:12px}}.lp .steps{{grid-template-columns:1fr}}.lp .hero p.lede{{font-size:16px}}.lp .qq{{padding:18px 16px 14px}}.lp .wa-top span{{display:none}}}}
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}(function(){{var c=null;try{{c=localStorage.getItem('wl_consent')}}catch(e){{}}if(!c)document.documentElement.classList.add('cpending');var g=(c==='accepted')?'granted':'denied';gtag('consent','default',{{ad_storage:g,analytics_storage:g,ad_user_data:g,ad_personalization:g,functionality_storage:'granted',security_storage:'granted',wait_for_update:500}});window.uetq=window.uetq||[];window.uetq.push('consent','default',{{ad_storage:g}});}})();</script><script async src="https://www.googletagmanager.com/gtag/js?id=AW-17980143249"></script><script>gtag('js',new Date());gtag('config','AW-17980143249');</script>
 <script>(function(w,d,t,u,o){{w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t);n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1,n.onload=n.onreadystatechange=function(){{var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||(o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)}};var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i);}})(window,document,"script","uetq",{{ti:"343268376",enableAutoSpaTracking:true}});</script>
@@ -114,6 +117,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <div><b>Fast</b><span>Replies within the hour in business hours. Most work done the same day.</span></div>
 </div>
 <div class="proofrow"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Rated ★★★★★ on Trustpilot</a> · Solicitor of England &amp; Wales, SRA 641612 · Solicitor (Ireland), S28750 · Remote across England and Wales</div>
+<div class="lp-art"><img src="{L['img'][0]}" alt="{H.escape(L['img'][1])}" loading="eager" decoding="async"></div>
 </div>
 <div class="qq" id="qq">
 <div class="qq-head">Get your fixed fee in writing</div>
