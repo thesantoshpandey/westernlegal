@@ -25,6 +25,7 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+Disallow: /a/
 Disallow: /portal
 Disallow: /thank-you
 
