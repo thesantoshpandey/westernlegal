@@ -22,7 +22,7 @@ LANES = {
    page='/commercial-lease-solicitor',
    lead=('Lease review & risk report', 'Lease review & risk report (tenant or landlord)'),
    fees=[('Lease review & risk report','Lease review & risk report (tenant or landlord)'),('New lease or renewal','New lease or renewal, settled to agreed form'),('Completion handled by us, rent up to £30,000','Completion handled by us, annual rent up to £30,000'),('Licence to assign, underlet or alter','Licence to assign, underlet or alter, advised and negotiated'),('Variation or surrender','Variation or surrender, advised and negotiated'),('Heads of terms','Heads of terms, drafted or reviewed')],
-   steps=[('Send the lease','Attach the draft lease or heads of terms with the form, or on WhatsApp. One line on what you need is enough.'),('Fixed fee in writing','You receive the fee and the scope by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Advice in writing','Marked up lease and a plain English report on repair, rent review, break, alienation and guarantee, within three working days of instruction.')],
+   steps=[('Send the lease','Attach the draft lease or heads of terms with the form, or on WhatsApp. One line on what you need is enough.'),('Fixed fee in writing','You receive the fee and the scope by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Advice in writing','Marked up lease and a plain English report on repair, rent review, break, alienation and guarantee. Most work done the same day.')],
    faqs=[('Do I need a solicitor for a commercial lease?','A lease is often a five to ten year liability worth many multiples of the fee. Repair clauses, rent review, break conditions and personal guarantees are negotiable before signature and almost never after.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
    wa_text='Hi, I need a commercial lease solicitor. I saw your ad.',
  ),
@@ -111,7 +111,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <div class="promises">
 <div><b>Fixed fee</b><span>Agreed in writing before work starts. The fee quoted is the fee paid. No VAT.</span></div>
 <div><b>In writing</b><span>Advice by email, documents in days. No meetings, no calls, no attendance.</span></div>
-<div><b>Fast</b><span>Replies within the hour in business hours. Written advice within three working days.</span></div>
+<div><b>Fast</b><span>Replies within the hour in business hours. Most work done the same day.</span></div>
 </div>
 <div class="proofrow"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Rated ★★★★★ on Trustpilot</a> · Solicitor of England &amp; Wales, SRA 641612 · Solicitor (Ireland), S28750 · Remote across England and Wales</div>
 </div>
