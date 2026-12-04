@@ -1274,3 +1274,22 @@ input,textarea,select{font-family:var(--sans) !important}
 p,li,blockquote,dd,figcaption{text-align:justify;text-justify:inter-word}
 .fastnote p,.fastband p{text-align:center}
 nav li,header li,.dropmenu li,.paystrip li,.consent p,.actionbar li,.microbar li,.tmreviews p{text-align:inherit}
+
+/* ---- 4 Dec 2026: cards always outlined, slightly rounded; lift on pointer (Santosh) ----
+   Desktop: border turns gold, the card rises 3px with a soft shadow while the pointer is on it.
+   Phones have no pointer: the same highlight shows while a finger presses the card. */
+.cell,.art-card,.step,.tquote{border:1px solid var(--hair) !important;border-radius:4px !important;margin:0 !important;
+  transition:background .2s ease,border-color .2s ease,box-shadow .2s ease,transform .2s ease !important}
+body.home .pgroup .cell,body.home .steps .step,body.home .arts .art-card{border-radius:4px !important}
+.cell .from{border-top-color:rgba(232,181,74,.18)}
+@media (hover:hover){
+  .cell:hover,.art-card:hover,.step:hover,.tquote:hover,.cell:focus-within,.art-card:focus-within{
+    border-color:var(--gold) !important;background:rgba(255,255,255,.045) !important;
+    transform:translateY(-3px) !important;box-shadow:0 14px 30px rgba(0,0,0,.35) !important}
+  .rcard:hover{border-color:var(--gold)}
+}
+@media (hover:none){
+  .cell:hover,.art-card:hover,.step:hover,.tquote:hover{transform:none !important;box-shadow:none !important;border-color:var(--hair) !important}
+  .cell:active,.art-card:active,.step:active,.tquote:active{border-color:var(--gold) !important;background:rgba(255,255,255,.06) !important}
+}
+@media (prefers-reduced-motion:reduce){.cell:hover,.art-card:hover,.step:hover,.tquote:hover{transform:none !important}}
