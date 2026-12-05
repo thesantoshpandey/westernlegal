@@ -150,7 +150,7 @@ Generated 2026-12-05 from the live schedules. 427 rows across 67 pages. No VAT. 
 - Data protection advisory | from £395 | Questions, reviews and incident support, per matter.
 
 ## EU Market Entry for UK, US and International Companies  (/eu-market-entry)
-- EU Market Entry bundle | from £1,950 | EU trade mark (one class, filed through our EEA correspondent, EUIPO fee separate), EU facing privacy notice and records, and B2B or B2C terms drafted for EU sale.
+- EU Market Entry bundle | from £1,950 | EU trademark (one class, filed through our EEA correspondent, EUIPO fee separate), EU facing privacy notice and records, and B2B or B2C terms drafted for EU sale.
 - EU GDPR applicability review | from £395 | A written answer on whether the EU GDPR reaches you, what follows, and whether you need an EU representative.
 - EU facing privacy notice and records | from £595 | Privacy notice and records of processing drafted to Articles 13, 14 and 30 of the EU GDPR.
 - EU distribution or reseller agreement | from £995 | Your route to market contract drafted with EU competition and agency rules in mind, under English law with an EU enforcement route.
@@ -176,7 +176,7 @@ Generated 2026-12-05 from the live schedules. 427 rows across 67 pages. No VAT. 
 ## UK & international Trademark Correspondent  (/for-law-firms)
 - Second opinion for solicitors | from £650 | A privileged written second view on a live matter: merits, drafting and strategy.
 - Outsourced drafting, white label | from £395 | Contracts, leases and agreements drafted to your instructions for your letterhead, per document.
-- UK trade mark filing, associate rate | from £395 | UK filing and prosecution per mark. Official fees on top, at cost.
+- UK trademark filing, associate rate | from £395 | UK filing and prosecution per mark. Official fees on top, at cost.
 
 ## French Businesses  (/france)
 - UK trademark, one class | from EUR 645 | Filed at the UKIPO within 48 hours of instruction. EU marks have not covered the United Kingdom since Brexit.

@@ -31,7 +31,7 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Creator & Influencer Contract Solicitor (/creator-media-contracts): Brand deal / collaboration review from £395; Sponsorship or podcast agreement from £650; Talent management agreement from £1,100; Content licensing / UGC agreement from £650; Creator business pack from £995
 - Debt Recovery & Dispute Solicitor (/disputes-debt-recovery): Letter before action from £595; Statutory demand from £595; Response to a letter of claim from £750; Negotiated settlement from £995
 - Domain Name Dispute Solicitor (/domain-disputes): Cybersquatting demand letter from £345; Nominet DRS complaint (.uk domains) from £950; UDRP complaint (.com and global domains) from £1,450; UDRP or DRS response (defending your domain) from £1,450
-- UK & international Trademark Correspondent (/for-law-firms): Second opinion for solicitors from £650; Outsourced drafting, white label from £395; UK trade mark filing, associate rate from £395
+- UK & international Trademark Correspondent (/for-law-firms): Second opinion for solicitors from £650; Outsourced drafting, white label from £395; UK trademark filing, associate rate from £395
 - GDPR Solicitor (/gdpr-website-legal): Website legal pack from £595; Full UK GDPR pack from £1,150; Data processing agreement from £550; Legitimate interests assessment from £395; Subject access / erasure response from £550
 - GMC, NMC, GDC & HCPC Defence Solicitor (/healthcare-regulatory-defence): Initial response to the regulator from £2,500; Full written stage from £4,500; Interim order hearing from £2,500; Substantive hearing from £6,500
 - International Trademark Registration (/international-trademarks): International application (Madrid), filing from £1,250; Each additional designated country from £145; Subsequent designation / portfolio extension from £550; Central-attack risk review from £395
@@ -140,8 +140,8 @@ Company formation and incorporation, share transfers, allotments and buybacks, b
 - Section 25 Notice Received? What to Do, and the Deadline: /insights/section-25-notice-received
 - TM7 Opposition Received? Your Two Month Deadline and Options: /insights/tm7-opposition-received
 - Letter Before Action Received? Whether You Must Reply, and How: /insights/letter-before-action-received
-- Someone Is Using My Trade Mark. What Can I Actually Do?: /insights/someone-is-using-my-trade-mark
-- Non Use Revocation of a UK Trade Mark: The Five Year Rule and How to Defend It: /insights/non-use-revocation-uk-trade-mark
+- Someone Is Using My Trademark. What Can I Actually Do?: /insights/someone-is-using-my-trade-mark
+- Non Use Revocation of a UK Trademark: The Five Year Rule and How to Defend It: /insights/non-use-revocation-uk-trade-mark
 - Do I Need a UK GDPR Representative? Article 27 Explained for Non UK Businesses: /insights/uk-gdpr-representative-do-i-need-one
 - Unfair Prejudice Under Section 994: What to Do Before Anyone Mentions a Petition: /insights/unfair-prejudice-before-the-petition
 - Upward Only Rent Review Ban: What It Catches and When: /insights/upward-only-rent-review-ban
@@ -149,7 +149,7 @@ Company formation and incorporation, share transfers, allotments and buybacks, b
 - Licence to Occupy or Lease? The Test for Business Premises: /insights/licence-to-occupy-or-lease
 - Deed of Variation of a Lease: When It Becomes a New Lease: /insights/deed-of-variation-commercial-lease
 - How to Write a Letter Before Action: What It Must Contain: /insights/how-to-write-a-letter-before-action
-- UKIPO Trade Mark Search: How to Search the UK Register: /insights/ukipo-trade-mark-search
+- UKIPO Trademark Search: How to Search the UK Register: /insights/ukipo-trade-mark-search
 
 ## International and language desks
 - Ireland: /ireland
