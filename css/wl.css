@@ -1351,3 +1351,90 @@ footer.site h4,.tierlabel,.dmcol b,.readnext .k,select optgroup,.rname,footer.si
 @media(max-width:767px){
   .qq-proof{white-space:normal !important;overflow:visible !important;text-overflow:clip !important}
 }
+
+/* ================= 5 Dec 2026: contact first, everywhere ================= */
+/* quick quote form in the first screen on desktop service pages */
+@media(min-width:901px){
+  .hero .qq{display:block;margin:24px 0 4px;max-width:620px}
+  .hero .qq .qq-fee{color:#E8B54A;font-weight:600;font-size:16px;letter-spacing:.01em;margin-bottom:10px}
+  .hero .qq .qq-scope,.hero .qq .qq-proof,.hero .qq .qq-alt{display:none}
+  .hero .qq .qqform{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+  .hero .qq .qqform textarea{grid-column:1/2;min-height:50px;height:50px;resize:none}
+  .hero .qq .qq-btn{grid-column:2/3;margin:0;padding:0 16px;height:50px;font-size:15px;font-weight:600;width:100%}
+  .hero .qq .qq-micro{grid-column:1/-1;margin:2px 0 0;text-align:left;font-size:13px;color:#CFDAEA}
+  .hero .qq .qq-err{grid-column:1/-1}
+  .hero .qq .qq-wa{display:none}
+  .hero .qq ~ .cta{margin-top:14px}
+  .hero .qq ~ .cta .btn.tape{display:none}
+  .hero .qq ~ .cta .btn.ghost{padding:10px 16px;font-size:14px}
+}
+/* shared field look where the phone rules do not reach */
+@media(min-width:901px){
+  .qqform input[type=text],.qqform textarea{width:100%;padding:13px 14px;font:inherit;font-size:15px;border-radius:2px;background:rgba(255,255,255,.06);border:1px solid rgba(232,181,74,.3);color:#F5F3EE;box-sizing:border-box}
+  .qqform input::placeholder,.qqform textarea::placeholder{color:#A9B7CC}
+  .qqform input:focus,.qqform textarea:focus{border-color:#E8B54A;outline:none}
+  .qq-ok{color:#E8B54A;font-size:15px;line-height:1.55;padding:12px 0}
+  .qq-err{color:#E8B54A;font-size:13px;margin:4px 0 0}
+}
+/* guides: a photograph under the title and a quote box after the short answer */
+.article .gphoto{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;margin:22px 0 8px;border-radius:2px}
+.qq.qq-guide{display:block;margin:28px 0 8px;padding:20px 22px;border:1px solid rgba(232,181,74,.45);background:#0E2140;border-radius:2px}
+.qq-guide .qq-fee{color:#E8B54A;font-weight:600;font-size:17px;margin:0 0 12px;white-space:normal !important}
+.qq-guide .qqform{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+.qq-guide .qqform textarea{grid-column:1/-1;min-height:50px;resize:vertical}
+.qq-guide .qq-btn{grid-column:1/-1;width:100%;padding:15px 14px;font-size:16px;font-weight:600;margin:0}
+.qq-guide .qq-micro{grid-column:1/-1;margin:2px 0 0;text-align:center;font-size:13px;color:#CFDAEA}
+.qq-guide .qq-wa{display:block;margin:10px 0 0;font-size:13.5px;color:#CFDAEA;text-align:center}
+.qq-guide .qq-wa a{color:#F5F3EE;text-decoration:underline;text-underline-offset:2px}
+.article .qq-guide p{margin-top:0;font-size:13.5px}
+#qq{scroll-margin-top:90px}
+@media(max-width:900px){
+  .article .gphoto{aspect-ratio:16/9;margin-top:16px}
+  .qq.qq-guide{padding:16px 14px;margin-top:22px}
+  .qq-guide .qqform{display:flex;flex-direction:column;gap:9px}
+  .qq-guide .qqform textarea{width:100%;padding:14px;font:inherit;font-size:16px;border-radius:2px;background:rgba(255,255,255,.06);border:1px solid rgba(232,181,74,.3);color:#F5F3EE;box-sizing:border-box}
+}
+
+/* footer: practice areas sorted into short named groups; on phones each group opens on tap */
+footer.site .fcols{grid-template-columns:1.25fr 1fr 1fr 1fr 1fr;gap:32px}
+footer.site .fbrand p{font-size:13.5px;text-align:left}
+footer.site .fg+.fg{margin-top:32px}
+footer.site .fg h4{margin:0 0 12px}
+footer.site .fg button{all:unset;font:inherit;color:inherit;letter-spacing:inherit;display:block;cursor:default}
+footer.site .fg-n{display:none}
+footer.site .fg-l a{font-size:13.5px;line-height:1.35;margin-bottom:8px;color:#D3DAE6}
+footer.site .fg-l a:hover{color:#E8B54A}
+@media(max-width:1000px) and (min-width:641px){footer.site .fcols{grid-template-columns:1fr 1fr;gap:32px 28px}footer.site .fbrand{grid-column:1/-1}}
+@media(max-width:640px){
+  footer.site .fcols{grid-template-columns:1fr;gap:0}
+  footer.site .fbrand{margin-bottom:24px}
+  footer.site .fg,footer.site .fg+.fg{margin:0;border-top:1px solid rgba(245,243,238,.10)}
+  footer.site .fcol:last-child .fg:last-child{border-bottom:1px solid rgba(245,243,238,.10)}
+  footer.site .fg h4{margin:0;font-size:15px}
+  footer.site .fjs .fg button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;cursor:pointer;box-sizing:border-box}
+  footer.site .fjs .fg button:focus-visible{outline:2px solid #E8B54A;outline-offset:2px}
+  footer.site .fjs .fg-n{display:inline-flex;align-items:center;gap:10px;color:#A9B7CC;font-weight:400;font-variant-numeric:tabular-nums}
+  footer.site .fjs .fg-n::after{content:"";width:8px;height:8px;border-right:1.5px solid #E8B54A;border-bottom:1.5px solid #E8B54A;transform:rotate(45deg) translateY(-3px);transition:transform .2s cubic-bezier(.2,.7,.2,1)}
+  footer.site .fjs .fg.open .fg-n::after{transform:rotate(225deg) translate(-2px,-1px)}
+  footer.site .fjs .fg-l{display:none;padding:0 0 16px}
+  footer.site .fjs .fg.open .fg-l{display:block}
+  footer.site .fg-l{padding:0 0 16px}
+  footer.site .fg-l a{font-size:15px;margin:0;padding:10px 0}
+}
+
+/* desktop: the quick quote form sits as a card at the top of the right column, photograph beneath (moved by wl.js) */
+@media(min-width:901px){
+  .hero.qq-side .wrap{align-items:start}
+  .hero.qq-side .art{display:flex;flex-direction:column;gap:18px;overflow:visible}
+  .hero.qq-side .art .qq{display:block;margin:0;max-width:none;padding:22px 22px 18px;background:#0E2140;border:1px solid rgba(232,181,74,.45);border-radius:2px}
+  .hero.qq-side .art .qq .qq-fee{font-size:17px;margin:0 0 6px;white-space:normal;line-height:1.35}
+  .hero.qq-side .art .qq .qq-scope{display:block;color:#CFDAEA;font-size:13.5px;line-height:1.5;margin:0 0 14px}
+  .hero.qq-side .art .qqform{display:flex;flex-direction:column;gap:10px}
+  .hero.qq-side .art .qqform textarea{height:auto;min-height:64px;resize:vertical}
+  .hero.qq-side .art .qq-btn{height:auto;padding:15px 14px;font-size:16px}
+  .hero.qq-side .art .qq-micro{text-align:center}
+  .hero.qq-side .art .qq-wa{display:block;margin:10px 0 0;font-size:13px;color:#CFDAEA;text-align:center}
+  .hero.qq-side .art .qq-wa a{color:#F5F3EE;text-decoration:underline;text-underline-offset:2px}
+  .hero.qq-side .art img.photo{height:210px !important;object-fit:cover}
+  .hero.qq-side .cta .btn.tape{display:none}
+}
