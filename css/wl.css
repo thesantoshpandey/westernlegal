@@ -1438,3 +1438,28 @@ footer.site .fg-l a:hover{color:#E8B54A}
   .hero.qq-side .art img.photo{height:210px !important;object-fit:cover}
   .hero.qq-side .cta .btn.tape{display:none}
 }
+
+/* ================= 5 Dec 2026: inner pages, photographs below the first screen ================= */
+/* the "fast" note becomes a photograph band: words on the shaded side, the picture left natural on the other */
+.fastnote{position:relative;border:0 !important;max-width:none !important;margin:40px 0 0 !important;padding:46px 44px !important;text-align:left !important;border-radius:2px;overflow:hidden;
+  background:linear-gradient(90deg,rgba(8,20,40,.95) 0%,rgba(8,20,40,.86) 42%,rgba(8,20,40,.18) 100%),url(/img/band-night-offices-windows.jpg) 70% 40%/cover no-repeat !important}
+.fastnote .k{display:block;color:#E8B54A !important;font-size:14px !important;text-align:left}
+.fastnote p{text-align:left !important;color:#F5F3EE !important;font-size:21px !important;font-weight:300 !important;line-height:1.45 !important;max-width:580px;margin:10px 0 0 !important}
+.fastnote p a{color:#E8B54A !important;text-decoration:underline;text-underline-offset:3px}
+.article .fastnote p{font-size:19px !important}
+@media(max-width:700px){
+  .fastnote{padding:30px 20px 150px !important;background:linear-gradient(180deg,rgba(8,20,40,.96) 0%,rgba(8,20,40,.88) 52%,rgba(8,20,40,.1) 100%),url(/img/band-night-offices-windows.jpg) 30% 100%/cover no-repeat !important}
+  .fastnote p{font-size:18px !important}
+}
+/* read next: cards with a photograph each */
+.readnext.rn-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 20px;padding-top:24px;margin-top:44px}
+.readnext.rn-cards .k{grid-column:1/-1;margin-bottom:-6px}
+.readnext.rn-cards a{display:block;margin:0;font-size:14.5px;font-weight:400;line-height:1.4;color:#F5F3EE}
+.readnext.rn-cards a img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px;margin-bottom:10px;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .2s}
+.readnext.rn-cards a{overflow:hidden}
+.readnext.rn-cards a:hover img{opacity:.88}
+.readnext.rn-cards a:hover span{color:#E8B54A}
+.article .readnext.rn-cards{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.readnext.rn-cards,.article .readnext.rn-cards{grid-template-columns:1fr 1fr;gap:20px 14px;padding:18px 0 0}.readnext.rn-cards a{font-size:13.5px}}
+.article .fastnote{background:linear-gradient(90deg,rgba(8,20,40,.96) 0%,rgba(8,20,40,.9) 62%,rgba(8,20,40,.3) 100%),url(/img/band-night-offices-windows.jpg) 70% 40%/cover no-repeat !important}
+.article .fastnote p{max-width:470px}
