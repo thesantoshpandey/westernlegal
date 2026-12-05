@@ -349,3 +349,7 @@
 
 /* lead guide: a deeper shade under its words so they read on any photograph */
 .hi .hb-guide-lead .hb-ph::before{background:linear-gradient(180deg,rgba(8,20,40,0) 18%,rgba(8,20,40,.82) 52%,rgba(8,20,40,.96) 100%)}
+
+/* guide thumbnails: frame the supplied photographs */
+.hi img[src*="thumb-city-cranes"]{object-position:50% 38%}
+.hi img[src*="thumb-earth-night"]{object-position:40% 62%}
