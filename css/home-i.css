@@ -353,3 +353,30 @@
 /* guide thumbnails: frame the supplied photographs */
 .hi img[src*="thumb-city-cranes"]{object-position:50% 38%}
 .hi img[src*="thumb-earth-night"]{object-position:40% 62%}
+
+/* footer: practice areas sorted into short named groups; on phones each group opens on tap */
+footer.site .fcols{grid-template-columns:1.25fr 1fr 1fr 1fr 1fr;gap:32px}
+footer.site .fbrand p{font-size:13.5px;text-align:left}
+footer.site .fg+.fg{margin-top:32px}
+footer.site .fg h4{margin:0 0 12px}
+footer.site .fg button{all:unset;font:inherit;color:inherit;letter-spacing:inherit;display:block;cursor:default}
+footer.site .fg-n{display:none}
+footer.site .fg-l a{font-size:13.5px;line-height:1.35;margin-bottom:8px;color:#D3DAE6}
+footer.site .fg-l a:hover{color:#E8B54A}
+@media(max-width:1000px) and (min-width:641px){footer.site .fcols{grid-template-columns:1fr 1fr;gap:32px 28px}footer.site .fbrand{grid-column:1/-1}}
+@media(max-width:640px){
+  footer.site .fcols{grid-template-columns:1fr;gap:0}
+  footer.site .fbrand{margin-bottom:24px}
+  footer.site .fg,footer.site .fg+.fg{margin:0;border-top:1px solid rgba(245,243,238,.10)}
+  footer.site .fcol:last-child .fg:last-child{border-bottom:1px solid rgba(245,243,238,.10)}
+  footer.site .fg h4{margin:0;font-size:15px}
+  footer.site .fjs .fg button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;cursor:pointer;box-sizing:border-box}
+  footer.site .fjs .fg button:focus-visible{outline:2px solid #E8B54A;outline-offset:2px}
+  footer.site .fjs .fg-n{display:inline-flex;align-items:center;gap:10px;color:#A9B7CC;font-weight:400;font-variant-numeric:tabular-nums}
+  footer.site .fjs .fg-n::after{content:"";width:8px;height:8px;border-right:1.5px solid #E8B54A;border-bottom:1.5px solid #E8B54A;transform:rotate(45deg) translateY(-3px);transition:transform .2s cubic-bezier(.2,.7,.2,1)}
+  footer.site .fjs .fg.open .fg-n::after{transform:rotate(225deg) translate(-2px,-1px)}
+  footer.site .fjs .fg-l{display:none;padding:0 0 16px}
+  footer.site .fjs .fg.open .fg-l{display:block}
+  footer.site .fg-l{padding:0 0 16px}
+  footer.site .fg-l a{font-size:15px;margin:0;padding:10px 0}
+}
