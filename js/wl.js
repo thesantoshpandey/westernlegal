@@ -444,3 +444,26 @@
     b.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' ') t(e); });
   });
 })();
+
+/* Footer groups: on phones each practice group opens on tap (5 Dec 2026) */
+(function(){
+  var f=document.querySelector('footer.site .fcols'); if(!f || f.classList.contains('fjs')) return;
+  f.classList.add('fjs');
+  [].forEach.call(f.querySelectorAll('.fg button'),function(b){
+    b.addEventListener('click',function(){ var o=b.getAttribute('aria-expanded')==='true'; b.setAttribute('aria-expanded',o?'false':'true'); b.closest('.fg').classList.toggle('open',!o); });
+  });
+})();
+
+/* Desktop: move the quick quote form to the top of the hero's right column so it is in the first screen (5 Dec 2026) */
+(function(){
+  var q=document.getElementById('qq'), h=document.querySelector('section.hero');
+  if(!q || !h || q.classList.contains('qq-guide') || !h.contains(q) || !window.matchMedia) return;
+  var art=h.querySelector('.art'); if(!art) return;
+  var home=q.parentNode, next=q.nextSibling, mq=window.matchMedia('(min-width:901px)');
+  function place(){
+    if(mq.matches){ if(q.parentNode!==art){ art.insertBefore(q,art.firstChild); h.classList.add('qq-side'); } }
+    else if(q.parentNode===art){ home.insertBefore(q,next); h.classList.remove('qq-side'); }
+  }
+  place();
+  if(mq.addEventListener) mq.addEventListener('change',place); else if(mq.addListener) mq.addListener(place);
+})();
