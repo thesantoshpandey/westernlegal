@@ -111,12 +111,26 @@ LANES = {
    wa_text='Hi, I need a trade mark solicitor. I saw your ad.',
    img=('/img/band-trademark-desk.jpg','A trade mark certificate on a desk'),
  ),
+ 'property-dispute-solicitor': dict(
+   title='Property dispute solicitor, commercial leases, fixed fee in writing',
+   term='property dispute solicitor',
+   h1='Need a property dispute solicitor?',
+   sub='Fixed fee, in writing, fast. Commercial lease disputes, landlord and tenant, dilapidations, renewals and forfeiture, handled by a solicitor of England and Wales with the fee agreed before anything starts. Boundary and neighbour disputes are not taken.',
+   matter='Property dispute (commercial lease, landlord and tenant)',
+   page='/landlord-solicitor',
+   lead=('Commercial: renewal, dilapidations, forfeiture advice', 'Commercial: renewal, dilapidations, forfeiture advice'),
+   fees=[('Commercial lease dispute: renewal, dilapidations, forfeiture','Commercial: renewal, dilapidations, forfeiture advice'),('Section 25 notice assessment','Section 25 notice assessment','/commercial-lease-solicitor'),('Letter before action','Letter before action','/disputes-debt-recovery'),('Rent arrears letter','Rent arrears letter'),('Possession advice, ground and notice checked','Possession advice, ground and notice checked')],
+   steps=[('Send the lease and the letters','The lease, the notice or the correspondence so far, with the form or on WhatsApp. One line on the dispute is enough.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Your position in writing','A written view on the lease and the law, then the letter, notice or response drafted on letterhead. Most work done the same day.')],
+   faqs=[('Which property disputes are taken?','Commercial lease disputes between landlord and tenant: renewals, section 25 notices, dilapidations, forfeiture, rent arrears, possession. Boundary, neighbour, co owner and inheritance disputes are not taken.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need a property dispute solicitor for a commercial lease. I saw your ad.',
+   img=('/img/hero-commercial-lease-renewal.jpg','A commercial building with a to let sign'),
+ ),
 }
 
 
 def page_html(slug, L):
-    lead = price(L['page'], L['lead'][1])
-    fee_rows = ''.join(f'<div class="fee-row"><span>{H.escape(name)}</span><b>{H.escape(price(L["page"], prod)["fee"])}</b></div>' for name, prod in L['fees'])
+    lead = price(L.get('lead_page', L['page']), L['lead'][1])
+    fee_rows = ''.join(f'<div class="fee-row"><span>{H.escape(f[0])}</span><b>{H.escape(price(f[2] if len(f)>2 else L["page"], f[1])["fee"])}</b></div>' for f in L['fees'])
     steps = ''.join(f'<div class="step"><span class="n">{i+1}</span><b>{H.escape(a)}</b><p>{H.escape(b)}</p></div>' for i,(a,b) in enumerate(L['steps']))
     faqs = ''.join(f'<details><summary>{H.escape(q)}</summary><p>{H.escape(a)}</p></details>' for q,a in L['faqs'])
     wa = f'https://wa.me/{WA}?text=' + re.sub(r'[^A-Za-z0-9%]', lambda m: '%%%02X' % ord(m.group()), L['wa_text'])
