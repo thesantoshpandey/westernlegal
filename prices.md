@@ -1,5 +1,5 @@
 # Western Legal master price list
-Generated 2026-12-07 from the live schedules. 427 rows across 67 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
@@ -92,6 +92,8 @@ Generated 2026-12-07 from the live schedules. 427 rows across 67 pages. No VAT. 
 ## Corporate Solicitor  (/corporate-company)
 - Shareholder / partnership agreement | from £1,650 | Leaver provisions, drag and tag, reserved matters, deadlock, the clauses that decide real fallouts.
 - Heads of terms | from £650 | Drafted or reviewed before the lawyers on both sides start the meter running.
+- Share purchase agreement | from £1,000 | Drafted or reviewed for the buyer or the seller: price, warranties, indemnities and completion steps.
+- Share sale package | from £1,700 | The share purchase agreement with the disclosure letter, board minutes, stock transfer forms and completion documents.
 
 ## Creator & Influencer Contract Solicitor  (/creator-media-contracts)
 - Brand deal / collaboration review | from £395 | The agreement marked up with a plain-English note: usage rights, exclusivity, payment terms, approval loops and the traps.

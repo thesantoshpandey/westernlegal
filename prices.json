@@ -7,7 +7,7 @@
   "Instant pay exists for UK trade mark filing only (one, two or three classes). Everything else is quote first.",
   "If a figure is not in this file it is not a Western Legal price."
  ],
- "count": 427,
+ "count": 429,
  "rows": [
   {
    "page": "/ar",
@@ -505,6 +505,20 @@
    "product": "Heads of terms",
    "scope": "Drafted or reviewed before the lawyers on both sides start the meter running.",
    "fee": "from £650"
+  },
+  {
+   "page": "/corporate-company",
+   "page_title": "Corporate Solicitor",
+   "product": "Share purchase agreement",
+   "scope": "Drafted or reviewed for the buyer or the seller: price, warranties, indemnities and completion steps.",
+   "fee": "from £1,000"
+  },
+  {
+   "page": "/corporate-company",
+   "page_title": "Corporate Solicitor",
+   "product": "Share sale package",
+   "scope": "The share purchase agreement with the disclosure letter, board minutes, stock transfer forms and completion documents.",
+   "fee": "from £1,700"
   },
   {
    "page": "/creator-media-contracts",
