@@ -39,7 +39,7 @@ LANES = {
    steps=[('Tell us the deal','Who holds what, who runs the company, and what you want to happen on exit, deadlock or a leaver. One line is enough to start.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Agreement in writing','Leaver provisions, drag and tag, reserved matters, deadlock and pre emption drafted to your deal, with matching articles where needed. Most work done the same day.')],
    faqs=[('Do we need a shareholders agreement if we have articles?','Articles are public and generic. The agreement is private and decides the things that cause real fallouts: leavers, deadlock, reserved matters, valuation on exit.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
    wa_text='Hi, I need a shareholders agreement solicitor. I saw your ad.',
-   img=('/img/hero-corporate.jpg','A boardroom table'),
+   img=('/img/hero-corporate-room.jpg','A meeting room with a long table'),
  ),
  'debt-recovery-solicitor': dict(
    title='Debt recovery solicitor, fixed fee letter before action',
@@ -53,7 +53,7 @@ LANES = {
    steps=[('Send the invoice or claim','The invoice, contract or letter you have received, with the form or on WhatsApp. One line on what is owed is enough.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Letter on letterhead','A protocol compliant letter before action or statutory demand, the debt particularised and a deadline set. Most work done the same day.')],
    faqs=[('What does a letter before action do?','It is the formal pre action step the court expects before a claim, on solicitor letterhead, with the debt set out and a deadline. Many debtors pay at this stage.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
    wa_text='Hi, I need a debt recovery solicitor. I saw your ad.',
-   img=('/img/fresh-disputes-debt-recovery.jpg','Invoices and a ledger on a desk'),
+   img=('/img/hero-debt-calculator.jpg','A calculator, coins and a notepad on a desk'),
  ),
  'defamation-solicitor': dict(
    title='Defamation solicitor, fixed fee takedown and pre action letters',
@@ -67,7 +67,7 @@ LANES = {
    steps=[('Send the post, review or letter','A link or screenshot of what was published, or the letter you have received, with the form or on WhatsApp.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Letter on letterhead','To the platform, publisher or author, with the legal basis set out properly, or a measured response to the claim against you. Most work done the same day.')],
    faqs=[('Can a review or post be taken down?','Often, where it is defamatory, breaches data protection or impersonates you. The letter sets out the basis the platform or publisher has to act on.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
    wa_text='Hi, I need a defamation solicitor. I saw your ad.',
-   img=('/img/hero-reputation.jpg','A newspaper and a phone on a desk'),
+   img=('/img/hero-reputation-tiles.jpg','Letter tiles spelling social media'),
  ),
  'gmc-solicitor': dict(
    title='GMC, NMC and GDC defence solicitor, fixed fee in writing',
@@ -81,7 +81,7 @@ LANES = {
    steps=[('Send the regulator letter','The letter or email from the GMC, NMC, GDC or HCPC, with the form or on WhatsApp. Nothing else is needed to start.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Your response, framed properly','Your account set out, insight demonstrated, escalation headed off where possible. The first letter is the most important document in the case. Most work done the same day.')],
    faqs=[('Should I reply to the regulator myself?','The first response frames the whole investigation. A response prepared with a solicitor sets out your account and insight in the way the regulator expects to see it.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The written stages are handled entirely by email and WhatsApp. Hearings are prepared the same way, with remote representation where permitted.')],
    wa_text='Hi, I need a GMC defence solicitor. I saw your ad.',
-   img=('/img/fresh-healthcare-regulatory-defence.jpg','A clinician at a desk with papers'),
+   img=('/img/hero-healthcare-theatre.jpg','Gloved hands passing a surgical instrument'),
  ),
  'construction-adjudication-solicitor': dict(
    title='Construction adjudication solicitor, fixed fee in writing',
@@ -95,21 +95,21 @@ LANES = {
    steps=[('Send the contract and the notices','The contract, the payment application and any notices served, with the form or on WhatsApp. One line on the dispute is enough.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Written view, then the documents','Prospects, the right dispute to refer, timetable and cost in writing, then the notice and referral drafted and served. Most work done the same day.')],
    faqs=[('What is a smash and grab adjudication?','A claim for the sum applied for where no valid payment or pay less notice was served in time. The notices decide it, which is why they are checked first.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. Adjudication is a documents process on a 28 day timetable and is handled entirely in writing, by email and WhatsApp.')],
    wa_text='Hi, I need a construction adjudication solicitor. I saw your ad.',
-   img=('/img/hero-construction-adjudication.jpg','A construction site with cranes'),
+   img=('/img/thumb-city-cranes.jpg','Tower cranes over a building site in the City of London'),
  ),
  'trade-mark-solicitor': dict(
-   title='Trade mark solicitor, UK filing from £555 fixed fee',
-   term='trade mark solicitor',
-   h1='Need a trade mark solicitor?',
-   sub='Fixed fee, in writing, fast. A solicitor of England and Wales searches, files and defends your UK and international trade marks, with the fee agreed before anything starts and the UKIPO fee included.',
+   title='Trademark solicitor, UK filing from £555 fixed fee',
+   term='trademark solicitor',
+   h1='Need a trademark solicitor?',
+   sub='Fixed fee, in writing, fast. A solicitor of England and Wales searches, files and defends your UK and international trademarks, with the fee agreed before anything starts and the UKIPO fee included.',
    matter='UK trade mark',
    page='/trademarks',
    lead=('UK trademark, one class', 'UK trademark, one class'),
-   fees=[('UK trade mark, one class','UK trademark, one class'),('UK trade mark, two classes','UK trademark, two classes'),('UK trade mark, three classes','UK trademark, three classes'),('International filing, US and 100 countries','International / Madrid filing'),('Opposition defence','Opposition defence'),('Cease and desist letter','Cease & desist / enforcement letter')],
+   fees=[('UK trademark, one class','UK trademark, one class'),('UK trademark, two classes','UK trademark, two classes'),('UK trademark, three classes','UK trademark, three classes'),('International filing, US and 100 countries','International / Madrid filing'),('Opposition defence','Opposition defence'),('Cease and desist letter','Cease & desist / enforcement letter')],
    steps=[('Tell us the mark','The name or logo and what you sell. One line is enough.'),('Fixed fee in writing','The fee, the classes and the scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Searched and filed','Conflict search, specification drafted, filed at the UKIPO within 48 hours of instruction, objections answered, certificate delivered.')],
    faqs=[('Does the fee include the UKIPO fee?','Yes. The one, two and three class fees include the official UKIPO class fees.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, from anywhere.')],
-   wa_text='Hi, I need a trade mark solicitor. I saw your ad.',
-   img=('/img/band-trademark-desk.jpg','A trade mark certificate on a desk'),
+   wa_text='Hi, I need a trademark solicitor. I saw your ad.',
+   img=('/img/band-neon-sign.jpg','A neon sign on a brick wall'),
  ),
  'property-dispute-solicitor': dict(
    title='Property dispute solicitor, commercial leases, fixed fee in writing',
@@ -123,7 +123,7 @@ LANES = {
    steps=[('Send the lease and the letters','The lease, the notice or the correspondence so far, with the form or on WhatsApp. One line on the dispute is enough.'),('Fixed fee in writing','The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'),('Your position in writing','A written view on the lease and the law, then the letter, notice or response drafted on letterhead. Most work done the same day.')],
    faqs=[('Which property disputes are taken?','Commercial lease disputes between landlord and tenant: renewals, section 25 notices, dilapidations, forfeiture, rent arrears, possession. Boundary, neighbour, co owner and inheritance disputes are not taken.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
    wa_text='Hi, I need a property dispute solicitor for a commercial lease. I saw your ad.',
-   img=('/img/hero-commercial-lease-renewal.jpg','A commercial building with a to let sign'),
+   img=('/img/band-corporate-2609.jpg','The glass and steel front of an office building'),
  ),
 }
 
@@ -142,7 +142,7 @@ def page_html(slug, L):
 <meta name="robots" content="noindex,nofollow,noarchive">
 <link rel="canonical" href="{canonical}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/wl.css?v=20261204a">
+<link rel="stylesheet" href="/css/wl.css?v=20261205h">
 <style>
 .lp header.site .wrap{{min-height:64px}}
 .lp .wa-top{{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}}
@@ -260,7 +260,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <footer class="site"><div class="wrap"><div class="cols"><div>
 <p class="legal-line">Western Legal is the trading name of Western Legal Corporation Limited, company number 10453250, 19 The Circle, Queen Elizabeth Street, London SE1 2JE. Work is carried out by Santosh Pandey, Solicitor of England and Wales (SRA 641612) and Solicitor (Ireland, S28750). <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/complaints">Complaints</a></p>
 </div></div></div></footer>
-<script src="/js/wl.js?v=20261204a" defer></script>
+<script src="/js/wl.js?v=20261205g" defer></script>
 <a class="wa-float" href="{wa}" target="_blank" rel="noopener" aria-label="WhatsApp us now"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.2.5 2.5.8 3.8.8 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.2 0-2.4-.3-3.5-.8l-.6-.3-4.9.9 1-4.7-.3-.6c-.9-1.6-1.4-3.4-1.4-5.3 0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.5 10.8-9.9 10.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg></a>
 </body></html>'''
 
