@@ -1,5 +1,5 @@
 # Western Legal master price list
-Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-12-07 from the live schedules. 432 rows across 68 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
@@ -510,6 +510,7 @@ Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. 
 - UK, each additional class | from £245 | Professional fee plus the UKIPO additional-class fee, included.
 - UK trademark, two classes | £800 | One application, two classes. Everything in the one class filing, both UKIPO class fees included.
 - UK trademark, three classes | £1,045 | One application, three classes. Everything in the one class filing, all three UKIPO class fees included.
+- US trademark filing (USPTO) | £1,195 | For clients outside the United States. One class, all inclusive: search, drafting, filing by a licensed US attorney and the USPTO filing fee. £450 for each additional class.
 - International / Madrid filing (US + 100 countries) | from £1,250 | One application via the UKIPO designating your chosen countries, including the United States. Full schedule on the international page.
 - Opposition defence (TM8 & evidence) | from £1,200 | Counterstatement, evidence rounds and written submissions in a UKIPO opposition.
 - Cease & desist / enforcement letter | from £595 | Solicitor-drafted infringement letter. Most infringers settle before proceedings.
@@ -550,3 +551,7 @@ Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. 
 - Letter before action to a UK company | from USD 755 | Formal demand on a business debt owed by a company in England and Wales.
 - Mediation representation and arbitration | from USD 1,840 | Position statements, written submissions and settlement drafting.
 - Arbitration clause and enforcement strategy | from USD 725 | Drafting the dispute clause so an award is enforceable where the assets are.
+
+## US Trademark Filing (USPTO)  (/us-trademark-filing)
+- US trademark filing (USPTO), one class | £1,195 | All inclusive: our preparation and clearance search on the US register, goods and services drafted from the USPTO ID Manual, specimen check, filing by a licensed US attorney who acts as attorney of record, the USPTO filing fee, and responses to minor administrative USPTO requests.
+- Each additional class | £450 | Added to the same application, on the same all inclusive basis.

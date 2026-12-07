@@ -7,7 +7,7 @@
   "Instant pay exists for UK trade mark filing only (one, two or three classes). Everything else is quote first.",
   "If a figure is not in this file it is not a Western Legal price."
  ],
- "count": 429,
+ "count": 432,
  "rows": [
   {
    "page": "/ar",
@@ -2791,6 +2791,13 @@
   {
    "page": "/trademarks",
    "page_title": "UK & EU Trademark Solicitor",
+   "product": "US trademark filing (USPTO)",
+   "scope": "For clients outside the United States. One class, all inclusive: search, drafting, filing by a licensed US attorney and the USPTO filing fee. £450 for each additional class.",
+   "fee": "£1,195"
+  },
+  {
+   "page": "/trademarks",
+   "page_title": "UK & EU Trademark Solicitor",
    "product": "International / Madrid filing (US + 100 countries)",
    "scope": "One application via the UKIPO designating your chosen countries, including the United States. Full schedule on the international page.",
    "fee": "from £1,250"
@@ -3011,6 +3018,20 @@
    "product": "Arbitration clause and enforcement strategy",
    "scope": "Drafting the dispute clause so an award is enforceable where the assets are.",
    "fee": "from USD 725"
+  },
+  {
+   "page": "/us-trademark-filing",
+   "page_title": "US Trademark Filing (USPTO)",
+   "product": "US trademark filing (USPTO), one class",
+   "scope": "All inclusive: our preparation and clearance search on the US register, goods and services drafted from the USPTO ID Manual, specimen check, filing by a licensed US attorney who acts as attorney of record, the USPTO filing fee, and responses to minor administrative USPTO requests.",
+   "fee": "£1,195"
+  },
+  {
+   "page": "/us-trademark-filing",
+   "page_title": "US Trademark Filing (USPTO)",
+   "product": "Each additional class",
+   "scope": "Added to the same application, on the same all inclusive basis.",
+   "fee": "£450"
   }
  ]
 }
