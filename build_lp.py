@@ -125,12 +125,84 @@ LANES = {
    wa_text='Hi, I need a property dispute solicitor for a commercial lease. I saw your ad.',
    img=('/img/band-corporate-2609.jpg','The glass and steel front of an office building'),
  ),
+ 'buying-or-selling-a-business-solicitor': dict(
+   title='Solicitor for buying or selling a business, fixed fee in writing',
+   term='buying or selling a business',
+   h1='Buying or selling a business?',
+   sub='Fixed fee, in writing, fast. A solicitor of England and Wales acts for the buyer or the seller on share purchases and business and asset sales, with the fee agreed in writing before anything starts.',
+   matter='Buying or selling a business (share or asset sale)',
+   page='/corporate-company',
+   fees=[('Heads of terms', 'Heads of terms'), ('Share purchase agreement, buyer or seller', '=Quoted in writing'), ('Business or asset sale agreement', '=Quoted in writing'), ('Due diligence review and written report', '=Quoted in writing'), ('Disclosure letter and completion documents', '=Quoted in writing')],
+   steps=[('Send what you have', 'The heads of terms, the offer or one line on the deal, with the form or on WhatsApp. Say whether you are buying or selling.'), ('Fixed fee in writing', 'The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'), ('The deal on paper', 'The agreement drafted or reviewed, the drafts from the other side marked up, and each point explained in writing through to completion.')],
+   faqs=[('Do you act for buyers and sellers?', 'Yes, for either side of a share purchase or a business and asset sale, from heads of terms to completion documents.'), ('Is the fee really fixed?', 'Yes. It is set for your matter once the documents are seen, agreed in writing before any work begins, and does not change after you accept it. No VAT is charged.'), ('Do we need to meet or speak?', 'No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need a solicitor for buying or selling a business. I saw your ad.',
+   img=('/img/hero-contracts-handshake.jpg', 'Two people in suits shaking hands'),
+ ),
+ 'm-and-a-solicitor': dict(
+   title='M&A solicitor, share and business sales, fixed fee in writing',
+   term='m&a solicitor',
+   h1='Need an M&A solicitor?',
+   sub='Fixed fee, in writing, fast. Share purchases, business and asset sales, due diligence and completion documents for buyers or sellers, handled by a solicitor of England and Wales with the fee agreed before anything starts.',
+   matter='M&A (share purchase, business or asset sale)',
+   page='/corporate-company',
+   fees=[('Heads of terms', 'Heads of terms'), ('Share purchase agreement', '=Quoted in writing'), ('Business or asset purchase agreement', '=Quoted in writing'), ('Due diligence review and written report', '=Quoted in writing'), ('Disclosure letter and completion documents', '=Quoted in writing')],
+   steps=[('Send the deal', 'The heads of terms, the draft agreement or one line on the transaction, with the form or on WhatsApp.'), ('Fixed fee in writing', 'The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'), ('Drafted, marked up, completed', 'Your agreement drafted or the draft from the other side marked up, due diligence reported in writing, and the completion documents prepared.')],
+   faqs=[('Which deals are taken?', 'Share purchases and business and asset sales of private companies, acting for the buyer or the seller.'), ('Is the fee really fixed?', 'Yes. It is set for your matter once the documents are seen, agreed in writing before any work begins, and does not change after you accept it. No VAT is charged.'), ('Do we need to meet or speak?', 'No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need an M&A solicitor. I saw your ad.',
+   img=('/img/hero-governance-boardroom.jpg', 'A row of chairs at a boardroom table'),
+ ),
+ 'venture-capital-solicitor': dict(
+   title='Venture capital solicitor, investment documents, fixed fee in writing',
+   term='venture capital solicitor',
+   h1='Need a venture capital solicitor?',
+   sub='Fixed fee, in writing, fast. Term sheets, subscription and investment agreements and shareholder loans for founders or investors, drafted or reviewed by a solicitor of England and Wales with the fee agreed before anything starts.',
+   matter='Investment into a company (subscription, investment or shareholder loan agreement)',
+   page='/corporate-company',
+   fees=[('Term sheet or heads of terms', 'Heads of terms'), ('Subscription or investment agreement', '=Quoted in writing'), ('Shareholder loan agreement', '=Quoted in writing'), ('Shareholders agreement', 'Shareholder / partnership agreement'), ('Articles of association, amended for the round', '=Quoted in writing')],
+   steps=[('Send the term sheet', 'The term sheet, the draft documents or one line on the round, with the form or on WhatsApp. Say whether you are the company or the investor.'), ('Fixed fee in writing', 'The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'), ('The round on paper', 'The documents drafted or reviewed, the drafts from the other side marked up, and each point explained in writing.')],
+   faqs=[('Do you find investors or raise the money?', 'No. This is the legal work on the round: the documents drafted, reviewed and negotiated in writing.'), ('Is the fee really fixed?', 'Yes. It is set for your matter once the documents are seen, agreed in writing before any work begins, and does not change after you accept it. No VAT is charged.'), ('Do we need to meet or speak?', 'No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need a solicitor for an investment round. I saw your ad.',
+   img=('/img/band-light-bulb.jpg', 'A lit filament bulb in a dark room'),
+ ),
+ 'group-structures-solicitor': dict(
+   title='Solicitor for group and holding structures, fixed fee in writing',
+   term='group structures solicitor',
+   h1='Need a solicitor for a group or holding structure?',
+   sub='Fixed fee, in writing, fast. Holding companies, group structures, shareholders agreements, articles and advice on trust structures from a solicitor of England and Wales, with the fee agreed before anything starts.',
+   matter='Company or group structure (holding structure, shareholders agreement, articles, trust structure)',
+   page='/corporate-company',
+   fees=[('Holding or group structure, written advice', '=Quoted in writing'), ('Shareholders agreement', 'Shareholder / partnership agreement'), ('Articles of association', '=Quoted in writing'), ('Trust structure, written advice', '=Quoted in writing'), ('Board and shareholder resolutions', 'Board and shareholder resolutions', '/companies-act-governance')],
+   steps=[('Send the outline', 'Who owns what today and what you want to achieve, with the form or on WhatsApp. One paragraph is enough.'), ('Fixed fee in writing', 'The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'), ('The structure in writing', 'Written advice on the structure, then the shareholders agreement, articles and resolutions drafted to put it in place.')],
+   faqs=[('What is covered?', 'Holding and group structures, shareholders agreements, articles of association and advice on trust structures.'), ('Is the fee really fixed?', 'Yes. It is set for your matter once the documents are seen, agreed in writing before any work begins, and does not change after you accept it. No VAT is charged.'), ('Do we need to meet or speak?', 'No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need a solicitor for a group or holding structure. I saw your ad.',
+   img=('/img/hero-city.jpg', 'The City of London from above'),
+ ),
+ 'tax-solicitor': dict(
+   title='Tax solicitor, written tax advice, fixed fee in writing',
+   term='tax solicitor',
+   h1='Need a tax solicitor?',
+   sub='Fixed fee, in writing, fast. Written tax advice from a solicitor of England and Wales on a share or business sale, an investment, a group structure or a single question, with the fee agreed before anything starts.',
+   matter='Tax advice (deal, structure or single question)',
+   page='/corporate-company',
+   fees=[('Written tax advice, one question', '=Quoted in writing'), ('Tax advice on a share or business sale', '=Quoted in writing'), ('Tax advice on an investment round', '=Quoted in writing'), ('Tax advice on a group or holding structure', '=Quoted in writing')],
+   steps=[('Send the question', 'The question, the deal or the structure in a few lines, with the form or on WhatsApp. Attach any document it turns on.'), ('Fixed fee in writing', 'The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'), ('Your advice in writing', 'A written answer on your facts, by email.')],
+   faqs=[('Is this advice or filing?', 'Advice, in writing. Tax returns are not prepared or filed.'), ('Is the fee really fixed?', 'Yes. It is set for your matter once the documents are seen, agreed in writing before any work begins, and does not change after you accept it. No VAT is charged.'), ('Do we need to meet or speak?', 'No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
+   wa_text='Hi, I need a tax solicitor. I saw your ad.',
+   img=('/img/hero-debt-calculator.jpg', 'A calculator, coins and a notepad on a desk'),
+ ),
 }
 
 
 def page_html(slug, L):
-    lead = price(L.get('lead_page', L['page']), L['lead'][1])
-    fee_rows = ''.join(f'<div class="fee-row"><span>{H.escape(f[0])}</span><b>{H.escape(price(f[2] if len(f)>2 else L["page"], f[1])["fee"])}</b></div>' for f in L['fees'])
+    # A fee given as '=text' is shown as written (a lane with no published figure yet); anything else is looked up in prices.json
+    def fee_of(f):
+        return f[1][1:] if f[1].startswith('=') else price(f[2] if len(f)>2 else L["page"], f[1])["fee"]
+    if L.get('lead'):
+        lead = price(L.get('lead_page', L['page']), L['lead'][1])
+        lead_line = f'<div class="qq-fee">{H.escape(lead["product"])}: {H.escape(lead["fee"])} · No VAT</div><div class="qq-scope">{H.escape(lead["scope"])}</div>'
+    else:
+        lead_line = ''
+    fee_rows = ''.join(f'<div class="fee-row"><span>{H.escape(f[0])}</span><b>{H.escape(fee_of(f))}</b></div>' for f in L['fees'])
     steps = ''.join(f'<div class="step"><span class="n">{i+1}</span><b>{H.escape(a)}</b><p>{H.escape(b)}</p></div>' for i,(a,b) in enumerate(L['steps']))
     faqs = ''.join(f'<details><summary>{H.escape(q)}</summary><p>{H.escape(a)}</p></details>' for q,a in L['faqs'])
     wa = f'https://wa.me/{WA}?text=' + re.sub(r'[^A-Za-z0-9%]', lambda m: '%%%02X' % ord(m.group()), L['wa_text'])
@@ -226,7 +298,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <div class="qq" id="qq">
 <div class="qq-head">Get your fixed fee in writing</div>
 <div class="qq-sub">One line on what you need. The fee and scope come back by email, usually within the hour.</div>
-<div class="qq-fee">{H.escape(lead['product'])}: {H.escape(lead['fee'])} · No VAT</div><div class="qq-scope">{H.escape(lead['scope'])}</div>
+{lead_line}
 <div class="qq-fixed">Fixed fee, quoted in writing within the hour · No VAT</div>
 <form class="qqform" id="qqform" novalidate onsubmit="return false" data-mode="short:true" data-endpoint="/api/lead">
 <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
