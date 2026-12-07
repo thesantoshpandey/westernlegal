@@ -33,7 +33,7 @@ Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. 
 - Bespoke commercial agreement | from £1,250 | Supply, services, distribution, consultancy, licensing or franchise agreements, drafted to your deal.
 - Terms & conditions | from £650 | B2B or B2C trading terms, or website and SaaS terms with privacy and cookie policies.
 - NDA / confidentiality agreement | from £245 | One way or mutual, drafted to your deal, 48 hour turnaround.
-- Shareholder / partnership agreement | from £1,650 | Leaver provisions, drag and tag, reserved matters, deadlock, the clauses that decide real fallouts.
+- Shareholder / partnership agreement | from £700 | Leaver provisions, drag and tag, reserved matters, deadlock, the clauses that decide real fallouts.
 - Board and shareholder resolutions | from £295 | Minutes and resolutions drafted for the decision you are taking, Companies Act compliant.
 - Lease review & risk report (tenant or landlord) | from £750 | Full markup of the draft lease plus a plain English report on repair, rent review, break, alienation and guarantee.
 - Letter before action | from £595 | A compliant pre action letter under the applicable protocol, on solicitor letterhead, with the debt or claim properly set out.
@@ -54,7 +54,7 @@ Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. 
 - Terms & conditions | from £650 | B2B or B2C trading terms, or website/SaaS terms with privacy and cookie policies.
 - Contract review & markup | from £595 | Incoming contract reviewed with a written risk note and negotiation points. Credited against drafting if upgraded.
 - Bespoke commercial agreement | from £1,250 | Supply, services, distribution, consultancy, licensing, franchise, intermediary/IMFPA, loan or guarantee, drafted from your deal terms.
-- Shareholder or partnership agreement | from £1,650 | Including leaver, drag/tag, reserved matters and deadlock provisions for a standard private company.
+- Shareholder or partnership agreement | from £700 | Including leaver, drag/tag, reserved matters and deadlock provisions for a standard private company.
 
 ## Commercial Lease Renewal Solicitor  (/commercial-lease-renewal)
 - Section 25 notice assessment | £495 | Notice and lease read, 1954 Act and validity checked, termination date and court deadline identified, written view on your options.
@@ -90,7 +90,7 @@ Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. 
 - Enforcement and next steps | from £650 | The decision enforced, or the true-value battle planned, with counsel instructed where court proceedings are needed.
 
 ## Corporate Solicitor  (/corporate-company)
-- Shareholder / partnership agreement | from £1,650 | Leaver provisions, drag and tag, reserved matters, deadlock, the clauses that decide real fallouts.
+- Shareholder / partnership agreement | from £700 | Leaver provisions, drag and tag, reserved matters, deadlock, the clauses that decide real fallouts.
 - Heads of terms | from £650 | Drafted or reviewed before the lawyers on both sides start the meter running.
 - Share purchase agreement | from £1,000 | Drafted or reviewed for the buyer or the seller: price, warranties, indemnities and completion steps.
 - Share sale package | from £1,700 | The share purchase agreement with the disclosure letter, board minutes, stock transfer forms and completion documents.
@@ -276,7 +276,7 @@ Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. 
 - Trademark opposition defence | EUR 1,405 | TM8 and evidence rounds, fixed for the whole defence.
 
 ## 日本企業の英国進出・英国取引  (/ja)
-- 株主間契約 | £1,650から | 退出条項、ドラッグ・タグ、重要事項の承認、デッドロックなど、紛争時に効く条項
+- 株主間契約 | £700から | 退出条項、ドラッグ・タグ、重要事項の承認、デッドロックなど、紛争時に効く条項
 - 英国商標出願（1区分） | £555から | 先行商標調査、指定商品・役務の作成、UKIPOへの出願（48時間以内）、標準的な応答、登録証。UKIPO官庁手数料込み
 - 追加区分（1区分ごと） | £245から | 報酬とUKIPOの追加区分手数料を含みます
 - 先行商標調査 | 1件£150 | 1件£150、書面で見解をお伝えします（30日以内のご依頼で出願料金に全額充当）。出願する商標の調査は£555の出願料金に含まれます
@@ -411,7 +411,7 @@ Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. 
 - Board minutes and resolutions pack | £245 | Companies Act compliant minutes and resolutions to put the corporate record beyond argument.
 
 ## Shareholders Agreement Solicitor  (/shareholders-agreement)
-- Shareholder / partnership agreement | from £1,650 | Leaver provisions, drag and tag, reserved matters, deadlock, pre emption and valuation on exit: the clauses that decide real fallouts.
+- Shareholder / partnership agreement | from £700 | Leaver provisions, drag and tag, reserved matters, deadlock, pre emption and valuation on exit: the clauses that decide real fallouts.
 - Heads of terms | from £650 | Drafted or reviewed before the lawyers on both sides start the meter running.
 - Board and shareholder resolutions | from £295 | Minutes and resolutions drafted for the decision you are taking, Companies Act compliant, including adopting articles to match the agreement.
 
@@ -488,7 +488,7 @@ Generated 2026-12-07 from the live schedules. 429 rows across 67 pages. No VAT. 
 - International transfers | from £750 | Transfers to the EU, the UK or third countries, with the safeguards they need.
 
 ## Türk Şirketleri için İngiltere'de Marka ve Sözleşme  (/tr)
-- Ortaklar sözleşmesi (shareholders' agreement) | £1,650'den itibaren | Çıkış hükümleri, drag along ve tag along hakları, önemli kararlarda onay, kilitlenme (deadlock) gibi uyuşmazlıkta işe yarayan hükümler
+- Ortaklar sözleşmesi (shareholders' agreement) | £700'den itibaren | Çıkış hükümleri, drag along ve tag along hakları, önemli kararlarda onay, kilitlenme (deadlock) gibi uyuşmazlıkta işe yarayan hükümler
 - Birleşik Krallık marka başvurusu (1 sınıf) | £555'ten itibaren | Önceki marka araştırması, mal ve hizmet listesi, 48 saat içinde UKIPO'ya başvuru, standart yazışmalar, tescil belgesi. UKIPO resmi harcı dahil
 - Ek sınıf (her biri) | £245'ten itibaren | Ücret ve UKIPO ek sınıf harcı dahil
 - Önceki marka araştırması | Araştırma başı £150 | Her araştırma £150, görüş yazılı olarak iletilir (30 gün içinde başvuru yapılırsa başvuru ücretinden düşülür). Başvurusu yapılan markanın araştırması £555 başvuru ücretine dahildir
