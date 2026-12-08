@@ -7,7 +7,7 @@
   "Instant pay exists for UK trade mark filing only (one, two or three classes). Everything else is quote first.",
   "If a figure is not in this file it is not a Western Legal price."
  ],
- "count": 432,
+ "count": 437,
  "rows": [
   {
    "page": "/ar",
@@ -3032,6 +3032,41 @@
    "product": "Each additional class",
    "scope": "Added to the same application, on the same all inclusive basis.",
    "fee": "£450"
+  },
+  {
+   "page": "/a/estate-planning-solicitor",
+   "page_title": "Estate planning solicitor, trusts and inheritance tax planning, fixed fee in writing",
+   "product": "Inheritance tax planning, written advice",
+   "scope": "",
+   "fee": "from £1,800"
+  },
+  {
+   "page": "/a/estate-planning-solicitor",
+   "page_title": "Estate planning solicitor, trusts and inheritance tax planning, fixed fee in writing",
+   "product": "Bare trust, deed drafted",
+   "scope": "",
+   "fee": "from £840"
+  },
+  {
+   "page": "/a/estate-planning-solicitor",
+   "page_title": "Estate planning solicitor, trusts and inheritance tax planning, fixed fee in writing",
+   "product": "Discretionary or life interest trust, with advice",
+   "scope": "",
+   "fee": "from £2,640"
+  },
+  {
+   "page": "/a/estate-planning-solicitor",
+   "page_title": "Estate planning solicitor, trusts and inheritance tax planning, fixed fee in writing",
+   "product": "Declaration of trust",
+   "scope": "",
+   "fee": "from £600"
+  },
+  {
+   "page": "/a/estate-planning-solicitor",
+   "page_title": "Estate planning solicitor, trusts and inheritance tax planning, fixed fee in writing",
+   "product": "Family investment company, structure and documents",
+   "scope": "",
+   "fee": "from £8,400"
   }
  ]
 }

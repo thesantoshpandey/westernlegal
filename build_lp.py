@@ -173,7 +173,7 @@ LANES = {
    sub='Fixed fee, in writing, fast. Trusts, inheritance tax planning, family investment companies, declarations of trust, succession and wealth structuring from a solicitor of England and Wales, with the fee agreed before anything starts. Simple wills and probate are not taken.',
    matter='Estate planning (trusts, inheritance tax planning, family investment company, succession)',
    page='/corporate-company',
-   fees=[('Inheritance tax planning, written advice', '=Quoted in writing'), ('Trust deed, drafted', '=Quoted in writing'), ('Declaration of trust', '=Quoted in writing'), ('Family investment company, structure and documents', '=Quoted in writing'), ('Succession and wealth structuring, written advice', '=Quoted in writing'), ('Holding or group structure and restructuring, written advice', '=Quoted in writing')],
+   fees=[('Inheritance tax planning, written advice', '=from £1,800'), ('Bare trust, deed drafted', '=from £840'), ('Discretionary or life interest trust, with advice', '=from £2,640'), ('Declaration of trust', '=from £600'), ('Family investment company, structure and documents', '=from £8,400'), ('Succession and wealth structuring, written advice', '=Quoted in writing'), ('Holding or group structure and restructuring, written advice', '=Quoted in writing')],
    steps=[('Send the outline', 'What you own, who it should pass to and what you want to achieve, with the form or on WhatsApp. One paragraph is enough.'), ('Fixed fee in writing', 'The fee and scope come by email, usually within the hour in business hours. Nothing starts until you accept it.'), ('The plan in writing', 'Written advice on the structure, then the trust deed, declaration or company documents drafted to put it in place.')],
    faqs=[('What is covered?', 'Trusts, inheritance tax planning, family investment companies, declarations of trust, succession planning, and holding and group structures for family businesses.'), ('Do you write wills or handle probate?', 'No. Simple wills, probate and disputes over an estate are not taken.'), ('Is the fee really fixed?', 'Yes. It is set for your matter once the documents are seen, agreed in writing before any work begins, and does not change after you accept it. No VAT is charged.'), ('Do we need to meet or speak?', 'No. The work is handled entirely in writing, by email and WhatsApp, anywhere in England and Wales.')],
    wa_text='Hi, I need an estate planning solicitor. I saw your ad.',
@@ -204,7 +204,8 @@ def page_html(slug, L):
         lead_line = f'<div class="qq-fee">{H.escape(lead["product"])}: {H.escape(lead["fee"])} · No VAT</div><div class="qq-scope">{H.escape(lead["scope"])}</div>'
     else:
         lead_line = ''
-    fee_rows = ''.join(f'<div class="fee-row"><span>{H.escape(f[0])}</span><b>{H.escape(fee_of(f))}</b></div>' for f in L['fees'])
+    # data-own marks a figure that lives only on this landing page; build_prices.py reads those rows into prices.json
+    fee_rows = ''.join(f'<div class="fee-row"{" data-own" if f[1].startswith("=") and "£" in f[1] else ""}><span>{H.escape(f[0])}</span><b>{H.escape(fee_of(f))}</b></div>' for f in L['fees'])
     steps = ''.join(f'<div class="step"><span class="n">{i+1}</span><b>{H.escape(a)}</b><p>{H.escape(b)}</p></div>' for i,(a,b) in enumerate(L['steps']))
     faqs = ''.join(f'<details><summary>{H.escape(q)}</summary><p>{H.escape(a)}</p></details>' for q,a in L['faqs'])
     wa = f'https://wa.me/{WA}?text=' + re.sub(r'[^A-Za-z0-9%]', lambda m: '%%%02X' % ord(m.group()), L['wa_text'])
