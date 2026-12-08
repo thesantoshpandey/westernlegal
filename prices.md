@@ -1,5 +1,5 @@
 # Western Legal master price list
-Generated 2026-12-08 from the live schedules. 437 rows across 69 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-12-08 from the live schedules. 434 rows across 69 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
@@ -553,12 +553,9 @@ Generated 2026-12-08 from the live schedules. 437 rows across 69 pages. No VAT. 
 - Arbitration clause and enforcement strategy | from USD 725 | Drafting the dispute clause so an award is enforceable where the assets are.
 
 ## US Trademark Filing (USPTO)  (/us-trademark-filing)
-- US trademark filing (USPTO), one class | £1,195 | All inclusive: our preparation and clearance search on the US register, goods and services drafted from the USPTO ID Manual, specimen check, filing by a licensed US attorney who acts as attorney of record, the USPTO filing fee, and responses to minor administrative USPTO requests.
+- US trademark filing (USPTO), one class | £1,195 | All inclusive: clearance search and goods and services description prepared with, and approved by, the US attorney who files your application, specimen check, filing by a licensed US attorney who acts as attorney of record, the USPTO filing fee, and responses to minor administrative USPTO requests.
 - Each additional class | £450 | Added to the same application, on the same all inclusive basis.
 
 ## Estate planning solicitor, trusts and inheritance tax planning, fixed fee in writing  (/a/estate-planning-solicitor)
 - Inheritance tax planning, written advice | from £1,050 | 
-- Bare trust, deed drafted | from £840 | 
-- Discretionary or life interest trust, with advice | from £1,500 | 
-- Declaration of trust | from £450 | 
-- Family investment company, structure and documents | from £8,400 | 
+- Family investment company, structure and documents. Company formation not included. | from £8,400 | 
