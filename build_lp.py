@@ -225,7 +225,10 @@ def page_html(slug, L):
            'mark': [('His research was thorough, his advice was sound, and his response times were truly impressive.', 'Paul Peters'), ('Santosh is incredibly efficient.', 'Cici Collins')]}
     revs = REV.get(noun, [('Professional, straightforward and really easy to deal with.', 'Karen B'), ('Worth every penny and would use again.', 'Andrew Wheddon')])
     wa1 = (f'<div class="wa1"><a class="wa1-btn" href="{wa}" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="{WA_PATH}"/></svg><span>Send your {noun} on WhatsApp</span></a>'
-           + ''.join(f'<p class="wa1-rev"><i aria-label="5 stars">★★★★★</i> "{H.escape(q, quote=False)}" <b>{n}</b>, Trustpilot</p>' for q, n in revs) + '</div>\n')
+           + '</div>\n')
+    rv_card = ('<div class="rv-card">' + ''.join(f'<p class="wa1-rev"><i aria-label="5 stars">★★★★★</i> "{H.escape(q, quote=False)}" <b>{n}</b></p>' for q, n in revs)
+               + '<a class="rv-tp" href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener"><i aria-hidden="true">★</i> Trustpilot</a></div>\n'
+               + '<p class="trust1">Solicitor of England and Wales, SRA 641612' + ('' if L.get('own') else ', Law Society of Ireland S28750') + '</p>\n')
     canonical = f'https://westernlegal.co.uk{L["page"]}'
     # own=True: work provided by Santosh Pandey in his own name (SRA chat edits, 8 Dec 2026)
     own = L.get('own')
@@ -241,7 +244,7 @@ def page_html(slug, L):
 <meta name="robots" content="noindex,nofollow,noarchive">
 <link rel="canonical" href="{canonical}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/wl.css?v=20261208a">
+<link rel="stylesheet" href="/css/wl.css?v=20261208b">
 <style>
 .lp header.site .wrap{{min-height:64px}}
 .lp .wa-top{{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}}
@@ -338,7 +341,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <button type="submit" class="btn qq-btn">Get my fixed fee quote</button>
 <p class="qq-micro">No obligation. Nothing starts until you accept the written fee.</p>
 </form>
-<p class="qq-wa">Prefer WhatsApp? <a href="{wa}" target="_blank" rel="noopener">Message us now</a></p>
+{rv_card}<p class="qq-wa">Prefer WhatsApp? <a href="{wa}" target="_blank" rel="noopener">Message us now</a></p>
 </div>
 </div></section>
 <section id="fees" class="tint"><div class="wrap">
