@@ -1499,3 +1499,54 @@ footer.site .fg-l a:hover{color:#E8B54A}
 }
 .cta3{display:none}
 @media(max-width:900px){ .cta3{display:block} }
+
+/* 8 Dec 2026 (2): first screen finished in the homepage's own terms. Night, panel, bone and brass; hairlines; 2px corners;
+   Montserrat thin for the price line; 52px fields and buttons. Nothing here that the homepage does not already use. */
+#qq .qq-fee{color:#F5F3EE !important;font-weight:300 !important;font-size:17px !important;line-height:1.4 !important;letter-spacing:0 !important;white-space:normal !important;overflow:visible !important;text-overflow:clip !important;margin:0 0 4px !important}
+#qq .qq-scope{display:block !important;color:#D3DAE6;font-size:14px;line-height:1.55;font-weight:300;margin:0 0 14px}
+#qq .wa1{display:block;margin:0 0 12px}
+#qq .wa1-btn,.cta3 .wa1-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:52px;min-height:52px;padding:0 16px;background:#0E2140;color:#F5F3EE;border:1px solid #E8B54A;border-radius:2px;font:400 16px/1 "Montserrat",system-ui,sans-serif;text-decoration:none;box-sizing:border-box;transition:background-color .15s cubic-bezier(.2,.7,.2,1)}
+#qq .wa1-btn:hover,.cta3 .wa1-btn:hover{background:#122748}
+#qq .wa1-btn svg,.cta3 .wa1-btn svg{width:21px;height:21px;fill:#fff;flex:none}
+#qq .qqform{display:flex !important;flex-direction:column;gap:10px;margin:0;padding:16px;background:#0E2140;border:1px solid rgba(245,243,238,.28);border-radius:2px}
+#qq .qqform input[type=text]{width:100%;height:52px;margin:0;padding:0 16px;background:#0A1830;color:#F5F3EE;border:1px solid rgba(245,243,238,.28);border-radius:2px;font:300 16px/52px "Montserrat",system-ui,sans-serif;box-sizing:border-box}
+#qq .qqform ::placeholder{color:#D3DAE6;opacity:1}
+#qq .qqform input[type=text]:focus{outline:none;border-color:#E8B54A}
+#qq .qqform .qq-btn{width:100%;height:52px;margin:0;padding:0 20px;border:0;border-radius:2px;background:#E8B54A;color:#0A1830;font:500 16px/1 "Montserrat",system-ui,sans-serif;cursor:pointer;transition:background-color .15s cubic-bezier(.2,.7,.2,1)}
+#qq .qqform .qq-btn:hover{background:#F0C469}
+#qq .qqform .qq-micro{margin:2px 0 0 !important;font-size:13px !important;color:#D3DAE6;text-align:center;font-weight:300}
+#qq .qq-wa{display:none !important}
+.rv-card{margin:12px 0 0;padding:14px 16px 12px;background:#0E2140;border:1px solid rgba(245,243,238,.10);border-radius:2px}
+.rv-card .wa1-rev{display:block;margin:0 0 8px;font-size:13.5px;line-height:1.5;color:#D3DAE6;font-weight:300;text-align:left}
+.rv-card .wa1-rev i{color:#E8B54A;font-style:normal;letter-spacing:1px;margin-right:4px}
+.rv-card .wa1-rev b{color:#F5F3EE;font-weight:400}
+.rv-tp{display:block;margin-top:10px;padding-top:9px;border-top:1px solid rgba(245,243,238,.10);font-size:12.5px;font-weight:400;color:#D3DAE6 !important;text-decoration:none}
+.rv-tp i{color:#E8B54A;font-style:normal;margin-right:2px}
+.trust1{margin:12px 0 0;font-size:12px;line-height:1.5;color:#D3DAE6;font-weight:300;text-align:center;letter-spacing:0}
+@media(min-width:901px){
+  /* on a desktop the whole quote panel is already the card, so the form and reviews sit flat inside it */
+  #qq .qqform{padding:0;border:0;background:none}
+  #qq .rv-card{padding:14px 0 0;border:0;border-top:1px solid rgba(245,243,238,.10);background:none;margin-top:16px}
+  #qq .trust1{text-align:left}
+}
+@media(max-width:900px){
+  /* the header photograph: top of the screen, 40 percent tall, headline over its foot, as the homepage does */
+  section.hero:has(.art img.photo){position:relative;padding-top:0 !important}
+  section.hero:has(.art img.photo) .wrap{position:static}
+  section.hero:has(.art img.photo) .art{position:absolute;top:0;left:0;right:0;width:auto;max-width:none !important;height:40svh;margin:0 !important;z-index:0;border:0;border-radius:0;overflow:hidden}
+  section.hero:has(.art img.photo) .art img.photo{display:block;width:100%;height:100% !important;max-height:none !important;object-fit:cover;border:0;border-radius:0}
+  section.hero:has(.art img.photo) .art::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,20,40,.45) 0,rgba(8,20,40,.12) 28%,rgba(8,20,40,.62) 66%,#0A1B33 100%)}
+  section.hero:has(.art img.photo) .wrap > div:first-child{position:relative;z-index:1}
+  section.hero:has(.art img.photo) h1{min-height:40svh;display:flex !important;flex-direction:column;justify-content:flex-end;margin:0 !important;padding:0 0 14px !important;font-size:clamp(26px,7.4vw,32px) !important;line-height:1.1 !important;font-weight:300 !important;letter-spacing:-.02em}
+  .hero .tpline{margin-top:0 !important}
+  /* ad landing pages: same first screen, and only the form is a card */
+  body.lp section.hero{position:relative;padding-top:0 !important}
+  body.lp .hero .wrap{position:static}
+  body.lp .eyebrow{display:none !important}
+  body.lp .lp-art{position:absolute;top:0;left:0;right:0;height:40svh;margin:0 !important;border:0;border-radius:0;z-index:0;overflow:hidden}
+  body.lp .lp-art img{height:100% !important}
+  body.lp .lp-art::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,20,40,.45) 0,rgba(8,20,40,.12) 28%,rgba(8,20,40,.62) 66%,#0A1B33 100%)}
+  body.lp .hero h1{position:relative;z-index:1;min-height:40svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 0 14px;margin:0;font-size:clamp(26px,7.4vw,32px);line-height:1.1;font-weight:300;letter-spacing:-.02em}
+  body.lp .byline,body.lp #qq{position:relative;z-index:1}
+  body.lp #qq{border:0;padding:0;background:none}
+}
