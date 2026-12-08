@@ -8,7 +8,7 @@ import re
 src = open('make_lang.py', encoding='utf-8').read()
 exec(src[:src.find('# ---------------------------------------------------------------- content')])
 V_CSS, V_WL, V_CONSENT, V_TRACK, MARK = '20261204a', '20261201a', '20261117a', '20261113a', 'WL-2026-11-27'
-HEAD_TRACK = HEAD_TRACK.replace('consent.js?v=20261022a', 'consent.js?v=' + V_CONSENT).replace('tracking.js?v=20260917b', 'tracking.js?v=' + V_TRACK)
+HEAD_TRACK = HEAD_TRACK.replace('consent.js?v=20261022a', 'consent.js?v=' + V_CONSENT).replace('tracking.js?v=20261208a', 'tracking.js?v=20261208a' + V_TRACK)
 NEED['ar'] = ('ما الذي تحتاجونه؟ سطر واحد يكفي (اختياري)', 'ما الذي تحتاجونه (اختياري)')
 
 SRA_ = 'Solicitors Regulation Authority, The Cube, 199 Wharfside Street, Birmingham B1 1RN'

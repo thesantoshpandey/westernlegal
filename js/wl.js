@@ -467,3 +467,16 @@
   place();
   if(mq.addEventListener) mq.addEventListener('change',place); else if(mq.addListener) mq.addListener(place);
 })();
+
+/* 8 Dec 2026: "More about this" fold and "See all fees" on phones. Links into folded content open it first. */
+(function(){
+  var d=document,h=d.documentElement;
+  function open(){h.classList.add('mf-open');var b=d.querySelector('.mfold-btn');if(b)b.setAttribute('aria-expanded','true');}
+  d.addEventListener('click',function(e){
+    var t=e.target; if(!t||!t.closest) return;
+    if(t.closest('.mfold-btn')){open();var m=d.querySelector('.mfold');if(m&&m.scrollIntoView)m.scrollIntoView({block:'start'});try{if(typeof window.va==='function')window.va('event',{name:'more_open',data:{path:location.pathname}});}catch(x){}return;}
+    var fm=t.closest('.fees-more'); if(fm){var s=fm.closest('.schedule');if(s)s.classList.add('all');return;}
+    var a=t.closest('a[href^="#"]'); if(a){var id=a.getAttribute('href').slice(1),el=id&&d.getElementById(id);if(el&&el.closest('.mfold'))open();}
+  });
+  try{ if(location.hash){var el=d.getElementById(location.hash.slice(1)); if(el&&el.closest('.mfold')) open();} }catch(x){}
+})();

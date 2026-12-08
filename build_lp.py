@@ -12,8 +12,10 @@ def price(page, startswith):
     return rows[0]
 
 WA = '447822014066'
+WA_PATH = "M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.2.5 2.5.8 3.8.8 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.2 0-2.4-.3-3.5-.8l-.6-.3-4.9.9 1-4.7-.3-.6c-.9-1.6-1.4-3.4-1.4-5.3 0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.5 10.8-9.9 10.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"
 LANES = {
  'commercial-lease-solicitor': dict(
+   wa_noun='lease',
    title='Commercial lease solicitor, fixed fee in writing',
    term='commercial lease solicitor',
    h1='Need a commercial lease solicitor?',
@@ -28,6 +30,7 @@ LANES = {
    img=('/img/hero-commercial-lease-2609.jpg','A commercial office building under fit out'),
  ),
  'shareholders-agreement-solicitor': dict(
+   wa_noun='agreement',
    title='Shareholders agreement solicitor, fixed fee in writing',
    term='shareholders agreement solicitor',
    h1='Need a shareholders agreement solicitor?',
@@ -98,6 +101,7 @@ LANES = {
    img=('/img/thumb-city-cranes.jpg','Tower cranes over a building site in the City of London'),
  ),
  'trade-mark-solicitor': dict(
+   wa_noun='mark',
    title='Trademark solicitor, UK filing from £555 fixed fee',
    term='trademark solicitor',
    h1='Need a trademark solicitor?',
@@ -215,6 +219,13 @@ def page_html(slug, L):
     steps = ''.join(f'<div class="step"><span class="n">{i+1}</span><b>{H.escape(a)}</b><p>{H.escape(b)}</p></div>' for i,(a,b) in enumerate(L['steps']))
     faqs = ''.join(f'<details><summary>{H.escape(q)}</summary><p>{H.escape(a)}</p></details>' for q,a in L['faqs'])
     wa = f'https://wa.me/{WA}?text=' + re.sub(r'[^A-Za-z0-9%]', lambda m: '%%%02X' % ord(m.group()), L['wa_text'])
+    # phone first screen: green WhatsApp button and two named one line reviews, above the form (8 Dec 2026)
+    noun = L.get('wa_noun', 'documents')
+    REV = {'lease': [('The pricing structure was completely transparent, clear, and provided upfront.', 'S Watkin'), ('Professional, straightforward and really easy to deal with.', 'Karen B')],
+           'mark': [('His research was thorough, his advice was sound, and his response times were truly impressive.', 'Paul Peters'), ('Santosh is incredibly efficient.', 'Cici Collins')]}
+    revs = REV.get(noun, [('Professional, straightforward and really easy to deal with.', 'Karen B'), ('Worth every penny and would use again.', 'Andrew Wheddon')])
+    wa1 = (f'<div class="wa1"><a class="wa1-btn" href="{wa}" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="{WA_PATH}"/></svg><span>Send your {noun} on WhatsApp</span></a>'
+           + ''.join(f'<p class="wa1-rev"><i aria-label="5 stars">★★★★★</i> "{H.escape(q, quote=False)}" <b>{n}</b>, Trustpilot</p>' for q, n in revs) + '</div>\n')
     canonical = f'https://westernlegal.co.uk{L["page"]}'
     # own=True: work provided by Santosh Pandey in his own name (SRA chat edits, 8 Dec 2026)
     own = L.get('own')
@@ -230,7 +241,7 @@ def page_html(slug, L):
 <meta name="robots" content="noindex,nofollow,noarchive">
 <link rel="canonical" href="{canonical}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/wl.css?v=20261205h">
+<link rel="stylesheet" href="/css/wl.css?v=20261208a">
 <style>
 .lp header.site .wrap{{min-height:64px}}
 .lp .wa-top{{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}}
@@ -288,11 +299,11 @@ html.vb .lp .qq-fixed{{display:block}}
 .lp footer.site{{padding:30px 0}}
 .lp footer.site .cols{{grid-template-columns:1fr}}
 .lp .legal-line{{font-size:12.5px;line-height:1.6;color:#B7C4D6;max-width:820px}}
-@media(max-width:860px){{.lp .hero{{padding:22px 0 30px}}.lp .hero .wrap{{display:flex;flex-direction:column;gap:0}}.lp .hero .wrap>div:first-child{{display:contents}}.lp .eyebrow{{order:0;display:block;margin-bottom:10px}}.lp h1{{order:1;font-size:30px}}.lp .byline{{order:1;margin-top:8px;font-size:14px}}.lp .hero p.lede{{order:2;margin-top:10px}}.lp .qq{{order:3;margin-top:16px}}.lp .promises{{order:4;margin-top:18px}}.lp .proofrow{{order:5;margin-top:14px}}.lp .lp-art{{order:6;margin-top:18px}}.lp .lp-art img{{height:190px}}.lp .promises{{grid-template-columns:1fr 1fr 1fr;gap:8px}}.lp .promises div{{padding:10px}}.lp .promises b{{font-size:13.5px}}.lp .promises span{{font-size:12px}}.lp .steps{{grid-template-columns:1fr}}.lp .hero p.lede{{font-size:16px}}.lp .qq{{padding:18px 16px 14px}}.lp .wa-top span{{display:none}}}}
+@media(max-width:860px){{.lp .hero{{padding:22px 0 30px}}.lp .hero .wrap{{display:flex;flex-direction:column;gap:0}}.lp .hero .wrap>div:first-child{{display:contents}}.lp .eyebrow{{order:0;display:block;margin-bottom:10px}}.lp h1{{order:1;font-size:30px}}.lp .byline{{order:1;margin-top:8px;font-size:14px}}.lp .qq{{order:2;margin-top:14px}}.lp .qq-head,.lp .qq-sub{{display:none}}.lp .hero p.lede{{order:3;margin-top:16px}}.lp .promises{{order:4;margin-top:18px}}.lp .proofrow{{order:5;margin-top:14px}}.lp .lp-art{{order:6;margin-top:18px}}.lp .lp-art img{{height:190px}}.lp .promises{{grid-template-columns:1fr 1fr 1fr;gap:8px}}.lp .promises div{{padding:10px}}.lp .promises b{{font-size:13.5px}}.lp .promises span{{font-size:12px}}.lp .steps{{grid-template-columns:1fr}}.lp .hero p.lede{{font-size:16px}}.lp .qq{{padding:18px 16px 14px}}.lp .wa-top span{{display:none}}}}
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}(function(){{var c=null;try{{c=localStorage.getItem('wl_consent')}}catch(e){{}}if(!c)document.documentElement.classList.add('cpending');var g=(c==='accepted')?'granted':'denied';gtag('consent','default',{{ad_storage:g,analytics_storage:g,ad_user_data:g,ad_personalization:g,functionality_storage:'granted',security_storage:'granted',wait_for_update:500}});window.uetq=window.uetq||[];window.uetq.push('consent','default',{{ad_storage:g}});}})();</script><script async src="https://www.googletagmanager.com/gtag/js?id=AW-17980143249"></script><script>gtag('js',new Date());gtag('config','AW-17980143249');</script>
 <script>(function(w,d,t,u,o){{w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t);n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1,n.onload=n.onreadystatechange=function(){{var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||(o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)}};var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i);}})(window,document,"script","uetq",{{ti:"343268376",enableAutoSpaTracking:true}});</script>
-<script src="/js/consent.js?v=20261117a" defer></script><script src="/js/tracking.js?v=20261204a" defer></script>
+<script src="/js/consent.js?v=20261117a" defer></script><script src="/js/tracking.js?v=20261208a" defer></script>
 <script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};(function(){{try{{var v=new URLSearchParams(location.search).get('v');if(v==='b')document.documentElement.classList.add('vb');window.va('beforeSend',function(e){{if(e&&e.url){{e.url+=(e.url.indexOf('?')>-1?'&':'?')+'variant='+(v==='b'?'b':'a');}}return e;}});}}catch(e){{}}}})();</script><script defer src="/_vercel/insights/script.js"></script>
 </head><body class="lp">
 <header class="site"><div class="wrap">
@@ -315,17 +326,16 @@ html.vb .lp .qq-fixed{{display:block}}
 </div>
 <div class="qq" id="qq">
 <div class="qq-head">Get your fixed fee in writing</div>
-<div class="qq-sub">One line on what you need. The fee and scope come back by email, usually within the hour.</div>
+<div class="qq-sub">Your name and WhatsApp number. The fee and scope come back in writing, usually within the hour.</div>
 {lead_line}
 <div class="qq-fixed">Fixed fee, quoted in writing within the hour · No VAT</div>
-<form class="qqform" id="qqform" novalidate onsubmit="return false" data-mode="short:true" data-endpoint="/api/lead">
+{wa1}<form class="qqform" id="qqform" novalidate onsubmit="return false" data-mode="short:true" data-endpoint="/api/lead">
 <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 <input type="text" name="name" placeholder="Your name" autocomplete="name" aria-label="Your name">
-<input type="text" name="contact" placeholder="Email or WhatsApp number" autocomplete="email" aria-label="Email or WhatsApp number">
-<textarea name="need" rows="2" maxlength="600" placeholder="What do you need? One line is enough (optional)" aria-label="What do you need (optional)"></textarea>
+<input type="text" name="contact" placeholder="WhatsApp number" autocomplete="tel" inputmode="tel" aria-label="WhatsApp number">
 <input type="hidden" name="matter" value="{H.escape(L['matter'])}">
 <input type="hidden" name="short" value="true">
-<button type="submit" class="btn qq-btn">Get my fixed fee &rarr;</button>
+<button type="submit" class="btn qq-btn">Get my fixed fee quote</button>
 <p class="qq-micro">No obligation. Nothing starts until you accept the written fee.</p>
 </form>
 <p class="qq-wa">Prefer WhatsApp? <a href="{wa}" target="_blank" rel="noopener">Message us now</a></p>
@@ -342,15 +352,18 @@ html.vb .lp .qq-fixed{{display:block}}
 <h2>Three steps, all in writing.</h2>
 <div class="steps">{steps}</div>
 </div></section>
+<div class="mfold-bar"><button type="button" class="mfold-btn" aria-expanded="false" aria-controls="more">More about this</button></div>
+<div class="mfold" id="more">
 <section class="tint"><div class="wrap">
 <span class="kicker">Questions</span>
 <h2>Before you send the form.</h2>
 <div style="max-width:760px;margin-top:18px">{faqs}</div>
 </div></section>
+</div>
 <footer class="site"><div class="wrap"><div class="cols"><div>
 <p class="legal-line">{legal} <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/complaints">Complaints</a></p>
 </div></div></div></footer>
-<script src="/js/wl.js?v=20261205g" defer></script>
+<script src="/js/wl.js?v=20261208a" defer></script>
 <a class="wa-float" href="{wa}" target="_blank" rel="noopener" aria-label="WhatsApp us now"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.2.5 2.5.8 3.8.8 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.2 0-2.4-.3-3.5-.8l-.6-.3-4.9.9 1-4.7-.3-.6c-.9-1.6-1.4-3.4-1.4-5.3 0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.5 10.8-9.9 10.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg></a>
 </body></html>'''
 

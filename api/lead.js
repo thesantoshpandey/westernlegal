@@ -6,6 +6,13 @@ module.exports = async (req, res) => {
     const d = req.body || {};
     // honeypot: real users never see or fill this field
     if (d.website || d.company_url) return res.status(200).json({ ok: true });
+    // WhatsApp tap (8 Dec 2026): its own event, no name or contact, no email sent. Logged with the stored click ids so a tap
+    // can be matched to its ad click. Not yet written to ad_leads: that needs the receiving side to accept event rows.
+    if (d.event === 'whatsapp_tap') {
+      const c = v => String(v || '').replace(/[\r\n]/g, ' ').slice(0, 300);
+      console.log('whatsapp_tap ' + JSON.stringify({ page: c(d.page), ts: new Date().toISOString(), gclid: c(d.gclid), gbraid: c(d.gbraid), wbraid: c(d.wbraid), msclkid: c(d.msclkid), utm_campaign: c(d.utm_campaign), utm_term: c(d.utm_term), landing_page: c(d.landing_page) }));
+      return res.status(200).json({ ok: true });
+    }
     if (!d.name || (!d.email && !d.phone)) return res.status(400).json({ ok: false, error: 'name and email or phone required' });
     // field caps: reject oversized payloads used for spam and abuse
     const cap = (v, n) => String(v || '').slice(0, n);
