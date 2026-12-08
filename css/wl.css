@@ -1463,3 +1463,39 @@ footer.site .fg-l a:hover{color:#E8B54A}
 @media(max-width:900px){.readnext.rn-cards,.article .readnext.rn-cards{grid-template-columns:1fr 1fr;gap:20px 14px;padding:18px 0 0}.readnext.rn-cards a{font-size:13.5px}}
 .article .fastnote{background:linear-gradient(90deg,rgba(8,20,40,.96) 0%,rgba(8,20,40,.9) 62%,rgba(8,20,40,.3) 100%),url(/img/band-night-offices-windows.jpg) 70% 40%/cover no-repeat !important}
 .article .fastnote p{max-width:470px}
+
+/* 8 Dec 2026: phone first screen leads with WhatsApp; fees and steps follow; the rest sits behind one fold */
+.wa1,.mfold-bar,.fees-more{display:none}
+@media(min-width:901px){ .hero .qq .qqform .qq-btn{grid-column:1/-1} }
+@media(max-width:900px){
+  .wa1{display:block;margin:10px 0 14px}
+  .wa1-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:14px 12px;background:#25D366;color:#06231A;font-weight:700;font-size:16.5px;line-height:1.2;border-radius:4px;text-decoration:none;box-sizing:border-box}
+  .wa1-btn svg{width:23px;height:23px;fill:#06231A;flex:none}
+  .wa1-rev{margin:10px 0 0;font-size:13px;line-height:1.45;color:#CFDAEA;text-align:left}
+  .wa1-rev i{color:#E8B54A;font-style:normal;letter-spacing:1px;margin-right:2px}
+  .wa1-rev b{color:#F5F3EE;font-weight:600}
+  html:not(.mf-open) .mfold{display:none}
+  .mfold-bar{display:block;padding:6px 20px 30px}
+  html.mf-open .mfold-bar{display:none}
+  .mfold-btn{display:block;width:100%;min-height:52px;border:1px solid rgba(232,181,74,.55);background:transparent;color:#F5F3EE;font:inherit;font-weight:600;font-size:15.5px;border-radius:4px;cursor:pointer}
+  .schedule:not(.all) tbody tr:nth-child(n+6){display:none}
+  .fees-more{display:block;width:100%;min-height:46px;margin:12px 0 0;border:1px solid rgba(232,181,74,.45);background:transparent;color:#E8B54A;font:inherit;font-weight:600;font-size:14.5px;border-radius:4px;cursor:pointer}
+  .schedule.all .fees-more{display:none}
+  /* until "See all fees" or the fold is opened, the fee table is names and prices only, and the notes around it wait */
+  html:not(.mf-open) .schedule:not(.all) thead th:nth-child(2),html:not(.mf-open) .schedule:not(.all) tbody td:nth-child(2){display:none}
+  html:not(.mf-open) #fees .fastnote,html:not(.mf-open) #fees .anchor-rate,html:not(.mf-open) #fees .schedule:not(.all) .note{display:none}
+  html:not(.mf-open) .schedule:not(.all) table,html:not(.mf-open) .schedule:not(.all) tbody{display:block !important;width:100%}
+  html:not(.mf-open) .schedule:not(.all) thead{display:none !important}
+  html:not(.mf-open) .schedule:not(.all) tbody tr:nth-child(-n+5){display:flex !important;justify-content:space-between;align-items:baseline;gap:14px;padding:13px 2px !important;margin:0 !important;border:0 !important;border-top:1px solid rgba(255,255,255,.12) !important;background:none !important}
+  html:not(.mf-open) .schedule:not(.all) tbody td{display:block !important;padding:0 !important;border:0 !important;margin:0 !important;font-size:14.5px;line-height:1.35;text-align:left !important}
+  html:not(.mf-open) .schedule:not(.all) tbody td:first-child{flex:1 1 0;width:auto !important;min-width:0}
+  html:not(.mf-open) .schedule:not(.all) tbody td.fee{white-space:nowrap;text-align:right !important;flex:none;width:auto !important}
+  html:not(.mf-open) .schedule:not(.all) tbody tr:nth-child(-n+5){width:100% !important;box-sizing:border-box}
+  html:not(.mf-open) .schedule:not(.all) tbody td:nth-child(2){display:none !important}
+  html:not(.mf-open) .schedule:not(.all) p,html:not(.mf-open) #fees .tquote,html:not(.mf-open) .hero .proof{display:none !important}
+  .cta3{display:block;padding:8px 0 22px}
+  .cta3 .wa1-btn{margin-top:14px}
+  .cta3 .cta3-q{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:10px;box-sizing:border-box}
+}
+.cta3{display:none}
+@media(max-width:900px){ .cta3{display:block} }
