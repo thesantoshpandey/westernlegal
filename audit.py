@@ -89,13 +89,14 @@ for f in PAGES:
 
 # ---------- links and images ----------
 have={f[:-5] for f in glob.glob('*.html')} | {'insights'} | {'insights/'+f.split('/')[-1][:-5] for f in glob.glob('insights/*.html')} | {''}
+ahave={'a/'+f.split('/')[-1][:-5] for f in glob.glob('a/*.html')}  # ad landing pages: valid link targets, never in the sitemap
 red={r['source'].lstrip('/') for r in json.load(open('vercel.json')).get('redirects',[])}
 imgs=set(os.listdir('img'))
 for f in PAGES:
     s=txt(f)
     for m in re.finditer(r'href="/([a-z0-9\-/]*)"',s):
         u=m.group(1).rstrip('/')
-        if u and u not in have and u not in red and not u.startswith(('img','css','js','api')):
+        if u and u not in have and u not in ahave and u not in red and not u.startswith(('img','css','js','api')):
             fail('links',f'{f}: broken link /{u}')
     for m in re.finditer(r'href="(/[a-z0-9\-/]*\.html)"',s):
         fail('links',f'{f}: .html link {m.group(1)}')
