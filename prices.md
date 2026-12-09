@@ -1,5 +1,5 @@
 # Western Legal master price list
-Generated 2026-12-08 from the live schedules. 434 rows across 69 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-12-09 from the live schedules. 435 rows across 70 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
@@ -555,6 +555,9 @@ Generated 2026-12-08 from the live schedules. 434 rows across 69 pages. No VAT. 
 ## US Trademark Filing (USPTO)  (/us-trademark-filing)
 - US trademark filing (USPTO), one class | £1,195 | All inclusive: clearance search and goods and services description prepared with, and approved by, the US attorney who files your application, specimen check, filing by a licensed US attorney who acts as attorney of record, the USPTO filing fee, and responses to minor administrative USPTO requests.
 - Each additional class | £450 | Added to the same application, on the same all inclusive basis.
+
+## Dispute resolution solicitor, fixed fee in writing  (/a/dispute-resolution-solicitor)
+- Mediation: position statement and representation on the day | from £3,400 | 
 
 ## Estate planning solicitor, trusts and inheritance tax planning, fixed fee in writing  (/a/estate-planning-solicitor)
 - Inheritance tax planning, written advice | from £1,050 | 
