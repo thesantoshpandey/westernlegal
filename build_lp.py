@@ -381,6 +381,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <span class="kicker">Questions</span>
 <h2>Before you send the form.</h2>
 <div style="max-width:760px;margin-top:18px">{faqs}</div>
+<p style="max-width:760px;margin-top:22px;font-size:14.5px;color:var(--slate)">Western Legal is a written practice: advice and documents are delivered by email, and we do not hold meetings, take calls or attend in person.</p>
 </div></section>
 </div>
 <footer class="site"><div class="wrap"><div class="cols"><div>
