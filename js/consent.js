@@ -14,32 +14,58 @@
     }
     window.uetq = window.uetq || [];
     window.uetq.push('consent', 'update', { ad_storage: g });
-    if (state === 'accepted') clarity();
-    else if (typeof window.clarity === 'function') { try { window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' }); } catch (e) {} }
+    clarityConsent(state);
   }
 
-  /* Microsoft Clarity (9 Dec 2026). Loaded only after Accept, never on Essential only.
+  /* Microsoft Clarity, project zqbaeeftbb (9 Dec 2026, option 2).
+     Loaded on every page before the cookie choice, with no consent call, so in the UK it runs without cookies
+     and measures each page view separately. The stored choice is passed to Clarity on every page.
+     Not loaded on the legal pages or once the visitor has opted out (localStorage wl_no_clarity).
      Input masking is left at Clarity's default, so text typed into forms is not recorded. */
-  var clarityOn = false;
-  function clarity() {
-    if (clarityOn) { try { window.clarity('consentv2', { ad_Storage: 'granted', analytics_Storage: 'granted' }); } catch (e) {} return; }
-    clarityOn = true;
+  var NOC = 'wl_no_clarity';
+  function optedOut() { try { return !!localStorage.getItem(NOC); } catch (e) { return false; } }
+  function legalPage() { return /^\/(privacy|terms|complaints)(\.html)?\/?$/.test(location.pathname); }
+  function variant() {
+    var v = null;
+    try { v = sessionStorage.getItem('wl_variant'); } catch (e) {}
+    if (!v) { v = new URLSearchParams(location.search).get('v') === 'b' ? 'b' : 'a'; try { sessionStorage.setItem('wl_variant', v); } catch (e) {} }
+    return v;
+  }
+  function clarityConsent(state) {
+    if (typeof window.clarity !== 'function') return;
+    var g = state === 'accepted' ? 'granted' : 'denied';
+    try { window.clarity('consentv2', { ad_Storage: g, analytics_Storage: g }); } catch (e) {}
+  }
+  function clarityLoad() {
+    var v = variant();
+    if (optedOut() || legalPage()) return;
     (function (c, l, a, r, i, t, y) {
       c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
       t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
       y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, 'clarity', 'script', 'zqbaeeftbb');
     try {
-      window.clarity('consentv2', { ad_Storage: 'granted', analytics_Storage: 'granted' });
       var q = new URLSearchParams(location.search), d = {};
       try { d = JSON.parse(localStorage.getItem('wl_attribution') || '{}') || {}; } catch (e) {}
       var camp = q.get('utm_campaign') || d.utm_campaign, term = q.get('utm_term') || d.utm_term;
       if (camp) window.clarity('set', 'utm_campaign', String(camp));
       if (term) window.clarity('set', 'utm_term', String(term));
       window.clarity('set', 'landing_page', String(d.landing_page || location.pathname).split('?')[0]);
-      window.clarity('set', 'variant', q.get('v') === 'b' ? 'b' : 'a');
+      window.clarity('set', 'variant', v);
     } catch (e) {}
   }
+  clarityLoad();
+  var OFF = 'Usage measurement is off on this browser';
+  function markOff() { document.querySelectorAll('a[data-no-clarity]').forEach(function (a) { a.textContent = OFF; }); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[data-no-clarity]') : null;
+    if (!a) return;
+    e.preventDefault();
+    try { localStorage.setItem(NOC, new Date().toISOString()); } catch (err) {}
+    try { if (typeof window.clarity === 'function') window.clarity('stop'); } catch (err) {}
+    markOff();
+  });
+  var MEASURE = '<p class="consent-measure">We also measure how pages are used (scrolling, taps, where visitors stop) without cookies, to improve the site. You can switch this off at any time: <a href="#" data-no-clarity>' + (optedOut() ? OFF : 'Opt out of usage measurement') + '</a>.</p>';
 
   function close(el) { el.classList.remove('show'); document.body.classList.remove('consent-open'); document.documentElement.classList.remove('cpending'); setTimeout(function () { el.remove(); }, 220); }
 
@@ -78,6 +104,7 @@
           '<button type="button" class="btn ghost" data-c="essential">' + (JA ? '必須のみ' : TR ? 'Yalnızca zorunlu' : 'Essential only') + '</button>' +
         '</div>' +
       '</div>';
+    w.insertAdjacentHTML('beforeend', MEASURE);
     document.body.appendChild(w);
     document.body.classList.add('consent-open');
     requestAnimationFrame(function () { w.classList.add('show'); });
@@ -107,6 +134,7 @@
   }
   function init() {
     var stored = read();
+    if (optedOut()) markOff();
     if (stored) { apply(stored); document.documentElement.classList.remove('cpending'); }
     else { later(banner); }
     document.addEventListener('click', function (e) {
