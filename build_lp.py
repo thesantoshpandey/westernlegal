@@ -86,6 +86,23 @@ LANES = {
    wa_text='Hi, I need a GMC defence solicitor. I saw your ad.',
    img=('/img/hero-healthcare-theatre.jpg','Gloved hands passing a surgical instrument'),
  ),
+ 'dispute-resolution-solicitor': dict(
+   title='Dispute resolution solicitor, fixed fee in writing',
+   term='dispute resolution solicitor',
+   h1='Dispute Resolution Solicitor, Fixed Fee',
+   sub='Commercial disputes settled by letter, negotiation, mediation or arbitration. Written advice, fixed fee agreed first.',
+   matter='Dispute resolution (negotiation, mediation, arbitration)',
+   page='/arbitration-mediation',
+   lead=('Settlement and mediation', 'Negotiated settlement'), lead_page='/disputes-debt-recovery', lead_fmt='Settlement and mediation {fee}',
+   mast='Solicitor led · England &amp; Wales · Ireland',
+   insurance=True,
+   fees=[('Letter of claim or response, protocol compliant','Letter before action','/disputes-debt-recovery'),('Settlement negotiation to agreed terms','Negotiated settlement','/disputes-debt-recovery'),('Mediation: position statement and representation on the day','=from £3,400'),('Arbitration or adjudication: written submissions','Arbitration pleadings and submissions'),('Arbitration or adjudication: full representation to award','Full representation, referring party','/construction-adjudication'),('Settlement agreement drafted','Settlement agreement drafting')],
+   scope_note='Advice, negotiation, mediation and arbitration only. We do not issue or conduct court proceedings; where a matter needs to go to court we say so at the assessment stage.',
+   steps=[('Send the contract and the correspondence','The contract and the letters or emails so far, with the form or on WhatsApp. One line on the dispute is enough.'),('Written assessment within one working day','Where you stand, the realistic range for settlement and the route that fits: letter, negotiation, mediation or arbitration.'),('Fixed fee agreed before anything starts','The fee and the scope in writing. Nothing begins until you accept them.')],
+   faqs=[('Which disputes are taken?','Commercial disputes between businesses: unpaid invoices, contract breaches, supply and services, shareholder and partnership disagreements, construction payment disputes.'),('Is the fee really fixed?','Yes. It is agreed in writing before any work begins and does not change after you accept it. No VAT is charged.'),('Do we need to meet or speak?','No. The work is handled entirely in writing, by email and WhatsApp. Mediation days are attended remotely or in person by arrangement.')],
+   wa_text='Hi, I need a dispute resolution solicitor. I saw your ad.',
+   img=('/img/hero-mediation-armchairs.jpg','Two armchairs facing each other in a quiet room'),
+ ),
  'construction-adjudication-solicitor': dict(
    title='Construction adjudication solicitor, fixed fee in writing',
    term='construction adjudication solicitor',
@@ -211,7 +228,7 @@ def page_html(slug, L):
         return f[1][1:] if f[1].startswith('=') else price(f[2] if len(f)>2 else L["page"], f[1])["fee"]
     if L.get('lead'):
         lead = price(L.get('lead_page', L['page']), L['lead'][1])
-        lead_line = f'<div class="qq-fee">{H.escape(lead["product"])}: {H.escape(lead["fee"])} · No VAT</div><div class="qq-scope">{H.escape(lead["scope"])}</div>'
+        lead_line = (f'<div class="qq-fee">{H.escape(L["lead_fmt"].format(fee=lead["fee"]))} · No VAT</div>' if L.get('lead_fmt') else f'<div class="qq-fee">{H.escape(lead["product"])}: {H.escape(lead["fee"])} · No VAT</div><div class="qq-scope">{H.escape(lead["scope"])}</div>')
     else:
         lead_line = ''
     # data-own marks a figure that lives only on this landing page; build_prices.py reads those rows into prices.json
@@ -233,9 +250,12 @@ def page_html(slug, L):
     # own=True: work provided by Santosh Pandey in his own name (SRA chat edits, 8 Dec 2026)
     own = L.get('own')
     mast = 'Solicitor led · England &amp; Wales' if own else 'Solicitors · England &amp; Wales · Ireland'
+    mast = L.get('mast', mast)
     byline = '<p class="byline">Handled personally by Santosh Pandey, Solicitor of England and Wales. You deal with him directly, start to finish.</p>' if own else ''
     ireland = '' if own else ' · Solicitor (Ireland), S28750'
     legal = 'Provided by Santosh Pandey, Solicitor of England and Wales (SRA 641612), in his own name, not by Western Legal Corporation Limited.' if own else 'Western Legal is the trading name of Western Legal Corporation Limited, company number 10453250, 19 The Circle, Queen Elizabeth Street, London SE1 2JE. Work is carried out by Santosh Pandey, Solicitor of England and Wales (SRA 641612) and Solicitor (Ireland, S28750).'
+    if L.get('insurance'): legal += ' Western Legal carries professional indemnity insurance of £2,000,000 any one claim.'
+    scope_note = f'<p style="font-size:14px;color:var(--slate);text-align:center;margin-top:14px;max-width:720px;margin-left:auto;margin-right:auto">{H.escape(L["scope_note"])}</p>' if L.get('scope_note') else ''
     feenote = '' if L.get('no_from_note') else '<p style="font-size:13px;color:var(--slate);text-align:center;margin-top:12px">"From" is the base tier. Anything beyond the stated scope is quoted in writing before work.</p>'
     return f'''<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -348,7 +368,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <span class="kicker">Fees</span>
 <h2>Fixed fees, no VAT.</h2>
 <div class="fee-table">{fee_rows}</div>
-{feenote}
+{scope_note}{feenote}
 </div></section>
 <section><div class="wrap">
 <span class="kicker">How it works</span>

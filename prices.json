@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "source": "https://westernlegal.co.uk schedules",
  "rules": [
   "Quote only what appears here, at the fee shown. 'from' means the base tier; anything beyond the stated scope is quoted in writing before work.",
@@ -7,7 +7,7 @@
   "Instant pay exists for UK trade mark filing only (one, two or three classes). Everything else is quote first.",
   "If a figure is not in this file it is not a Western Legal price."
  ],
- "count": 434,
+ "count": 435,
  "rows": [
   {
    "page": "/ar",
@@ -3032,6 +3032,13 @@
    "product": "Each additional class",
    "scope": "Added to the same application, on the same all inclusive basis.",
    "fee": "£450"
+  },
+  {
+   "page": "/a/dispute-resolution-solicitor",
+   "page_title": "Dispute resolution solicitor, fixed fee in writing",
+   "product": "Mediation: position statement and representation on the day",
+   "scope": "",
+   "fee": "from £3,400"
   },
   {
    "page": "/a/estate-planning-solicitor",
