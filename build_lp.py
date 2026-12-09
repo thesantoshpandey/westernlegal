@@ -326,7 +326,7 @@ html.vb .lp .qq-fixed{{display:block}}
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}(function(){{var c=null;try{{c=localStorage.getItem('wl_consent')}}catch(e){{}}if(!c)document.documentElement.classList.add('cpending');var g=(c==='accepted')?'granted':'denied';gtag('consent','default',{{ad_storage:g,analytics_storage:g,ad_user_data:g,ad_personalization:g,functionality_storage:'granted',security_storage:'granted',wait_for_update:500}});window.uetq=window.uetq||[];window.uetq.push('consent','default',{{ad_storage:g}});}})();</script><script async src="https://www.googletagmanager.com/gtag/js?id=AW-17980143249"></script><script>gtag('js',new Date());gtag('config','AW-17980143249');</script>
 <script>(function(w,d,t,u,o){{w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t);n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1,n.onload=n.onreadystatechange=function(){{var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||(o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)}};var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i);}})(window,document,"script","uetq",{{ti:"343268376",enableAutoSpaTracking:true}});</script>
-<script src="/js/consent.js?v=20261117a" defer></script><script src="/js/tracking.js?v=20261208a" defer></script>
+<script src="/js/consent.js?v=20261209a" defer></script><script src="/js/tracking.js?v=20261209a" defer></script>
 <script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};(function(){{try{{var v=new URLSearchParams(location.search).get('v');if(v==='b')document.documentElement.classList.add('vb');window.va('beforeSend',function(e){{if(e&&e.url){{e.url+=(e.url.indexOf('?')>-1?'&':'?')+'variant='+(v==='b'?'b':'a');}}return e;}});}}catch(e){{}}}})();</script><script defer src="/_vercel/insights/script.js"></script>
 </head><body class="lp">
 <header class="site"><div class="wrap">
@@ -387,7 +387,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <footer class="site"><div class="wrap"><div class="cols"><div>
 <p class="legal-line">{legal} <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/complaints">Complaints</a></p>
 </div></div></div></footer>
-<script src="/js/wl.js?v=20261208a" defer></script>
+<script src="/js/wl.js?v=20261209a" defer></script>
 <a class="wa-float" href="{wa}" target="_blank" rel="noopener" aria-label="WhatsApp us now"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.2.5 2.5.8 3.8.8 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.2 0-2.4-.3-3.5-.8l-.6-.3-4.9.9 1-4.7-.3-.6c-.9-1.6-1.4-3.4-1.4-5.3 0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.5 10.8-9.9 10.8zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg></a>
 </body></html>'''
 

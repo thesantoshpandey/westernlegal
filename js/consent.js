@@ -14,6 +14,31 @@
     }
     window.uetq = window.uetq || [];
     window.uetq.push('consent', 'update', { ad_storage: g });
+    if (state === 'accepted') clarity();
+    else if (typeof window.clarity === 'function') { try { window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' }); } catch (e) {} }
+  }
+
+  /* Microsoft Clarity (9 Dec 2026). Loaded only after Accept, never on Essential only.
+     Input masking is left at Clarity's default, so text typed into forms is not recorded. */
+  var clarityOn = false;
+  function clarity() {
+    if (clarityOn) { try { window.clarity('consentv2', { ad_Storage: 'granted', analytics_Storage: 'granted' }); } catch (e) {} return; }
+    clarityOn = true;
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', 'zqbaeeftbb');
+    try {
+      window.clarity('consentv2', { ad_Storage: 'granted', analytics_Storage: 'granted' });
+      var q = new URLSearchParams(location.search), d = {};
+      try { d = JSON.parse(localStorage.getItem('wl_attribution') || '{}') || {}; } catch (e) {}
+      var camp = q.get('utm_campaign') || d.utm_campaign, term = q.get('utm_term') || d.utm_term;
+      if (camp) window.clarity('set', 'utm_campaign', String(camp));
+      if (term) window.clarity('set', 'utm_term', String(term));
+      window.clarity('set', 'landing_page', String(d.landing_page || location.pathname).split('?')[0]);
+      window.clarity('set', 'variant', q.get('v') === 'b' ? 'b' : 'a');
+    } catch (e) {}
   }
 
   function close(el) { el.classList.remove('show'); document.body.classList.remove('consent-open'); document.documentElement.classList.remove('cpending'); setTimeout(function () { el.remove(); }, 220); }

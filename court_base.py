@@ -46,7 +46,7 @@ def page(p):
     head = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="' + url + '">', head)
     head = head.replace('/img/hero-city.jpg', '/img/' + p['img'])
     head = re.sub(r'<meta name="content-version" content="[^"]*">', '<meta name="content-version" content="真 ' + MARK + '">', head)
-    head = head.replace('/js/tracking.js?v=20260917b', '/js/tracking.js?v=20261113a')
+    head = head.replace('/js/tracking.js?v=20261209a', '/js/tracking.js?v=20261209a')
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', '', head, flags=re.S)
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r'<[^>]+>', '', a))}} for q, a in p['faq']]}
