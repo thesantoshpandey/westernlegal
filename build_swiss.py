@@ -18,7 +18,7 @@ spec = importlib.util.spec_from_file_location('ml', 'make_lang.py')
 ml = importlib.util.module_from_spec(spec); spec.loader.exec_module(ml)
 
 V_CSS, V_WL, MARK = ml.V_CSS, '20261201a', 'WL-2026-12-01'
-HEAD_TRACK = re.sub(r'consent\.js\?v=\w+', 'consent.js?v=20261209a', ml.HEAD_TRACK)
+HEAD_TRACK = re.sub(r'consent\.js\?v=\w+', 'consent.js?v=20261209b', ml.HEAD_TRACK)
 SITE = 'https://westernlegal.co.uk'
 PAGES = [('de-CH', 'schweiz'), ('fr-CH', 'suisse'), ('en-CH', 'switzerland')]
 S5 = ml.S5
@@ -94,7 +94,7 @@ def build(P):
 <meta name="content-version" content="真 {MARK}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/hero-city.jpg" fetchpriority="high">
-<link rel="stylesheet" href="/css/wl.css?v=20261208b{V_CSS}"><script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script><link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/logo-favicon.svg"><meta name="theme-color" content="#13294B">{HEAD_TRACK}{ml.STYLE}{EXTRA}</head>
+<link rel="stylesheet" href="/css/wl.css?v=20261209a{V_CSS}"><script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script><link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/logo-favicon.svg"><meta name="theme-color" content="#13294B">{HEAD_TRACK}{ml.STYLE}{EXTRA}</head>
 <body class="lx">
 <header class="site"><div class="wrap">
 <a class="brand" href="/{slug}"><img class="brandmark" src="/logo-wordmark-cream.svg" alt="Western Legal" width="1092" height="78" decoding="async"><small>{P["brandsmall"]}</small></a>
@@ -133,7 +133,7 @@ def build(P):
 <p style="margin-top:22px"><a class="btn tape" href="#qq">{F["btn"]}</a></p>
 </div></section>
 {footer}
-<script src="/js/wl.js?v=20261209a{V_WL}" defer></script>
+<script src="/js/wl.js?v=20261209b{V_WL}" defer></script>
 <a class="wa-float" href="https://wa.me/447822014066" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.2.5 2.5.8 3.8.8 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.2 0-2.4-.3-3.5-.8l-.6-.3-4.9.9 1-4.7-.3-.6c-.9-1.6-1.4-3.4-1.4-5.3 0-5.4 4.4-9.8 9.8-9.8s9.8 4.4 9.8 9.8-4.5 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z" fill="#fff"/></svg></a>
 </body></html>
 '''
