@@ -66,7 +66,7 @@
     var data = {};
     new FormData(form).forEach(function (v, k) { data[k] = v; });
     function success() {
-      if (typeof gtag === 'function') { gtag('event', 'conversion', { send_to: 'AW-17980143249/_293CM3WqaIcEJHtzP1C' }); }
+      if (typeof gtag === 'function') { gtag('event', 'conversion', { send_to: 'AW-17980143249/_293CM3WqaIcEJHtzP1C' }); } try { if (typeof window.clarity === 'function') window.clarity('event', 'form_submit'); } catch (e) {}
       if (typeof gtag === 'function' && location.pathname === '/gulf') { var gl = (window.WL_GULF_LABELS || {}).form_submit; gtag('event', 'gulf_form_submit', gl ? { send_to: gl, event_category: 'gulf' } : { event_category: 'gulf' }); } if (typeof gtag === 'function' && window.WL_PAGE_EVENTS && window.WL_PAGE_EVENTS.prefix) { var pe = window.WL_PAGE_EVENTS, pl = (pe.labels || {}).form_submit; gtag('event', pe.prefix + '_form_submit', pl ? { send_to: pl, event_category: pe.prefix } : { event_category: pe.prefix }); }
       window.uetq = window.uetq || []; window.uetq.push('event', 'submit', { event_category: 'form', event_label: (data.matter || 'General') }); try{if(typeof window.va==='function')window.va('event',{name:'form_submit',data:{path:location.pathname,form:'enquiry'}});}catch(e){}
       form.style.display = 'none';
@@ -356,7 +356,7 @@
     fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
       .then(function (r) {
         if (!r.ok) throw new Error('rejected');
-        if (typeof gtag === 'function') { gtag('event', 'conversion', { send_to: 'AW-17980143249/_293CM3WqaIcEJHtzP1C' }); }
+        if (typeof gtag === 'function') { gtag('event', 'conversion', { send_to: 'AW-17980143249/_293CM3WqaIcEJHtzP1C' }); } try { if (typeof window.clarity === 'function') window.clarity('event', 'form_submit'); } catch (e) {}
       if (typeof gtag === 'function' && location.pathname === '/gulf') { var gl = (window.WL_GULF_LABELS || {}).form_submit; gtag('event', 'gulf_form_submit', gl ? { send_to: gl, event_category: 'gulf' } : { event_category: 'gulf' }); } if (typeof gtag === 'function' && window.WL_PAGE_EVENTS && window.WL_PAGE_EVENTS.prefix) { var pe = window.WL_PAGE_EVENTS, pl = (pe.labels || {}).form_submit; gtag('event', pe.prefix + '_form_submit', pl ? { send_to: pl, event_category: pe.prefix } : { event_category: pe.prefix }); }
         window.uetq = window.uetq || []; window.uetq.push('event', 'submit', { event_category: 'form', event_label: 'quick_quote' }); try{if(typeof window.va==='function')window.va('event',{name:'form_submit',data:{path:location.pathname,form:'quick_quote'}});}catch(e){}
         var wrap = document.getElementById('qq');
