@@ -10,7 +10,7 @@ def warn(cat,msg): WARN.append((cat,msg))
 PAGES=sorted(glob.glob('*.html'))+sorted(glob.glob('insights/*.html'))
 LEGAL={'privacy.html','terms.html','complaints.html'}
 NOINDEX={'portal.html','thank-you.html'}
-OWN={'mergers-acquisitions.html','insights/buying-a-business-due-diligence.html'}  # own name pages, 13 Dec 2026: no company insurance or payment lines
+OWN={'mergers-acquisitions.html','insights/buying-a-business-due-diligence.html','shareholders-agreement.html','corporate-company.html'}  # own name pages, 13 Dec 2026: no company insurance or payment lines
 def txt(f): return open(f,encoding='utf-8',errors='ignore').read()
 
 # ---------- structure ----------
