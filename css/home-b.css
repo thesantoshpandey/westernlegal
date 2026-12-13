@@ -4,7 +4,7 @@
    Spacing on a 4px grid. One easing curve. */
 
 .hb{
-  --night:#081428; --panel:#0E2140; --bone:#F5F3EE; --slate:#F5F3EE; --mist:#D3DAE6; --brass:#C7CED8;
+  --night:#081428; --panel:#0E2140; --bone:#F5F3EE; --slate:#F5F3EE; --mist:#D3DAE6; --brass:#D9DEE6;
   --hair:rgba(245,243,238,.10); --hair2:rgba(245,243,238,.28);
   --serif:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -48,7 +48,7 @@
 .hb-quote form.qqform .btn{height:52px;margin:0;padding:0 28px;border:0;border-radius:2px;background:var(--brass);color:#0A1830;
   font:500 16px/1 "Montserrat",system-ui,sans-serif;white-space:nowrap;cursor:pointer;width:auto;
   transition:background-color .15s var(--ease),transform .15s var(--ease)}
-.hb-quote form.qqform .btn:hover{background:#DCE1E8}
+.hb-quote form.qqform .btn:hover{background:#EEF1F5}
 .hb-quote form.qqform .btn:active{transform:scale(.98)}
 .hb-quote .qq-err{grid-column:1/-1;font-size:14px;color:#F3B0A6;margin:0}
 .hb-quote .qq-ok{font-size:17px;color:var(--bone);padding:12px 0}
