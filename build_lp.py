@@ -251,6 +251,8 @@ def page_html(slug, L):
     own = L.get('own')
     mast = 'Solicitor led · England &amp; Wales' if own else 'Solicitors · England &amp; Wales · Ireland'
     mast = L.get('mast', mast)
+    prov = '<div class="qq-fee qq-prov" style="margin-top:8px">This work is carried out by Santosh Pandey, Solicitor of England and Wales, SRA number 641612, in his own name. You engage him and pay him directly. Western Legal Corporation Limited is not a party to this work.</div>' if own else ''
+    fastline = 'Replies within the hour in business hours.' if own else 'Replies within the hour in business hours. Most work done the same day.'
     byline = '<p class="byline">Handled personally by Santosh Pandey, Solicitor of England and Wales. You deal with him directly, start to finish.</p>' if own else ''
     ireland = '' if own else ' · Solicitor (Ireland), S28750'
     legal = 'Provided by Santosh Pandey, Solicitor of England and Wales (SRA 641612), in his own name, not by Western Legal Corporation Limited.' if own else 'Western Legal is the trading name of Western Legal Corporation Limited, company number 10453250, 19 The Circle, Queen Elizabeth Street, London SE1 2JE. Work is carried out by Santosh Pandey, Solicitor of England and Wales (SRA 641612) and Solicitor (Ireland, S28750).'
@@ -342,7 +344,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <div class="promises">
 <div><b>Fixed fee</b><span>Agreed in writing before work starts. The fee quoted is the fee paid. No VAT.</span></div>
 <div><b>In writing</b><span>Advice by email, documents in days. No meetings, no calls, no attendance.</span></div>
-<div><b>Fast</b><span>Replies within the hour in business hours. Most work done the same day.</span></div>
+<div><b>Fast</b><span>{fastline}</span></div>
 </div>
 <div class="proofrow"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Rated ★★★★★ on Trustpilot</a> · Solicitor of England &amp; Wales, SRA 641612{ireland} · Remote across England and Wales</div>
 <div class="lp-art"><img src="{L['img'][0]}" alt="{H.escape(L['img'][1])}" loading="eager" decoding="async"></div>
@@ -350,7 +352,7 @@ html.vb .lp .qq-fixed{{display:block}}
 <div class="qq" id="qq">
 <div class="qq-head">Get your fixed fee in writing</div>
 <div class="qq-sub">Your name and WhatsApp number. The fee and scope come back in writing, usually within the hour.</div>
-{lead_line}
+{lead_line}{prov}
 <div class="qq-fixed">Fixed fee, quoted in writing within the hour · No VAT</div>
 {wa1}<form class="qqform" id="qqform" novalidate onsubmit="return false" data-mode="short:true" data-endpoint="/api/lead">
 <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
