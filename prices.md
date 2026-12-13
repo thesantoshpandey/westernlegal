@@ -1,5 +1,5 @@
 # Western Legal master price list
-Generated 2026-12-13 from the live schedules. 435 rows across 70 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-12-13 from the live schedules. 438 rows across 71 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
@@ -321,6 +321,11 @@ Generated 2026-12-13 from the live schedules. 435 rows across 70 pages. No VAT. 
 ## Licence to Assign, Alter or Underlet  (/licence-to-assign-alter-underlet)
 - Licence to assign, underlet or alter, advised and negotiated | from £850 | Consent terms advised and negotiated with the landlord or tenant to agreed form; where the licence is a deed, an instructed authorised solicitor prepares it. Completion handled by us is added by annual rent band: £395 up to £30,000, £650 for £30,001 to £60,000, £1,000 over £60,000. Where there is no rack rent, completion is £650, or £1,000 where a lender's consent or more than two parties are involved.
 - Licence to occupy, drafted or reviewed | from £550 | Short term occupation without granting a tenancy: exclusivity, termination, and the drafting that keeps it a licence rather than a lease by accident.
+
+## Buying or Selling a Company or Business  (/mergers-acquisitions)
+- Heads of terms | from £650 | Heads of terms drafted or reviewed: the price mechanism, conditions, exclusivity and which terms are binding.
+- Share purchase agreement | from £1,800 | The agreement drafted or reviewed for the buyer or the seller, signed under hand: price, warranties, indemnities and completion steps.
+- Share sale package | from £3,000 | The share purchase agreement with the disclosure letter, board minutes, stock transfer forms and completion documents.
 
 ## Netherlands  (/netherlands)
 - UK trademark, one class | from EUR 745 | Filed at the UKIPO within 48 hours of instruction. New EU filings do not cover the United Kingdom.

@@ -56,6 +56,7 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Commercial Lease Renewal Solicitor (/commercial-lease-renewal): Section 25 notice assessment £495; New lease or renewal, settled to agreed form from £1,450; Completion handled by us, annual rent up to £30,000 £395; Completion handled by us, annual rent £30,001 to £60,000 £650; Completion handled by us, annual rent over £60,000 £1,000
 - Dilapidations Solicitor (/dilapidations-solicitor): Commercial: renewal, dilapidations, forfeiture advice from £850
 - US Trademark Filing (USPTO) (/us-trademark-filing): US trademark filing (USPTO), one class £1,195; Each additional class £450
+- Buying or Selling a Company or Business (/mergers-acquisitions): Heads of terms from £650; Share purchase agreement from £1,800; Share sale package from £3,000
 
 ## Practice areas
 - Mediation & Arbitration Representation: /arbitration-mediation
@@ -105,11 +106,12 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - SICC Disputes: /sicc
 - AIFC Court Disputes: /aifc-court
 - US Trademark Filing (USPTO): /us-trademark-filing
+- Buying or Selling a Company or Business: /mergers-acquisitions
 
 ## Not offered
 Company formation and incorporation, share transfers, allotments and buybacks, buying or selling a business, mergers and acquisitions, advice to employees and employment tribunal proceedings, conveyancing, preparation or registration of land instruments and lease deeds over three years, probate grants, conduct of litigation in court, rights of audience in court, immigration, notarial acts, and holding client money. Court advocacy is referred to instructed counsel; reserved property steps are referred to instructed authorised solicitors.
 
-## Guides (42 plain English guides)
+## Guides (43 plain English guides)
 - Board Resolutions: Why Downloaded Templates Fail Companies: /insights/board-resolutions-templates
 - Brexit Clone UK Trademarks: The 2026 Non-Use Exposure: /insights/brexit-clone-trademarks-use-deadline
 - What Does a Solicitor Check in a Commercial Lease?: /insights/commercial-lease-review-checklist
@@ -152,6 +154,7 @@ Company formation and incorporation, share transfers, allotments and buybacks, b
 - Deed of Variation of a Lease: When It Becomes a New Lease: /insights/deed-of-variation-commercial-lease
 - How to Write a Letter Before Action: What It Must Contain: /insights/how-to-write-a-letter-before-action
 - UKIPO Trademark Search: How to Search the UK Register: /insights/ukipo-trade-mark-search
+- Buying a Business: The Due Diligence That Actually Matters: /insights/buying-a-business-due-diligence
 
 ## International and language desks
 - Ireland: /ireland
