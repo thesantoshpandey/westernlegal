@@ -78,6 +78,19 @@
     sv: { t: 'Kakor på webbplatsen', l: 'Vi använder nödvändiga kakor för att webbplatsen ska fungera. Med ert samtycke använder vi också analys- och annonskakor för att förstå hur webbplatsen hittas och används. Ni kan ändra ert val när som helst. Läs mer i vår <a href="/privacy">integritetspolicy</a> (på engelska).', s: 'Med ert samtycke använder vi analys- och annonskakor. <a href="/privacy">Integritetspolicy</a>', a: 'Godkänn', e: 'Bara nödvändiga' },
     fi: { t: 'Evästeet tällä sivustolla', l: 'Käytämme välttämättömiä evästeitä, jotta sivusto toimii. Suostumuksellanne käytämme myös analytiikka- ja mainosevästeitä ymmärtääksemme, miten sivusto löydetään ja miten sitä käytetään. Voitte muuttaa valintaanne milloin tahansa. Lisätietoja <a href="/privacy">tietosuojaselosteessamme</a> (englanniksi).', s: 'Suostumuksellanne käytämme analytiikka- ja mainosevästeitä. <a href="/privacy">Tietosuojaseloste</a>', a: 'Hyväksy', e: 'Vain pakolliset' }
   })[LANG] || null;
+  /* The notice must never sit over the quote form. If the bottom bar would cover a field or
+     button of the form in view, the notice moves to the top of the page, in the page flow. */
+  function clear(w) {
+    if (window.innerWidth < 768 || w.classList.contains('top')) return;
+    var q = document.getElementById('qq'); if (!q) return;
+    var c = w.getBoundingClientRect(), off = parseFloat(getComputedStyle(w).bottom) || 0, top = window.innerHeight - c.height - off, hit = false;
+    q.querySelectorAll('.wa1-btn,input:not([type=hidden]),textarea,select,button').forEach(function (e) {
+      if (!e.offsetParent) return;
+      var r = e.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > top) hit = true;
+    });
+    if (hit) { w.classList.add('top'); document.body.insertBefore(w, document.body.firstChild); document.body.classList.remove('consent-open'); }
+  }
   function banner() {
     var w = document.createElement('div');
     w.className = 'consent';
@@ -105,9 +118,15 @@
         '</div>' +
       '</div>';
     w.insertAdjacentHTML('beforeend', MEASURE);
+    /* wide screens: one slim line, so the opt out link rides in the short text */
+    var sh = w.querySelector('.cc-short');
+    if (sh) sh.insertAdjacentHTML('beforeend', '<span class="cc-opt"> Page use is also measured without cookies: <a href="#" data-no-clarity>' + (optedOut() ? OFF : 'Opt out of usage measurement') + '</a>.</span>');
     document.body.appendChild(w);
     document.body.classList.add('consent-open');
-    requestAnimationFrame(function () { w.classList.add('show'); });
+    requestAnimationFrame(function () { w.classList.add('show'); clear(w); });
+    window.addEventListener('resize', function () { if (w.parentNode) clear(w); });
+    window.addEventListener('load', function () { if (w.parentNode) clear(w); });
+    [300, 900, 2000].forEach(function (t) { setTimeout(function () { if (w.parentNode) clear(w); }, t); });
     w.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-c]');
       if (!b) return;
