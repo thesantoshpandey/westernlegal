@@ -4,7 +4,7 @@
    Spacing on a 4px grid. One easing curve. */
 
 .hb{
-  --night:#081428; --panel:#0E2140; --bone:#FFFFFF; --slate:#FFFFFF; --mist:#D3DAE6; --brass:#D9DEE6;
+  --night:#081428; --panel:#0E2140; --bone:#FFFFFF; --slate:#FFFFFF; --mist:#FFFFFF; --brass:#D9DEE6;
   --hair:rgba(245,243,238,.10); --hair2:rgba(245,243,238,.28);
   --serif:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -361,7 +361,7 @@ footer.site .fg+.fg{margin-top:32px}
 footer.site .fg h4{margin:0 0 12px}
 footer.site .fg button{all:unset;font:inherit;color:inherit;letter-spacing:inherit;display:block;cursor:default}
 footer.site .fg-n{display:none}
-footer.site .fg-l a{font-size:13.5px;line-height:1.35;margin-bottom:8px;color:#D3DAE6}
+footer.site .fg-l a{font-size:13.5px;line-height:1.35;margin-bottom:8px;color:#FFFFFF}
 footer.site .fg-l a:hover{color:#D9DEE6}
 @media(max-width:1000px) and (min-width:641px){footer.site .fcols{grid-template-columns:1fr 1fr;gap:32px 28px}footer.site .fbrand{grid-column:1/-1}}
 @media(max-width:640px){
@@ -372,7 +372,7 @@ footer.site .fg-l a:hover{color:#D9DEE6}
   footer.site .fg h4{margin:0;font-size:15px}
   footer.site .fjs .fg button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;cursor:pointer;box-sizing:border-box}
   footer.site .fjs .fg button:focus-visible{outline:2px solid #D9DEE6;outline-offset:2px}
-  footer.site .fjs .fg-n{display:inline-flex;align-items:center;gap:10px;color:#A9B7CC;font-weight:400;font-variant-numeric:tabular-nums}
+  footer.site .fjs .fg-n{display:inline-flex;align-items:center;gap:10px;color:#FFFFFF;font-weight:400;font-variant-numeric:tabular-nums}
   footer.site .fjs .fg-n::after{content:"";width:8px;height:8px;border-right:1.5px solid #D9DEE6;border-bottom:1.5px solid #D9DEE6;transform:rotate(45deg) translateY(-3px);transition:transform .2s cubic-bezier(.2,.7,.2,1)}
   footer.site .fjs .fg.open .fg-n::after{transform:rotate(225deg) translate(-2px,-1px)}
   footer.site .fjs .fg-l{display:none;padding:0 0 16px}

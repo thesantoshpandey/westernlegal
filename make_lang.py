@@ -32,11 +32,11 @@ body.lx .jsec:nth-of-type(even){background:#0E2445}
 body.lx .jsec h2{font-size:clamp(22px,3vw,30px);margin:8px 0 10px}
 body.lx .jsec p.sub{max-width:62ch}
 body.lx .schedule{margin-top:22px}
-body.lx .scope{font-size:14px;color:#C3D0E2;max-width:70ch}
+body.lx .scope{font-size:14px;color:#FFFFFF;max-width:70ch}
 body.lx .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}
 body.lx .steps3 div{border-left:2px solid var(--gold);padding-left:14px}
 body.lx .steps3 b{display:block;color:var(--gold);font-size:13px;letter-spacing:.06em;margin-bottom:6px}
-body.lx .imp{margin-top:28px;font-size:13.5px;color:#C3D0E2;max-width:74ch;line-height:1.6}
+body.lx .imp{margin-top:28px;font-size:13.5px;color:#FFFFFF;max-width:74ch;line-height:1.6}
 body.lx .imp h3{font-size:15px;color:var(--ink);margin:0 0 8px}
 body.lx .imp a{color:var(--ink);text-decoration:underline;display:inline}
 @media(max-width:767px){body.lx .hero .wrap{grid-template-columns:1fr} body.lx .steps3{grid-template-columns:1fr} body.lx .hero .art{display:none} body.lx .ennote{font-size:14px}}
@@ -45,10 +45,10 @@ body.lx .hero .ennote{order:3}
  body.lx .hero h1{font-size:clamp(30px,3.1vw,44px);line-height:1.25}
  body.lx .qq{max-width:540px;margin-top:22px}
  body.lx .qq-fee{font-size:19px;font-weight:700;color:var(--gold);margin-bottom:4px}
- body.lx .qq-proof{font-size:13.5px;color:#C3D0E2;margin-bottom:14px}
+ body.lx .qq-proof{font-size:13.5px;color:#FFFFFF;margin-bottom:14px}
  body.lx .qqform input[type=text]{display:block;width:100%;box-sizing:border-box;padding:15px 16px;margin:0 0 10px;font-size:16px;background:rgba(255,255,255,.05);border:1px solid var(--rule);color:var(--ink);border-radius:2px}
  body.lx .qq-btn{display:block;width:100%;padding:16px;font-size:16px;font-weight:700;margin:4px 0 0}
- body.lx .qq-micro,body.lx .qq-wa{font-size:13.5px;color:#C3D0E2;margin:10px 0 0}
+ body.lx .qq-micro,body.lx .qq-wa{font-size:13.5px;color:#FFFFFF;margin:10px 0 0}
  body.lx .qq-wa{display:block}
  body.lx .qq-wa a{color:var(--ink);text-decoration:underline}
 }
