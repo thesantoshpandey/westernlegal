@@ -1,5 +1,5 @@
 # Western Legal master price list
-Generated 2026-12-09 from the live schedules. 435 rows across 70 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-12-13 from the live schedules. 435 rows across 70 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
