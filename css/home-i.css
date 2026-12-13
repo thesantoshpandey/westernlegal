@@ -4,7 +4,7 @@
    Spacing on a 4px grid. One easing curve. */
 
 .hb{
-  --night:#081428; --panel:#0E2140; --bone:#F5F3EE; --slate:#F5F3EE; --mist:#D3DAE6; --brass:#C7CED8;
+  --night:#081428; --panel:#0E2140; --bone:#F5F3EE; --slate:#F5F3EE; --mist:#D3DAE6; --brass:#D9DEE6;
   --hair:rgba(245,243,238,.10); --hair2:rgba(245,243,238,.28);
   --serif:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -48,7 +48,7 @@
 .hb-quote form.qqform .btn{height:52px;margin:0;padding:0 28px;border:0;border-radius:2px;background:var(--brass);color:#0A1830;
   font:500 16px/1 "Montserrat",system-ui,sans-serif;white-space:nowrap;cursor:pointer;width:auto;
   transition:background-color .15s var(--ease),transform .15s var(--ease)}
-.hb-quote form.qqform .btn:hover{background:#DCE1E8}
+.hb-quote form.qqform .btn:hover{background:#EEF1F5}
 .hb-quote form.qqform .btn:active{transform:scale(.98)}
 .hb-quote .qq-err{grid-column:1/-1;font-size:14px;color:#F3B0A6;margin:0}
 .hb-quote .qq-ok{font-size:17px;color:var(--bone);padding:12px 0}
@@ -231,7 +231,7 @@
 /* ================= impeccable trial: same world, different structure ================= */
 
 /* the parts the browser draws carry the palette too */
-.home-i ::selection{background:#C7CED8;color:#081428}
+.home-i ::selection{background:#D9DEE6;color:#081428}
 .home-i{scrollbar-color:rgba(245,243,238,.28) #081428}
 .hi input,.hi textarea{caret-color:var(--brass)}
 .hi a{text-underline-offset:4px;text-decoration-thickness:1px}
@@ -248,7 +248,7 @@
 .hi-search input{width:100%;height:60px;padding:0 20px;background:#0A1830;color:var(--bone);border:1px solid var(--hair2);border-radius:2px;
   font:300 19px/60px "Montserrat",system-ui,sans-serif;transition:border-color .15s var(--ease),box-shadow .15s var(--ease)}
 .hi-search input::placeholder{color:var(--mist);opacity:.75}
-.hi-search input:focus{outline:none;border-color:var(--brass);box-shadow:0 0 0 3px rgba(199,206,216,.18)}
+.hi-search input:focus{outline:none;border-color:var(--brass);box-shadow:0 0 0 3px rgba(217,222,230,.18)}
 .hi-search input::-webkit-search-cancel-button{-webkit-appearance:none;width:16px;height:16px;cursor:pointer;
   background:linear-gradient(45deg,transparent 46%,var(--mist) 46%,var(--mist) 54%,transparent 54%),linear-gradient(-45deg,transparent 46%,var(--mist) 46%,var(--mist) 54%,transparent 54%)}
 .hi-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
@@ -362,7 +362,7 @@ footer.site .fg h4{margin:0 0 12px}
 footer.site .fg button{all:unset;font:inherit;color:inherit;letter-spacing:inherit;display:block;cursor:default}
 footer.site .fg-n{display:none}
 footer.site .fg-l a{font-size:13.5px;line-height:1.35;margin-bottom:8px;color:#D3DAE6}
-footer.site .fg-l a:hover{color:#C7CED8}
+footer.site .fg-l a:hover{color:#D9DEE6}
 @media(max-width:1000px) and (min-width:641px){footer.site .fcols{grid-template-columns:1fr 1fr;gap:32px 28px}footer.site .fbrand{grid-column:1/-1}}
 @media(max-width:640px){
   footer.site .fcols{grid-template-columns:1fr;gap:0}
@@ -371,9 +371,9 @@ footer.site .fg-l a:hover{color:#C7CED8}
   footer.site .fcol:last-child .fg:last-child{border-bottom:1px solid rgba(245,243,238,.10)}
   footer.site .fg h4{margin:0;font-size:15px}
   footer.site .fjs .fg button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;cursor:pointer;box-sizing:border-box}
-  footer.site .fjs .fg button:focus-visible{outline:2px solid #C7CED8;outline-offset:2px}
+  footer.site .fjs .fg button:focus-visible{outline:2px solid #D9DEE6;outline-offset:2px}
   footer.site .fjs .fg-n{display:inline-flex;align-items:center;gap:10px;color:#A9B7CC;font-weight:400;font-variant-numeric:tabular-nums}
-  footer.site .fjs .fg-n::after{content:"";width:8px;height:8px;border-right:1.5px solid #C7CED8;border-bottom:1.5px solid #C7CED8;transform:rotate(45deg) translateY(-3px);transition:transform .2s cubic-bezier(.2,.7,.2,1)}
+  footer.site .fjs .fg-n::after{content:"";width:8px;height:8px;border-right:1.5px solid #D9DEE6;border-bottom:1.5px solid #D9DEE6;transform:rotate(45deg) translateY(-3px);transition:transform .2s cubic-bezier(.2,.7,.2,1)}
   footer.site .fjs .fg.open .fg-n::after{transform:rotate(225deg) translate(-2px,-1px)}
   footer.site .fjs .fg-l{display:none;padding:0 0 16px}
   footer.site .fjs .fg.open .fg-l{display:block}
