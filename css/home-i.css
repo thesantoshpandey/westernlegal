@@ -4,7 +4,7 @@
    Spacing on a 4px grid. One easing curve. */
 
 .hb{
-  --night:#081428; --panel:#0E2140; --bone:#F5F3EE; --slate:#F5F3EE; --mist:#D3DAE6; --brass:#D9DEE6;
+  --night:#081428; --panel:#0E2140; --bone:#FFFFFF; --slate:#FFFFFF; --mist:#D3DAE6; --brass:#D9DEE6;
   --hair:rgba(245,243,238,.10); --hair2:rgba(245,243,238,.28);
   --serif:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
