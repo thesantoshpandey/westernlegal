@@ -91,7 +91,7 @@ TPTEXT = {"en": f"Rated {S5} consistently on Trustpilot",
 def tpline(lang):
     """The rating line under the h1, as on every page of the site (28 Nov 2026; reworded 30 Nov 2026)."""
     return ('<p class="tpline" style="order:2;margin:10px 0 0;font-size:14px;font-weight:600;letter-spacing:.01em">'
-            '<a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener" style="color:#E8B54A;text-decoration:none">'
+            '<a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener" style="color:#C7CED8;text-decoration:none">'
             f'{TPTEXT[lang[:2]]}</a></p>')
 
 
