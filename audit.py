@@ -91,13 +91,14 @@ for f in PAGES:
 # ---------- links and images ----------
 have={f[:-5] for f in glob.glob('*.html')} | {'insights'} | {'insights/'+f.split('/')[-1][:-5] for f in glob.glob('insights/*.html')} | {''}
 ahave={'a/'+f.split('/')[-1][:-5] for f in glob.glob('a/*.html')}  # ad landing pages: valid link targets, never in the sitemap
+thave=set(json.load(open('i18n/built.json'))) if os.path.exists('i18n/built.json') else set()  # translated pages built by build_i18n.py
 red={r['source'].lstrip('/') for r in json.load(open('vercel.json')).get('redirects',[])}
 imgs=set(os.listdir('img'))
 for f in PAGES:
     s=txt(f)
     for m in re.finditer(r'href="/([a-z0-9\-/]*)"',s):
         u=m.group(1).rstrip('/')
-        if u and u not in have and u not in ahave and u not in red and not u.startswith(('img','css','js','api')):
+        if u and u not in have and u not in ahave and u not in thave and u not in red and not u.startswith(('img','css','js','api')):
             fail('links',f'{f}: broken link /{u}')
     for m in re.finditer(r'href="(/[a-z0-9\-/]*\.html)"',s):
         fail('links',f'{f}: .html link {m.group(1)}')
@@ -206,7 +207,7 @@ try:
 except Exception as e: fail('sitemap',f'invalid XML: {e}')
 listed={u.replace('https://westernlegal.co.uk','').strip('/') for u in re.findall(r'<loc>([^<]*)</loc>',sm)}
 for u in listed:
-    if u and u not in have: fail('sitemap',f'lists non-existent /{u}')
+    if u and u not in have and u not in thave: fail('sitemap',f'lists non-existent /{u}')
 for p in have:
     if p in ('','index','portal','thank-you','trademark-instructed','insights/index'): continue
     if p not in listed: fail('sitemap',f'missing /{p}')
