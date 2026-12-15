@@ -109,14 +109,17 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Buying or Selling a Company or Business: /mergers-acquisitions
 - Solicitor لعقود الإيجار التجارية: /ar/commercial-lease-solicitor
 - اتصلوا بنا: /ar/contact
+- شراء شركة أو منشأة أو بيعها: /ar/mergers-acquisitions
 - رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
 - Solicitor للعلامات التجارية في المملكة المتحدة والاتحاد الأوروبي: /ar/trademarks
 - Solicitor für Gewerbemietverträge: /de/commercial-lease-solicitor
 - Kontakt: /de/contact
+- Kauf oder Verkauf einer Gesellschaft oder eines Unternehmens: /de/mergers-acquisitions
 - Gutachten zum Schweizer Recht auf Englisch: /de/swiss-law
 - Solicitor für UK & EU Marken: /de/trademarks
 - Solicitor en baux commerciaux: /fr/commercial-lease-solicitor
 - Contact: /fr/contact
+- Achat ou vente d’une société ou d’une entreprise: /fr/mergers-acquisitions
 - Avis de droit suisse en anglais: /fr/swiss-law
 - Solicitor en marques Royaume-Uni & UE: /fr/trademarks
 
