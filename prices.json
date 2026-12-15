@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "source": "https://westernlegal.co.uk schedules",
  "rules": [
   "Quote only what appears here, at the fee shown. 'from' means the base tier; anything beyond the stated scope is quoted in writing before work.",
@@ -7,7 +7,7 @@
   "Instant pay exists for UK trade mark filing only (one, two or three classes). Everything else is quote first.",
   "If a figure is not in this file it is not a Western Legal price."
  ],
- "count": 438,
+ "count": 435,
  "rows": [
   {
    "page": "/ar",
@@ -1510,13 +1510,6 @@
   {
    "page": "/ja",
    "page_title": "日本企業の英国進出・英国取引",
-   "product": "先行商標調査",
-   "scope": "1件£150、書面で見解をお伝えします（30日以内のご依頼で出願料金に全額充当）。出願する商標の調査は£555の出願料金に含まれます",
-   "fee": "1件£150"
-  },
-  {
-   "page": "/ja",
-   "page_title": "日本企業の英国進出・英国取引",
    "product": "秘密保持契約（NDA）",
    "scope": "片務・双務いずれも、取引内容に合わせて作成。48時間で納品",
    "fee": "£245から"
@@ -2707,13 +2700,6 @@
   {
    "page": "/tr",
    "page_title": "Türk Şirketleri için İngiltere'de Marka ve Sözleşme",
-   "product": "Önceki marka araştırması",
-   "scope": "Her araştırma £150, görüş yazılı olarak iletilir (30 gün içinde başvuru yapılırsa başvuru ücretinden düşülür). Başvurusu yapılan markanın araştırması £555 başvuru ücretine dahildir",
-   "fee": "Araştırma başı £150"
-  },
-  {
-   "page": "/tr",
-   "page_title": "Türk Şirketleri için İngiltere'de Marka ve Sözleşme",
    "product": "Gizlilik sözleşmesi (NDA)",
    "scope": "Tek taraflı veya karşılıklı, işleme göre hazırlanır. 48 saatte teslim",
    "fee": "£245'ten itibaren"
@@ -2773,13 +2759,6 @@
    "product": "Filing the opposition (attacking)",
    "scope": "You oppose a conflicting application: TM7 grounds drafted and filed with evidence strategy.",
    "fee": "from £1,200"
-  },
-  {
-   "page": "/trademarks",
-   "page_title": "UK & EU Trademark Solicitor",
-   "product": "Conflict search",
-   "scope": "A search on a proposed mark before you decide to file, with a written view. £150 per mark or variation searched, credited in full against your filing fee if you instruct within 30 days. Included in the £555 filing for the mark being filed.",
-   "fee": "£150 per mark"
   },
   {
    "page": "/trademarks",
