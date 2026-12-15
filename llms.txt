@@ -112,6 +112,7 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - اتصلوا بنا: /ar/contact
 - تحصيل الديون والمنازعات: /ar/disputes-debt-recovery
 - Western Legal: /ar/home
+- Solicitor للمؤجرين: /ar/landlord-solicitor
 - شراء شركة أو منشأة أو بيعها: /ar/mergers-acquisitions
 - ترخيص FINMA وطلبات SRO: /ar/swiss-financial-regulation
 - رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
@@ -122,6 +123,8 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Kontakt: /de/contact
 - Forderungseinzug und Streitigkeiten: /de/disputes-debt-recovery
 - Western Legal: /de/home
+- Solicitor für Vermieter: /de/landlord-solicitor
+- Mahnschreiben vor Klageerhebung: /de/letter-before-action
 - Licence to Assign, Alter oder Underlet: /de/licence-to-assign-alter-underlet
 - Kauf oder Verkauf einer Gesellschaft oder eines Unternehmens: /de/mergers-acquisitions
 - Solicitor für Gesellschaftervereinbarungen: /de/shareholders-agreement
@@ -135,6 +138,8 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Contact: /fr/contact
 - Recouvrement de créances et litiges: /fr/disputes-debt-recovery
 - Western Legal: /fr/home
+- Solicitor pour bailleurs: /fr/landlord-solicitor
+- Mise en demeure: /fr/letter-before-action
 - Licence to assign, alter ou underlet: /fr/licence-to-assign-alter-underlet
 - Achat ou vente d’une société ou d’une entreprise: /fr/mergers-acquisitions
 - Solicitor en pactes d’actionnaires: /fr/shareholders-agreement
