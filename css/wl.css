@@ -1645,3 +1645,31 @@ header.site{background:#0A1B33 !important}
     background:linear-gradient(90deg,rgba(10,27,51,.90) 0,rgba(10,27,51,.76) 40%,rgba(10,27,51,.36) 74%,rgba(10,27,51,.24) 100%),linear-gradient(180deg,rgba(10,27,51,.55) 0,rgba(10,27,51,0) 22%,rgba(10,27,51,0) 70%,#0A1B33 100%)}
   body:not(.home):not(.lp) section.hero:has(.art img.photo) .art .qq{background:rgba(10,27,51,.90);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 }
+
+/* ---------- 15 Dec 2026: language toggle and translated pages ---------- */
+.langsw{display:flex;align-items:center;gap:2px;margin:0 6px 0 auto;font-size:12.5px;line-height:1;white-space:nowrap}
+.langsw a,.langsw b{display:inline-block;padding:7px 8px;color:#FFFFFF !important;text-decoration:none;font-weight:300 !important;border-bottom:1px solid transparent}
+.langsw b{font-weight:600 !important;border-bottom-color:#D9DEE6}
+.langsw a:hover{border-bottom-color:rgba(217,222,230,.6)}
+header.site .wrap > .langsw + nav.main{margin-left:0}
+@media(max-width:900px){.langsw{font-size:12px;margin:0 4px 0 auto}.langsw a,.langsw b{padding:8px 5px}}
+@media(max-width:400px){.langsw a,.langsw b{padding:8px 4px;font-size:11.5px}}
+.trnote{max-width:1180px;margin:0 auto;padding:18px 24px 0;font-size:12.5px;color:#FFFFFF;text-align:start}
+/* Arabic: right to left */
+html[dir=rtl] body{font-family:'IBM Plex Sans Arabic','Montserrat',system-ui,sans-serif}
+html[dir=rtl] body *{letter-spacing:0 !important;font-family:inherit}
+html[dir=rtl] p,html[dir=rtl] li,html[dir=rtl] td,html[dir=rtl] th,html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] summary,html[dir=rtl] label,html[dir=rtl] .lede,html[dir=rtl] .qq-fee,html[dir=rtl] .qq-scope,html[dir=rtl] .wa1-rev,html[dir=rtl] .trust1{text-align:right !important}
+html[dir=rtl] .schedule td.fee,html[dir=rtl] .schedule th:last-child{text-align:left !important}
+html[dir=rtl] input,html[dir=rtl] textarea,html[dir=rtl] select{text-align:right;direction:rtl}
+html[dir=rtl] .langsw{margin:0 auto 0 6px}
+html[dir=rtl] .microbar,html[dir=rtl] .microbar *{direction:ltr}
+@media(min-width:901px){
+  html[dir=rtl] body:not(.home):not(.lp) section.hero:has(.art img.photo)::after{
+    background:linear-gradient(270deg,rgba(10,27,51,.90) 0,rgba(10,27,51,.76) 40%,rgba(10,27,51,.36) 74%,rgba(10,27,51,.24) 100%),linear-gradient(180deg,rgba(10,27,51,.55) 0,rgba(10,27,51,0) 22%,rgba(10,27,51,0) 70%,#0A1B33 100%)}
+}
+.langsw .ls{display:none}
+header.site nav.main > a,header.site nav.main .navdrop-t,header.site nav.main a.btn,header.site nav.main a.btn span{white-space:nowrap}
+header.site nav.main{flex-shrink:0}
+@media(max-width:1180px){.langsw .lf{display:none}.langsw .ls{display:inline}}
+html[dir=rtl],html[dir=rtl] body{overflow-x:hidden}
+html[dir=rtl] [style*="left:-9999px"]{left:auto !important;right:-9999px !important}
