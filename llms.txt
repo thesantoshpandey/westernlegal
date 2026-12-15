@@ -107,6 +107,9 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - AIFC Court Disputes: /aifc-court
 - US Trademark Filing (USPTO): /us-trademark-filing
 - Buying or Selling a Company or Business: /mergers-acquisitions
+- رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
+- Gutachten zum Schweizer Recht auf Englisch: /de/swiss-law
+- Avis de droit suisse en anglais: /fr/swiss-law
 
 ## Not offered
 Company formation and incorporation, share transfers, allotments and buybacks, buying or selling a business, mergers and acquisitions, advice to employees and employment tribunal proceedings, conveyancing, preparation or registration of land instruments and lease deeds over three years, probate grants, conduct of litigation in court, rights of audience in court, immigration, notarial acts, and holding client money. Court advocacy is referred to instructed counsel; reserved property steps are referred to instructed authorised solicitors.
