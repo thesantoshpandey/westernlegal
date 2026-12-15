@@ -107,24 +107,35 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - AIFC Court Disputes: /aifc-court
 - US Trademark Filing (USPTO): /us-trademark-filing
 - Buying or Selling a Company or Business: /mergers-acquisitions
+- Solicitor للأعمال: /ar/business-solicitor
+- Solicitor لتجديد عقد الإيجار التجاري: /ar/commercial-lease-renewal
 - اتصلوا بنا: /ar/contact
+- تحصيل الديون والمنازعات: /ar/disputes-debt-recovery
 - Western Legal: /ar/home
 - شراء شركة أو منشأة أو بيعها: /ar/mergers-acquisitions
 - ترخيص FINMA وطلبات SRO: /ar/swiss-financial-regulation
 - رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
 - رأي في الضرائب السويسرية بالإنجليزية: /ar/swiss-tax
+- Solicitor für Unternehmen: /de/business-solicitor
+- Solicitor für die Verlängerung von Gewerbemietverträgen: /de/commercial-lease-renewal
 - Solicitor für Gewerbemietverträge: /de/commercial-lease-solicitor
 - Kontakt: /de/contact
+- Forderungseinzug und Streitigkeiten: /de/disputes-debt-recovery
 - Western Legal: /de/home
+- Licence to Assign, Alter oder Underlet: /de/licence-to-assign-alter-underlet
 - Kauf oder Verkauf einer Gesellschaft oder eines Unternehmens: /de/mergers-acquisitions
 - Solicitor für Gesellschaftervereinbarungen: /de/shareholders-agreement
 - FINMA Bewilligung und SRO Gesuche: /de/swiss-financial-regulation
 - Gutachten zum Schweizer Recht auf Englisch: /de/swiss-law
 - Gutachten zum Schweizer Steuerrecht auf Englisch: /de/swiss-tax
 - Solicitor für UK & EU Marken: /de/trademarks
+- Solicitor d'affaires: /fr/business-solicitor
+- Solicitor en renouvellement de bail commercial: /fr/commercial-lease-renewal
 - Solicitor en baux commerciaux: /fr/commercial-lease-solicitor
 - Contact: /fr/contact
+- Recouvrement de créances et litiges: /fr/disputes-debt-recovery
 - Western Legal: /fr/home
+- Licence to assign, alter ou underlet: /fr/licence-to-assign-alter-underlet
 - Achat ou vente d’une société ou d’une entreprise: /fr/mergers-acquisitions
 - Solicitor en pactes d’actionnaires: /fr/shareholders-agreement
 - Autorisation FINMA et requêtes OAR: /fr/swiss-financial-regulation
