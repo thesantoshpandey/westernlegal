@@ -1635,3 +1635,13 @@ section.faqcat.rbody:last-of-type{padding-bottom:64px !important}
 .rbody .qq-guide .qqform{background:transparent !important;border:0 !important;padding:0 !important;box-shadow:none !important}
 .rbody .qq-guide .qq-micro,.rbody .qq-guide .qq-wa{color:#0A1B33 !important}
 header.site{background:#0A1B33 !important}
+
+/* ---------- 15 Dec 2026: desktop service pages carry the page photograph large, behind the whole first screen ---------- */
+@media(min-width:901px){
+  body:not(.home):not(.lp) section.hero:has(.art img.photo){position:relative;isolation:isolate;overflow:hidden;border-bottom:0;padding-bottom:64px}
+  body:not(.home):not(.lp) section.hero:has(.art img.photo) .wrap,body:not(.home):not(.lp) section.hero:has(.art img.photo) .art{position:static !important;transform:none !important}
+  body:not(.home):not(.lp) section.hero .art img.photo{position:absolute;inset:0;width:100% !important;height:100% !important;max-width:none;max-height:none !important;object-fit:cover;object-position:50% 40%;z-index:-2;border:0 !important;border-radius:0 !important;box-shadow:none;filter:saturate(.9)}
+  body:not(.home):not(.lp) section.hero:has(.art img.photo)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:linear-gradient(90deg,rgba(10,27,51,.90) 0,rgba(10,27,51,.76) 40%,rgba(10,27,51,.36) 74%,rgba(10,27,51,.24) 100%),linear-gradient(180deg,rgba(10,27,51,.55) 0,rgba(10,27,51,0) 22%,rgba(10,27,51,0) 70%,#0A1B33 100%)}
+  body:not(.home):not(.lp) section.hero:has(.art img.photo) .art .qq{background:rgba(10,27,51,.90);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+}
