@@ -110,17 +110,26 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Solicitor لعقود الإيجار التجارية: /ar/commercial-lease-solicitor
 - اتصلوا بنا: /ar/contact
 - شراء شركة أو منشأة أو بيعها: /ar/mergers-acquisitions
+- Solicitor لاتفاقيات المساهمين: /ar/shareholders-agreement
+- ترخيص FINMA وطلبات SRO: /ar/swiss-financial-regulation
 - رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
+- رأي في الضرائب السويسرية بالإنجليزية: /ar/swiss-tax
 - Solicitor للعلامات التجارية في المملكة المتحدة والاتحاد الأوروبي: /ar/trademarks
 - Solicitor für Gewerbemietverträge: /de/commercial-lease-solicitor
 - Kontakt: /de/contact
 - Kauf oder Verkauf einer Gesellschaft oder eines Unternehmens: /de/mergers-acquisitions
+- Solicitor für Gesellschaftervereinbarungen: /de/shareholders-agreement
+- FINMA Bewilligung und SRO Gesuche: /de/swiss-financial-regulation
 - Gutachten zum Schweizer Recht auf Englisch: /de/swiss-law
+- Gutachten zum Schweizer Steuerrecht auf Englisch: /de/swiss-tax
 - Solicitor für UK & EU Marken: /de/trademarks
 - Solicitor en baux commerciaux: /fr/commercial-lease-solicitor
 - Contact: /fr/contact
 - Achat ou vente d’une société ou d’une entreprise: /fr/mergers-acquisitions
+- Solicitor en pactes d’actionnaires: /fr/shareholders-agreement
+- Autorisation FINMA et requêtes OAR: /fr/swiss-financial-regulation
 - Avis de droit suisse en anglais: /fr/swiss-law
+- Avis de droit fiscal suisse en anglais: /fr/swiss-tax
 - Solicitor en marques Royaume-Uni & UE: /fr/trademarks
 
 ## Not offered
