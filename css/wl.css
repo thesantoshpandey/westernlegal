@@ -1521,7 +1521,7 @@ footer.site .fg-l a:hover{color:#D9DEE6}
 .rv-card .wa1-rev i{color:#D9DEE6;font-style:normal;letter-spacing:1px;margin-right:4px}
 .rv-card .wa1-rev b{color:#FFFFFF;font-weight:400}
 .rv-tp{display:block;margin-top:10px;padding-top:9px;border-top:1px solid rgba(245,243,238,.10);font-size:12.5px;font-weight:400;color:#FFFFFF !important;text-decoration:none}
-.rv-tp i{color:#D9DEE6;font-style:normal;margin-right:2px}
+.rv-tp i{color:#D9DEE6;font-style:normal;letter-spacing:1px;margin:0 2px}
 .trust1{margin:12px 0 0;font-size:12px;line-height:1.5;color:#FFFFFF;font-weight:300;text-align:center;letter-spacing:0}
 @media(min-width:901px){
   /* on a desktop the whole quote panel is already the card, so the form and reviews sit flat inside it */
