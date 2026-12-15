@@ -110,6 +110,7 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Solicitor للأعمال: /ar/business-solicitor
 - Solicitor لتجديد عقد الإيجار التجاري: /ar/commercial-lease-renewal
 - اتصلوا بنا: /ar/contact
+- Solicitor للشركات: /ar/corporate-company
 - تحصيل الديون والمنازعات: /ar/disputes-debt-recovery
 - Western Legal: /ar/home
 - Solicitor للمؤجرين: /ar/landlord-solicitor
@@ -118,10 +119,15 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
 - رأي في الضرائب السويسرية بالإنجليزية: /ar/swiss-tax
 - Solicitor für Unternehmen: /de/business-solicitor
+- Abmahnung (Cease and Desist): /de/cease-and-desist
+- Solicitor für Handelsverträge: /de/commercial-contracts
 - Solicitor für die Verlängerung von Gewerbemietverträgen: /de/commercial-lease-renewal
 - Solicitor für Gewerbemietverträge: /de/commercial-lease-solicitor
 - Kontakt: /de/contact
+- Solicitor für Gesellschaftsrecht: /de/corporate-company
+- Solicitor für Dilapidations: /de/dilapidations-solicitor
 - Forderungseinzug und Streitigkeiten: /de/disputes-debt-recovery
+- Solicitor für Heads of Terms: /de/heads-of-terms-commercial-lease
 - Western Legal: /de/home
 - Solicitor für Vermieter: /de/landlord-solicitor
 - Mahnschreiben vor Klageerhebung: /de/letter-before-action
@@ -133,10 +139,15 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Gutachten zum Schweizer Steuerrecht auf Englisch: /de/swiss-tax
 - Solicitor für UK & EU Marken: /de/trademarks
 - Solicitor d'affaires: /fr/business-solicitor
+- Lettre cease and desist: /fr/cease-and-desist
+- Solicitor en contrats commerciaux: /fr/commercial-contracts
 - Solicitor en renouvellement de bail commercial: /fr/commercial-lease-renewal
 - Solicitor en baux commerciaux: /fr/commercial-lease-solicitor
 - Contact: /fr/contact
+- Solicitor en droit des sociétés: /fr/corporate-company
+- Solicitor en dilapidations: /fr/dilapidations-solicitor
 - Recouvrement de créances et litiges: /fr/disputes-debt-recovery
+- Solicitor pour heads of terms: /fr/heads-of-terms-commercial-lease
 - Western Legal: /fr/home
 - Solicitor pour bailleurs: /fr/landlord-solicitor
 - Mise en demeure: /fr/letter-before-action
