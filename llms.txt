@@ -114,12 +114,15 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - اتصلوا بنا: /ar/contact
 - Solicitor للشركات: /ar/corporate-company
 - تحصيل الديون والمنازعات: /ar/disputes-debt-recovery
+- Solicitor لمنازعات أسماء النطاقات: /ar/domain-disputes
 - Western Legal: /ar/home
+- التسجيل الدولي للعلامات التجارية: /ar/international-trademarks
 - Solicitor للمؤجرين: /ar/landlord-solicitor
 - شراء شركة أو منشأة أو بيعها: /ar/mergers-acquisitions
 - ترخيص FINMA وطلبات SRO: /ar/swiss-financial-regulation
 - رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
 - رأي في الضرائب السويسرية بالإنجليزية: /ar/swiss-tax
+- الدفاع ضد الاعتراض على العلامة في المملكة المتحدة: /ar/trademark-opposition-defence
 - Vertretung in Mediation & Schiedsverfahren: /de/arbitration-mediation
 - Solicitor für Unternehmen: /de/business-solicitor
 - Abmahnung (Cease and Desist): /de/cease-and-desist
@@ -131,8 +134,10 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Solicitor für Gesellschaftsrecht: /de/corporate-company
 - Solicitor für Dilapidations: /de/dilapidations-solicitor
 - Forderungseinzug und Streitigkeiten: /de/disputes-debt-recovery
+- Solicitor für Domainstreitigkeiten: /de/domain-disputes
 - Solicitor für Heads of Terms: /de/heads-of-terms-commercial-lease
 - Western Legal: /de/home
+- Internationale Markenregistrierung: /de/international-trademarks
 - Solicitor für Vermieter: /de/landlord-solicitor
 - Mahnschreiben vor Klageerhebung: /de/letter-before-action
 - Licence to Assign, Alter oder Underlet: /de/licence-to-assign-alter-underlet
@@ -142,6 +147,7 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - FINMA Bewilligung und SRO Gesuche: /de/swiss-financial-regulation
 - Gutachten zum Schweizer Recht auf Englisch: /de/swiss-law
 - Gutachten zum Schweizer Steuerrecht auf Englisch: /de/swiss-tax
+- Verteidigung gegen Markenwiderspruch UK: /de/trademark-opposition-defence
 - Solicitor für UK & EU Marken: /de/trademarks
 - Représentation en médiation et arbitrage: /fr/arbitration-mediation
 - Solicitor d'affaires: /fr/business-solicitor
@@ -154,8 +160,10 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Solicitor en droit des sociétés: /fr/corporate-company
 - Solicitor en dilapidations: /fr/dilapidations-solicitor
 - Recouvrement de créances et litiges: /fr/disputes-debt-recovery
+- Solicitor en litiges de noms de domaine: /fr/domain-disputes
 - Solicitor pour heads of terms: /fr/heads-of-terms-commercial-lease
 - Western Legal: /fr/home
+- Enregistrement international de marque: /fr/international-trademarks
 - Solicitor pour bailleurs: /fr/landlord-solicitor
 - Mise en demeure: /fr/letter-before-action
 - Licence to assign, alter ou underlet: /fr/licence-to-assign-alter-underlet
@@ -165,6 +173,7 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Autorisation FINMA et requêtes OAR: /fr/swiss-financial-regulation
 - Avis de droit suisse en anglais: /fr/swiss-law
 - Avis de droit fiscal suisse en anglais: /fr/swiss-tax
+- Défense contre une opposition de marque au Royaume-Uni: /fr/trademark-opposition-defence
 - Solicitor en marques Royaume-Uni & UE: /fr/trademarks
 
 ## Not offered
