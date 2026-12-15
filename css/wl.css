@@ -1673,3 +1673,7 @@ header.site nav.main{flex-shrink:0}
 @media(max-width:1180px){.langsw .lf{display:none}.langsw .ls{display:inline}}
 html[dir=rtl],html[dir=rtl] body{overflow-x:hidden}
 html[dir=rtl] [style*="left:-9999px"]{left:auto !important;right:-9999px !important}
+/* homepage hero and tables, right to left */
+html[dir=rtl] .hb-hero::before{background:linear-gradient(270deg,rgba(8,20,40,.97) 0,rgba(8,20,40,.9) 34%,rgba(8,20,40,.3) 66%,rgba(8,20,40,.12) 100%),linear-gradient(180deg,rgba(8,20,40,.55) 0,rgba(8,20,40,0) 24%,rgba(8,20,40,0) 58%,var(--night) 100%)}
+@media(max-width:900px){html[dir=rtl] .hb-hero::before{background:linear-gradient(180deg,rgba(8,20,40,.35) 0,rgba(8,20,40,.75) 26%,var(--night) 46%)}}
+html[dir=rtl] .hb-hero img,html[dir=rtl] .hb-hero picture img{transform:scaleX(-1)}

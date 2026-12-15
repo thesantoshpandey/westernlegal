@@ -266,7 +266,7 @@ def page_html(slug, L):
 <meta name="robots" content="noindex,nofollow,noarchive">
 <link rel="canonical" href="{canonical}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/wl.css?v=20261215c">
+<link rel="stylesheet" href="/css/wl.css?v=20261216a">
 <style>
 .lp header.site .wrap{{min-height:64px}}
 .lp .wa-top{{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}}

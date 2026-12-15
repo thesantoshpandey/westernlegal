@@ -11,10 +11,15 @@ BASE='https://westernlegal.co.uk'
 LANGS={'de':('Deutsch','ltr'),'fr':('Français','ltr'),'ar':('العربية','rtl')}
 NOTE={'de':'Diese Seite ist eine Übersetzung. Maßgeblich ist die englische Fassung.','fr':'Cette page est une traduction. La version anglaise fait foi.','ar':'هذه الصفحة ترجمة، والنص الإنجليزي هو المعتمد.'}
 HOME={'de':'/de','ar':'/ar','fr':'/'}                      # language home pages that already exist
+JS_TR={'de':{"'Show fewer'":"'Weniger anzeigen'","'Show all '+rows.length+' areas'":"'Alle '+rows.length+' Bereiche anzeigen'","' area'":"' Bereich'","' areas'":"' Bereiche'","' found'":"' gefunden'"},
+ 'fr':{"'Show fewer'":"'Afficher moins'","'Show all '+rows.length+' areas'":"'Afficher les '+rows.length+' domaines'","' area'":"' domaine'","' areas'":"' domaines'","' found'":"' trouvé(s)'"},
+ 'ar':{"'Show fewer'":"'عرض أقل'","'Show all '+rows.length+' areas'":"'اعرضوا المجالات كلها ('+rows.length+')'","' area'":"' مجال'","' areas'":"' مجالات'","' found'":"' نتيجة'"}}
 KEEP=re.compile(r'^(Leave this empty|sp@westernlegal\.co\.uk|WhatsApp \+44 7822 014 066|Western Legal(<span class="fg-n">\d+</span>)?|Law Society Find a Solicitor|WhatsApp|Email)$')
 REVIEW=re.compile(r'^<i aria-label="5 stars">★★★★★</i> "')   # client reviews stay in the client's own words
 PAGES=json.load(open('i18n/pages.json'))                    # slugs offered for translation
 D={l:json.load(open(f'i18n/{l}.json')) for l in LANGS}
+OUT=lambda slug:'home' if slug=='index' else slug          # the homepage is /de/home, since /de already exists
+ENP=lambda slug:'' if slug=='index' else slug
 def strip_markers(s):
     s=re.sub(r'<!--i18n-->.*?<!--/i18n-->','',s,flags=re.S)
     return s
@@ -29,13 +34,13 @@ def toggle(slug,cur,have):
     items=[]
     for l,(name,_) in [('en',('English','ltr'))]+list(LANGS.items()):
         if l!='en' and l not in have: continue
-        href=('/'+slug) if l=='en' else f'/{l}/{slug}'
+        href=('/'+ENP(slug)) if l=='en' else f'/{l}/{OUT(slug)}'
         short={'en':'EN','de':'DE','fr':'FR','ar':'ع'}[l]; lab=f'<span class="lf">{name}</span><span class="ls">{short}</span>'
         items.append(f'<b lang="{l}">{lab}</b>' if l==cur else f'<a href="{href}" hreflang="{l}" lang="{l}" aria-label="{name}">{lab}</a>')
     return '<!--i18n--><div class="langsw" data-i18n="skip">'+''.join(items)+'</div><!--/i18n-->'
 def alternates(slug,have):
-    out=[f'<link rel="alternate" hreflang="en" href="{BASE}/{slug}">',f'<link rel="alternate" hreflang="x-default" href="{BASE}/{slug}">']
-    out+=[f'<link rel="alternate" hreflang="{l}" href="{BASE}/{l}/{slug}">' for l in have]
+    out=[f'<link rel="alternate" hreflang="en" href="{BASE}/{ENP(slug)}">',f'<link rel="alternate" hreflang="x-default" href="{BASE}/{ENP(slug)}">']
+    out+=[f'<link rel="alternate" hreflang="{l}" href="{BASE}/{l}/{OUT(slug)}">' for l in have]
     return '<!--i18n-->'+''.join(out)+'<!--/i18n-->'
 def place(s,slug,cur,have):
     s=s.replace('</head>',alternates(slug,have)+'</head>',1)
@@ -62,7 +67,7 @@ def translate(src,slug,lang,have,built):
     for m in h.find_all('meta'):
         c=m.get('content')
         if c and norm(c) in d and (m.get('name') in('description','twitter:title','twitter:description') or m.get('property') in('og:title','og:description')): m['content']=fix(d[norm(c)])
-    url=f'{BASE}/{lang}/{slug}'
+    url=f'{BASE}/{lang}/{OUT(slug)}'
     for l in h.find_all('link',rel='canonical'): l['href']=url
     for m in h.find_all('meta',property='og:url'): m['content']=url
     soup.html['lang']='de-CH' if (lang=='de' and swiss) else lang
@@ -76,11 +81,19 @@ def translate(src,slug,lang,have,built):
         m=re.match(r'^/([a-z0-9\-/]*)(#.*)?$',hr)
         if not m: continue
         p,frag=m.group(1),m.group(2) or ''
-        if p=='' : a['href']=(HOME[lang]+frag) if not frag else hr
+        if p=='' : a['href']=(f'/{lang}/home{frag}' if (lang,'index') in built else ((HOME[lang]+frag) if not frag else hr))
         elif (lang,p) in built: a['href']=f'/{lang}/{p}{frag}'
     f=soup.find('footer',class_='site')
     if f: f.insert_before(BeautifulSoup(f'<p class="trnote">{fix(NOTE[lang])}</p>','html.parser'))
+    for sc in soup.find_all('script'):
+        if sc.string and "'Show fewer'" in sc.string:
+            t=sc.string
+            for en,tr in JS_TR[lang].items(): t=t.replace(en,tr)
+            sc.string=t
     out=str(soup)
+    if lang=='ar':   # keep prices reading left to right inside right to left text
+        parts=re.split(r'(<script.*?</script>|<style.*?</style>)',out,flags=re.S)
+        out=''.join(p if p.startswith(('<script','<style')) else re.sub(r'>([^<]+)<',lambda m:'>'+re.sub(r'((?:£|CHF |EUR |USD )\d[\d,]*(?:\.\d+)?)',r'<bdi dir="ltr">\1</bdi>',m.group(1))+'<',p) for p in parts)
     if lang=='ar':   # keep the phone number reading left to right inside right to left text
         parts=re.split(r'(<script.*?</script>)',out,flags=re.S)
         out=''.join(p if p.startswith('<script') else re.sub(r'(>[^<]*?)(\+44 7822 014 066)',r'\1<bdi dir="ltr">\2</bdi>',p) for p in parts)
@@ -98,14 +111,14 @@ def main():
     for slug,s in srcs.items():
         have=[l for l in LANGS if (l,slug) in built]
         for lang in have:
-            os.makedirs(os.path.dirname(f'{lang}/{slug}.html') or '.',exist_ok=True)
-            open(f'{lang}/{slug}.html','w',encoding='utf-8').write(translate(s,slug,lang,have,built))
+            os.makedirs(os.path.dirname(f'{lang}/{OUT(slug)}.html') or '.',exist_ok=True)
+            open(f'{lang}/{OUT(slug)}.html','w',encoding='utf-8').write(translate(s,slug,lang,have,built))
         open(slug+'.html','w',encoding='utf-8').write(place(s,slug,'en',have) if have else s)
-    json.dump(sorted(f'{l}/{p}' for l,p in built),open('i18n/built.json','w'))
+    json.dump(sorted(f'{l}/{OUT(p)}' for l,p in built),open('i18n/built.json','w'))
     sm=open('sitemap.xml',encoding='utf-8').read()
     sm=re.sub(r'\s*<url><loc>%s/(?:de|fr|ar)/[^<]*</loc>.*?</url>'%re.escape(BASE),'',sm,flags=re.S)
     lm=re.search(r'<lastmod>([^<]*)</lastmod>',sm); lm=lm.group(1) if lm else ''
-    add=''.join(f'\n<url><loc>{BASE}/{l}/{p}</loc>'+(f'<lastmod>{lm}</lastmod>' if lm else '')+'</url>' for l,p in sorted(built))
+    add=''.join(f'\n<url><loc>{BASE}/{l}/{OUT(p)}</loc>'+(f'<lastmod>{lm}</lastmod>' if lm else '')+'</url>' for l,p in sorted(built))
     open('sitemap.xml','w',encoding='utf-8').write(sm.replace('</urlset>',add.lstrip('\n')+'\n</urlset>') if add else sm)
     print('built',len(built),'pages:',', '.join(sorted(f'{l}/{p}' for l,p in built)))
     for (slug,lang),m in report.items(): print(f'NOT BUILT {lang}/{slug}: {len(m)} units untranslated, e.g. {m[0][:70]!r}')
