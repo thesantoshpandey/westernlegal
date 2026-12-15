@@ -107,8 +107,10 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - AIFC Court Disputes: /aifc-court
 - US Trademark Filing (USPTO): /us-trademark-filing
 - Buying or Selling a Company or Business: /mergers-acquisitions
+- التمثيل في الوساطة والتحكيم: /ar/arbitration-mediation
 - Solicitor للأعمال: /ar/business-solicitor
 - Solicitor لتجديد عقد الإيجار التجاري: /ar/commercial-lease-renewal
+- Solicitor لأعمال Companies Act: /ar/companies-act-governance
 - اتصلوا بنا: /ar/contact
 - Solicitor للشركات: /ar/corporate-company
 - تحصيل الديون والمنازعات: /ar/disputes-debt-recovery
@@ -118,11 +120,13 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - ترخيص FINMA وطلبات SRO: /ar/swiss-financial-regulation
 - رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
 - رأي في الضرائب السويسرية بالإنجليزية: /ar/swiss-tax
+- Vertretung in Mediation & Schiedsverfahren: /de/arbitration-mediation
 - Solicitor für Unternehmen: /de/business-solicitor
 - Abmahnung (Cease and Desist): /de/cease-and-desist
 - Solicitor für Handelsverträge: /de/commercial-contracts
 - Solicitor für die Verlängerung von Gewerbemietverträgen: /de/commercial-lease-renewal
 - Solicitor für Gewerbemietverträge: /de/commercial-lease-solicitor
+- Solicitor für den Companies Act: /de/companies-act-governance
 - Kontakt: /de/contact
 - Solicitor für Gesellschaftsrecht: /de/corporate-company
 - Solicitor für Dilapidations: /de/dilapidations-solicitor
@@ -133,16 +137,19 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Mahnschreiben vor Klageerhebung: /de/letter-before-action
 - Licence to Assign, Alter oder Underlet: /de/licence-to-assign-alter-underlet
 - Kauf oder Verkauf einer Gesellschaft oder eines Unternehmens: /de/mergers-acquisitions
+- Streitigkeiten unter Gesellschaftern & Partnern: /de/shareholder-disputes
 - Solicitor für Gesellschaftervereinbarungen: /de/shareholders-agreement
 - FINMA Bewilligung und SRO Gesuche: /de/swiss-financial-regulation
 - Gutachten zum Schweizer Recht auf Englisch: /de/swiss-law
 - Gutachten zum Schweizer Steuerrecht auf Englisch: /de/swiss-tax
 - Solicitor für UK & EU Marken: /de/trademarks
+- Représentation en médiation et arbitrage: /fr/arbitration-mediation
 - Solicitor d'affaires: /fr/business-solicitor
 - Lettre cease and desist: /fr/cease-and-desist
 - Solicitor en contrats commerciaux: /fr/commercial-contracts
 - Solicitor en renouvellement de bail commercial: /fr/commercial-lease-renewal
 - Solicitor en baux commerciaux: /fr/commercial-lease-solicitor
+- Solicitor Companies Act: /fr/companies-act-governance
 - Contact: /fr/contact
 - Solicitor en droit des sociétés: /fr/corporate-company
 - Solicitor en dilapidations: /fr/dilapidations-solicitor
@@ -153,6 +160,7 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - Mise en demeure: /fr/letter-before-action
 - Licence to assign, alter ou underlet: /fr/licence-to-assign-alter-underlet
 - Achat ou vente d’une société ou d’une entreprise: /fr/mergers-acquisitions
+- Litiges entre actionnaires et associés: /fr/shareholder-disputes
 - Solicitor en pactes d’actionnaires: /fr/shareholders-agreement
 - Autorisation FINMA et requêtes OAR: /fr/swiss-financial-regulation
 - Avis de droit suisse en anglais: /fr/swiss-law
