@@ -68,7 +68,7 @@
     function success() {
       if (typeof gtag === 'function') { gtag('event', 'conversion', { send_to: 'AW-17980143249/_293CM3WqaIcEJHtzP1C' }); } try { if (typeof window.clarity === 'function') { window.clarity('event', 'form_submit'); setTimeout(function () { try { window.clarity('stop'); } catch (e) {} }, 1500); } } catch (e) {}
       if (typeof gtag === 'function' && location.pathname === '/gulf') { var gl = (window.WL_GULF_LABELS || {}).form_submit; gtag('event', 'gulf_form_submit', gl ? { send_to: gl, event_category: 'gulf' } : { event_category: 'gulf' }); } if (typeof gtag === 'function' && window.WL_PAGE_EVENTS && window.WL_PAGE_EVENTS.prefix) { var pe = window.WL_PAGE_EVENTS, pl = (pe.labels || {}).form_submit; gtag('event', pe.prefix + '_form_submit', pl ? { send_to: pl, event_category: pe.prefix } : { event_category: pe.prefix }); }
-      window.uetq = window.uetq || []; window.uetq.push('event', 'submit', { event_category: 'form', event_label: (data.matter || 'General') }); try{if(typeof window.va==='function')window.va('event',{name:'form_submit',data:{path:location.pathname,form:'enquiry'}});}catch(e){}
+      window.uetq = window.uetq || []; window.uetq.push('event', 'submit', { event_category: 'form', event_label: (data.matter || 'General') }); try{if(typeof window.va==='function')window.va('event',{name:'form_submit',data:{path:location.pathname,form:'enquiry',button_version:(document.documentElement.getAttribute('data-qqv')||'')}});}catch(e){}
       form.style.display = 'none';
       var ok = document.querySelector('.form-ok');
       if (ok) ok.style.display = 'block';
@@ -358,7 +358,7 @@
         if (!r.ok) throw new Error('rejected');
         if (typeof gtag === 'function') { gtag('event', 'conversion', { send_to: 'AW-17980143249/_293CM3WqaIcEJHtzP1C' }); } try { if (typeof window.clarity === 'function') { window.clarity('event', 'form_submit'); setTimeout(function () { try { window.clarity('stop'); } catch (e) {} }, 1500); } } catch (e) {}
       if (typeof gtag === 'function' && location.pathname === '/gulf') { var gl = (window.WL_GULF_LABELS || {}).form_submit; gtag('event', 'gulf_form_submit', gl ? { send_to: gl, event_category: 'gulf' } : { event_category: 'gulf' }); } if (typeof gtag === 'function' && window.WL_PAGE_EVENTS && window.WL_PAGE_EVENTS.prefix) { var pe = window.WL_PAGE_EVENTS, pl = (pe.labels || {}).form_submit; gtag('event', pe.prefix + '_form_submit', pl ? { send_to: pl, event_category: pe.prefix } : { event_category: pe.prefix }); }
-        window.uetq = window.uetq || []; window.uetq.push('event', 'submit', { event_category: 'form', event_label: 'quick_quote' }); try{if(typeof window.va==='function')window.va('event',{name:'form_submit',data:{path:location.pathname,form:'quick_quote'}});}catch(e){}
+        window.uetq = window.uetq || []; window.uetq.push('event', 'submit', { event_category: 'form', event_label: 'quick_quote' }); try{if(typeof window.va==='function')window.va('event',{name:'form_submit',data:{path:location.pathname,form:'quick_quote',button_version:(document.documentElement.getAttribute('data-qqv')||'')}});}catch(e){}
         var wrap = document.getElementById('qq');
         wrap.innerHTML = L
           ? '<p class="qq-ok">' + L.ok(isEmail) + '</p>'
@@ -480,3 +480,6 @@
   });
   try{ if(location.hash){var el=d.getElementById(location.hash.slice(1)); if(el&&el.closest('.mfold')) open();} }catch(x){}
 })();
+
+/* 16 Dec 2026: quote button version (xmas_red until 27 Dec 2026 00:00 UK, then gold) and the Santa hat */
+(function(){var de=document.documentElement,v=de.getAttribute('data-qqv');if(!v){v=Date.now()<Date.UTC(2026,11,27)?'xmas_red':'gold';de.setAttribute('data-qqv',v);}if(v!=='xmas_red')return;var s='<svg class="qq-hat" viewBox="0 0 40 34" aria-hidden="true" focusable="false"><path d="M6 25C8 12 18 3 31 6C27 9 28 16 30 25Z" fill="#D4122F" stroke="#8E0A1F" stroke-width="1"/><circle cx="33" cy="7" r="4.6" fill="#FFFFFF" stroke="#C9CFD8" stroke-width=".8"/><rect x="3" y="22" width="30" height="8.5" rx="4.2" fill="#FFFFFF" stroke="#C9CFD8" stroke-width=".8"/></svg>';function put(){[].forEach.call(document.querySelectorAll('button.qq-btn'),function(b){if(!b.querySelector('.qq-hat'))b.insertAdjacentHTML('afterbegin',s);});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',put);else put();})();

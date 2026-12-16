@@ -1677,3 +1677,15 @@ html[dir=rtl] [style*="left:-9999px"]{left:auto !important;right:-9999px !import
 html[dir=rtl] .hb-hero::before{background:linear-gradient(270deg,rgba(8,20,40,.97) 0,rgba(8,20,40,.9) 34%,rgba(8,20,40,.3) 66%,rgba(8,20,40,.12) 100%),linear-gradient(180deg,rgba(8,20,40,.55) 0,rgba(8,20,40,0) 24%,rgba(8,20,40,0) 58%,var(--night) 100%)}
 @media(max-width:900px){html[dir=rtl] .hb-hero::before{background:linear-gradient(180deg,rgba(8,20,40,.35) 0,rgba(8,20,40,.75) 26%,var(--night) 46%)}}
 html[dir=rtl] .hb-hero img,html[dir=rtl] .hb-hero picture img{transform:scaleX(-1)}
+
+/* ---------- 16 Dec 2026: quote form submit button only. Christmas red with a Santa hat until 27 Dec 2026 00:00 UK time,
+   then gold with navy text as on 9 Dec. The version is set on <html data-qqv> by a date check, no deploy needed. ---------- */
+html[data-qqv=xmas_red] body .qq-btn.qq-btn.qq-btn,html[data-qqv=xmas_red] body #qq .qq-btn.qq-btn.qq-btn{background:#C8102E !important;background-image:none !important;border-color:#C8102E !important;color:#FFFFFF !important;font-weight:700 !important;box-shadow:none !important;position:relative;overflow:visible}
+html[data-qqv=xmas_red] body .qq-btn.qq-btn.qq-btn *{color:#FFFFFF !important}
+html[data-qqv=xmas_red] body .qq-btn.qq-btn.qq-btn:hover,html[data-qqv=xmas_red] body .qq-btn.qq-btn.qq-btn:active,html[data-qqv=xmas_red] body #qq .qq-btn.qq-btn.qq-btn:hover,html[data-qqv=xmas_red] body #qq .qq-btn.qq-btn.qq-btn:active{background:#A00D25 !important;background-image:none !important;border-color:#A00D25 !important}
+html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn,html[data-qqv=gold] body #qq .qq-btn.qq-btn.qq-btn{background:#E8B54A !important;background-image:none !important;border-color:#E8B54A !important;color:#0A1830 !important;font-weight:600 !important;box-shadow:none !important}
+html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn *{color:#0A1830 !important}
+html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn:hover,html[data-qqv=gold] body #qq .qq-btn.qq-btn.qq-btn:hover{background:#F0C469 !important;background-image:none !important;border-color:#F0C469 !important}
+.qq-btn .qq-hat{position:absolute;left:-10px;top:-16px;width:34px;height:29px;pointer-events:none;transform:rotate(-16deg);transform-origin:50% 100%}
+html[data-qqv=gold] .qq-btn .qq-hat{display:none}
+@media(max-width:900px){.qq-btn .qq-hat{left:-7px;top:-12px;width:26px;height:22px}}
