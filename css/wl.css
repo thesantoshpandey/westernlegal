@@ -1689,3 +1689,13 @@ html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn:hover,html[data-qqv=gold] body #q
 .qq-btn .qq-hat{position:absolute;left:-10px;top:-16px;width:34px;height:29px;pointer-events:none;transform:rotate(-16deg);transform-origin:50% 100%}
 html[data-qqv=gold] .qq-btn .qq-hat{display:none}
 @media(max-width:900px){.qq-btn .qq-hat{left:-7px;top:-12px;width:26px;height:22px}}
+
+/* ---------- 16 Dec 2026: desktop ad landing pages carry the page photograph large, behind the whole first screen, like the service pages ---------- */
+@media(min-width:901px){
+  body.lp section.hero:has(.lp-art){position:relative;isolation:isolate;overflow:hidden;border-bottom:0}
+  body.lp section.hero:has(.lp-art) .lp-art{position:absolute;inset:0;width:auto;height:auto !important;max-width:none;margin:0 !important;border:0 !important;border-radius:0 !important;box-shadow:none;z-index:-2;overflow:hidden}
+  body.lp section.hero:has(.lp-art) .lp-art img{width:100% !important;height:100% !important;max-height:none !important;object-fit:cover;object-position:50% 40%;border:0 !important;border-radius:0 !important;filter:saturate(.9)}
+  body.lp section.hero:has(.lp-art)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:linear-gradient(90deg,rgba(10,27,51,.92) 0,rgba(10,27,51,.80) 42%,rgba(10,27,51,.40) 76%,rgba(10,27,51,.28) 100%),linear-gradient(180deg,rgba(10,27,51,.55) 0,rgba(10,27,51,0) 22%,rgba(10,27,51,0) 70%,#0A1B33 100%)}
+  body.lp section.hero:has(.lp-art) #qq{background:rgba(10,27,51,.90);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+}
