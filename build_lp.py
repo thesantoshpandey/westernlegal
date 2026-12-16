@@ -238,9 +238,9 @@ def page_html(slug, L):
     wa = f'https://wa.me/{WA}?text=' + re.sub(r'[^A-Za-z0-9%]', lambda m: '%%%02X' % ord(m.group()), L['wa_text'])
     # phone first screen: green WhatsApp button and two named one line reviews, above the form (8 Dec 2026)
     noun = L.get('wa_noun', 'documents')
-    REV = {'lease': [('The pricing structure was completely transparent, clear, and provided upfront.', 'S Watkin'), ('Professional, straightforward and really easy to deal with.', 'Karen B')],
+    REV = {'lease': [('The pricing structure was completely transparent, clear, and provided upfront.', 'S Watkin'), ('All queries were answered within minutes and they were using WhatsApp which made communication very easy.', 'Bal Sidhu')],
            'mark': [('His research was thorough, his advice was sound, and his response times were truly impressive.', 'Paul Peters'), ('Santosh is incredibly efficient.', 'Cici Collins')]}
-    revs = REV.get(noun, [('Professional, straightforward and really easy to deal with.', 'Karen B'), ('Worth every penny and would use again.', 'Andrew Wheddon')])
+    revs = REV.get(noun, [('All queries were answered within minutes and they were using WhatsApp which made communication very easy.', 'Bal Sidhu'), ('Professional, straightforward and really easy to deal with.', 'Karen B')])
     wa1 = (f'<div class="wa1"><a class="wa1-btn" href="{wa}" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="{WA_PATH}"/></svg><span>Send your {noun} on WhatsApp</span></a>'
            + '</div>\n')
     rv_card = ('<div class="rv-card">' + ''.join(f'<p class="wa1-rev"><i aria-label="5 stars">★★★★★</i> "{H.escape(q, quote=False)}" <b>{n}</b></p>' for q, n in revs)
