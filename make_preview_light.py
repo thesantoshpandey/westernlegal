@@ -23,7 +23,7 @@ SV = [("Review a lease before you sign", "A marked up lease and a plain English 
       ("Section 25 notice", "Your deadline and your options, in writing.", "£495", "Notice and lease read, validity checked, termination date and court deadline identified."),
       ("Variation or surrender", "Change the lease or end it early.", "From £850", "The commercial terms advised and negotiated to agreed form."),
       ("Heads of terms", "Get the deal right before the lease is drafted.", "From £450", "Drafted or reviewed. The cheapest point to win every later argument.")]
-svc = ''.join(f'<details class="svc" name="svc"><summary><span class="st">{t}</span><span class="ss">{s}</span><i aria-hidden="true"></i></summary><div class="sv-b"><p class="sv-p">{p} · No VAT</p><p>{d}</p><a class="btn" href="#qq">Get this fixed fee quote</a></div></details>' for t, s, p, d in SV)
+svc = ''.join(f'<details class="svc reveal" name="svc"><summary><span class="st">{t}</span><span class="ss">{s}</span><i aria-hidden="true"></i></summary><div class="sv-b"><p class="sv-p">{p} · No VAT</p><p>{d}</p><a class="btn" href="#qq">Get this fixed fee quote</a></div></details>' for t, s, p, d in SV)
 RV = [("All queries were answered within minutes and they were using WhatsApp which made communication very easy.", "Bal Sidhu"),
       ("The pricing structure was completely transparent, clear, and provided upfront.", "S Watkin"),
       ("Professional, straightforward and really easy to deal with.", "Karen B"),
@@ -40,7 +40,7 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/hero-commercial-lease-2609.jpg" fetchpriority="high">
-<link rel="stylesheet" href="/css/light.css?v=20261217a">
+<link rel="stylesheet" href="/css/light.css?v=20261217b"><script>document.documentElement.classList.add("js")</script>
 {ld}
 <link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"></head>
 <body class="lt">
@@ -90,23 +90,24 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 
 <section class="sec"><div class="w">
 <h2>How it works</h2>
-<ol class="steps"><li><b>Send the lease</b><span>Through the form or WhatsApp.</span></li><li><b>Get a fixed fee in writing</b><span>Usually within the hour.</span></li><li><b>Report in 3 working days</b><span>A marked up lease and a plain English report.</span></li></ol>
+<ol class="steps"><li class="reveal"><b>Send the lease</b><span>Through the form or WhatsApp.</span></li><li class="reveal"><b>Get a fixed fee in writing</b><span>Usually within the hour.</span></li><li class="reveal"><b>Report in 3 working days</b><span>A marked up lease and a plain English report.</span></li></ol>
 </div></section>
 
 <section class="sec silver" id="fees"><div class="w narrow">
 <h2>More detail</h2>
-<details class="fold"><summary>See all fees</summary><div class="fold-b schedule">{fees_table}{fee_notes}{anchor}</div></details>
-<details class="fold"><summary>Common questions</summary><div class="fold-b faq">{faq}</div></details>
-<details class="fold"><summary>Related pages and guides</summary><div class="fold-b rel">{related}</div></details>
+<details class="fold reveal"><summary>See all fees</summary><div class="fold-b schedule">{fees_table}{fee_notes}{anchor}</div></details>
+<details class="fold reveal"><summary>Common questions</summary><div class="fold-b faq">{faq}</div></details>
+<details class="fold reveal"><summary>Related pages and guides</summary><div class="fold-b rel">{related}</div></details>
 </div></section>
 
 <section class="sec close"><div class="w">
-<h2>Send your lease. Get a fixed fee in writing.</h2>
-<div class="cta"><a class="btn" href="#qq">Get my fixed fee quote</a><a class="btn ghost wa" href="{WA}" target="_blank" rel="noopener">{WAI}<span>WhatsApp</span></a></div>
-</div></section>
+<h2 class="reveal">Send your lease. Get a fixed fee in writing.</h2>
+<div class="cta reveal"><a class="btn" href="#qq">Get my fixed fee quote</a><a class="btn ghost wa" href="{WA}" target="_blank" rel="noopener">{WAI}<span>WhatsApp</span></a></div>
+</div>
+<div class="waves" aria-hidden="true"><svg width="0" height="0" style="position:absolute"><defs><linearGradient id="wg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9D3E0"/><stop offset=".5" stop-color="#8FA9CC"/><stop offset="1" stop-color="#C9D3E0"/></linearGradient><linearGradient id="wg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2B5FA8"/><stop offset=".5" stop-color="#1B3F78"/><stop offset="1" stop-color="#2B5FA8"/></linearGradient></defs></svg><svg class="wv w1" viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="url(#wg1)" d="M0,70 C110,26 250,18 380,58 C500,95 590,108 720,74 C850,40 980,8 1110,40 C1230,70 1330,104 1440,70 L1440,200 L0,200 Z"/><path fill="url(#wg1)" transform="translate(1440 0)" d="M0,70 C110,26 250,18 380,58 C500,95 590,108 720,74 C850,40 980,8 1110,40 C1230,70 1330,104 1440,70 L1440,200 L0,200 Z"/></svg><svg class="wv w2" viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="url(#wg2)" d="M0,84 C150,112 260,40 420,52 C560,62 640,118 800,96 C950,76 1020,30 1180,44 C1300,54 1360,70 1440,84 L1440,200 L0,200 Z"/><path fill="url(#wg2)" transform="translate(1440 0)" d="M0,84 C150,112 260,40 420,52 C560,62 640,118 800,96 C950,76 1020,30 1180,44 C1300,54 1360,70 1440,84 L1440,200 L0,200 Z"/></svg><svg class="wv w3" viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#0A1B33" d="M0,96 C90,70 210,60 330,88 C470,120 560,128 700,104 C830,82 930,58 1070,80 C1210,102 1330,122 1440,96 L1440,200 L0,200 Z"/><path fill="#0A1B33" transform="translate(1440 0)" d="M0,96 C90,70 210,60 330,88 C470,120 560,128 700,104 C830,82 930,58 1070,80 C1210,102 1330,122 1440,96 L1440,200 L0,200 Z"/></svg></div></section>
 </main>
 <footer class="lf"><div class="w">
-<img class="flogo" src="/logo-wordmark-navy.svg" alt="Western Legal" width="1092" height="78" loading="lazy">
+<img class="flogo" src="/logo-wordmark-cream.svg" alt="Western Legal" width="1092" height="78" loading="lazy">
 <details class="fold freg"><summary>Company and regulatory information</summary><div class="fold-b"><p>{reg}</p><p>{truemark}</p></div></details>
 <p class="flinks"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/complaints">Complaints</a><a href="/about">About</a><a href="/contact">Contact</a></p>
 <p class="fsm">© 2026 Western Legal Corporation Limited. Legal services are provided by Santosh Pandey, Solicitor of England and Wales (SRA No. 641612). Western Legal Corporation Limited is not itself authorised by the Solicitors Regulation Authority; regulation is personal to the solicitor.</p>

@@ -205,3 +205,56 @@ body.lt{margin:0;background:var(--white);color:var(--navy);font-family:Montserra
   .marq{overflow-x:auto}
   .lt .btn,.svc,.xg a{transition:none}
 }
+
+/* ---------- 17 Dec 2026, second pass: colour and movement. Navy to blue to silver gradient, used as a thin moving line,
+   as the edge of whatever is open or pointed at, and as layered waves that carry the page into a navy footer. ---------- */
+:root{--blue:#2B5FA8;--mist:#C9D3E0;--grad:linear-gradient(110deg,#0A1B33 0%,#2B5FA8 38%,#C9D3E0 62%,#2B5FA8 82%,#0A1B33 100%)}
+.lh{border-bottom:0}
+.lh::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--grad);background-size:220% 100%;animation:slide 14s linear infinite}
+@keyframes slide{to{background-position:-220% 0}}
+.svc:hover,.svc[open],.fold:hover,.fold[open],.mtrack figure:hover{border-color:transparent;background:linear-gradient(var(--silver),var(--silver)) padding-box,var(--grad) border-box;background-size:auto,220% 100%;animation:slide2 9s linear infinite}
+.fold:hover,.fold[open],.mtrack figure:hover{background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box;background-size:auto,220% 100%}
+@keyframes slide2{to{background-position:0 0,-220% 0}}
+.qqform input[type=text]:focus{border-color:transparent;background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box}
+.steps li{border-top:0;position:relative}
+.steps li::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--grad);background-size:220% 100%;animation:slide 12s linear infinite}
+.sec.silver{background:linear-gradient(180deg,#F5F7FA 0%,#E9EDF3 100%)}
+.rv .stars{color:var(--blue)}
+
+/* things arrive as you reach them */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .svcs .reveal:nth-child(2),.js .steps .reveal:nth-child(2){transition-delay:.08s}
+.js .svcs .reveal:nth-child(3),.js .steps .reveal:nth-child(3){transition-delay:.16s}
+.js .svcs .reveal:nth-child(5){transition-delay:.08s}
+.js .svcs .reveal:nth-child(6){transition-delay:.16s}
+.js .svc.reveal.in:hover{transform:translateY(-3px)}
+
+/* closing band: white fades to silver blue, then three layers of waves roll into the navy footer */
+.close{position:relative;overflow:hidden;padding:96px 0 0;background:linear-gradient(180deg,#FFFFFF 0%,#EEF2F7 46%,#D7E0EC 100%)}
+.close .w{position:relative;z-index:2;padding-bottom:210px}
+.waves{position:absolute;left:0;right:0;bottom:-1px;height:200px;z-index:1;pointer-events:none}
+.wv{position:absolute;left:0;bottom:0;width:200%;height:100%;display:block;will-change:transform}
+.wv.w1{height:100%;opacity:.9;animation:roll 46s linear infinite}
+.wv.w2{height:78%;opacity:.92;animation:roll 30s linear infinite reverse}
+.wv.w3{height:56%;animation:roll 20s linear infinite}
+@keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* footer in navy, so the waves land on something */
+.lf{background:var(--navy);color:#fff;border-top:0;padding-top:34px}
+.lf a{color:#fff}
+.lf .freg{border-color:rgba(255,255,255,.28);color:#fff}
+.lf .freg:hover,.lf .freg[open]{background:transparent;border-color:#fff;animation:none}
+.lf .freg>summary::after{border-color:#fff}
+
+@media(max-width:900px){
+  .close{padding-top:64px}
+  .close .w{padding-bottom:150px}
+  .waves{height:140px}
+  .svc:hover{background:#fff;border-color:var(--line);animation:none}
+  .svc[open]{border-color:transparent;background:linear-gradient(var(--silver),var(--silver)) padding-box,var(--grad) border-box}
+}
+@media(prefers-reduced-motion:reduce){
+  .wv,.lh::after,.steps li::after,.svc,.fold,.mtrack figure{animation:none !important}
+  .js .reveal{opacity:1;transform:none;transition:none}
+}
