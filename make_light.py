@@ -70,6 +70,53 @@ def extract(slug, src, soup):
     X['close'] = 'Send your lease. Get a fixed fee in writing.' if slug == LEASE else 'Tell us what you need. Get a fixed fee in writing.'
     return X
 
+def extract_home(src, soup):
+    X = {}
+    hero = soup.select_one('.hb-hero')
+    X['crumb'] = 'Solicitor of England and Wales. Written advice, fixed fees.'
+    X['h1'] = ' '.join(f'<span class="ln1"><span>{p}</span></span>' for p in ('Everything in writing.', 'Delivered on time,', 'every time.'))
+    X['lede'] = 'Leases, contracts, trademarks, company deals and disputes for businesses. <b>Your fee is fixed in writing before any work starts.</b>'
+    X['vat'] = ''; X['prov'] = ''
+    form = hero.select_one('form.qqform')
+    X['hidden'] = '\n'.join(f'<input type="hidden" name="{i["name"]}" value="{H.escape(i.get("value", ""))}">' for i in form.select('input[type=hidden]'))
+    X['need'] = '\n<textarea name="need" rows="1" maxlength="600" placeholder="What do you need? One line is enough" aria-label="What do you need (optional)"></textarea>'
+    X['wa'] = 'https://wa.me/447822014066'; X['walabel'] = 'Message us on WhatsApp'
+    X['trust'] = 'Solicitor of England and Wales, SRA 641612'
+    X['imgs'] = '<img src="/img/hero-city.jpg" alt="" fetchpriority="high"><img src="/img/hero-commercial-lease-2609.jpg" alt="" decoding="async"><img src="/img/band-night-offices-windows.jpg" alt="" decoding="async">'
+    groups = {}
+    for li in soup.select('.hi-rows > li'):
+        a = li.select_one('h3 a'); g = li.select_one('.hi-group').get_text(' ', strip=True)
+        fee = li.select_one('.hi-fee'); fee = fee.get_text(' ', strip=True).split(' · instruct')[0] if fee else ''
+        groups.setdefault(g, []).append((a['href'], a.get_text(' ', strip=True), fee))
+    order = ['Contracts & commercial', 'Corporate', 'Brand & intellectual property', 'Disputes & resolution', 'International desks', 'Direct access']
+    names = {'Contracts & commercial': 'Leases and contracts', 'Corporate': 'Companies and deals', 'Brand & intellectual property': 'Trademarks and brand', 'Disputes & resolution': 'Disputes', 'International desks': 'International', 'Direct access': 'For professionals'}
+    tiles = []
+    for g in order + [k for k in groups if k not in order]:
+        if g not in groups: continue
+        rows = ''.join(f'<li><a href="{h}">{H.escape(t, quote=False)}</a><span>{H.escape(f, quote=False)}</span></li>' for h, t, f in groups[g])
+        tiles.append(f'<details class="svc reveal" name="svc"><summary><span class="st">{H.escape(names.get(g, g), quote=False)}</span><span class="ss">{len(groups[g])} areas</span><i aria-hidden="true"></i></summary><div class="sv-b"><ul class="arealist">{rows}</ul><a class="btn" href="#qq">Get a fixed fee quote</a></div></details>')
+    X['svc_html'] = ''.join(tiles); X['svc_h'] = 'Expertise'; X['svc_sub'] = 'Choose an area to see the work and the starting fees.'
+    st = [('Send the details', 'Through the form or WhatsApp. One line is enough.'), ('Get a fixed fee in writing', 'Usually within the hour in business hours.'), ('The work is done in writing', 'Delivered by email on the date agreed.')]
+    X['steps'] = ''.join(f'<li class="reveal"><b>{a}</b><span>{b}</span></li>' for a, b in st)
+    langs = [l for l in ('de', 'fr', 'ar') if f'{l}/home' in BUILT]
+    lab = {'de': 'DE', 'fr': 'FR', 'ar': 'ع'}
+    X['lang'] = ('<span class="lang"><b>EN</b>' + ''.join(f'<a href="/{l}/home" lang="{l}">{lab[l]}</a>' for l in langs) + '</span>') if langs else ''
+    def prose(sel):
+        out = []
+        e = soup.select_one(sel)
+        for el in (e.find_all(['h3', 'p']) if e else []):
+            if not el.get_text(strip=True): continue
+            el = _clean(BeautifulSoup(str(el), 'html.parser').find(True))
+            if el.name == 'h3': el.name = 'h4'
+            out.append(str(el))
+        return ''.join(out)
+    guides = ''.join(f'<a href="{a["href"]}">{H.escape(a.get_text(" ", strip=True), quote=False)}</a>' for s in soup.select('section.hb-tint') if 'guides' in s.get_text().lower() for a in s.select('a[href^="/insights"]'))
+    X['folds_html'] = ''.join(f'<details class="fold reveal"><summary>{t}</summary><div class="fold-b {c}">{b}</div></details>' for t, c, b in (
+        ('Matters behind the fees', 'about', prose('.hi-record')), ('Why Western Legal', 'about', prose('.hb-why')), ('Guides', 'rel', guides)) if b)
+    X['about'] = ''; X['sv'] = []
+    X['close'] = 'Tell us what you need. Get a fixed fee in writing.'
+    return X
+
 def render(slug):
     src = open(f'_held/src/{slug}.html').read()
     soup = BeautifulSoup(src, 'html.parser')
@@ -93,9 +140,9 @@ def render(slug):
           ("Section 25 notice", "Your deadline and your options, in writing.", "£495", "Notice and lease read, validity checked, termination date and court deadline identified."),
           ("Variation or surrender", "Change the lease or end it early.", "From £850", "The commercial terms advised and negotiated to agreed form."),
           ("Heads of terms", "Get the deal right before the lease is drafted.", "From £450", "Drafted or reviewed. The cheapest point to win every later argument.")]
-    X = extract(slug, src, soup)
+    X = extract_home(src, soup) if slug == 'index' else extract(slug, src, soup)
     SV = SV_LEASE if slug == LEASE else X['sv']
-    svc = ''.join(f'<details class="svc reveal" name="svc"><summary><span class="st">{t}</span>{("<span class=ss>" + s + "</span>") if s else ""}<i aria-hidden="true"></i></summary><div class="sv-b"><p class="sv-p">{p}{X["vat"]}</p><p>{d}</p><a class="btn" href="#qq">Get this fixed fee quote</a></div></details>' for t, s, p, d in SV)
+    svc = X.get('svc_html') or ''.join(f'<details class="svc reveal" name="svc"><summary><span class="st">{t}</span>{("<span class=ss>" + s + "</span>") if s else ""}<i aria-hidden="true"></i></summary><div class="sv-b"><p class="sv-p">{p}{X["vat"]}</p><p>{d}</p><a class="btn" href="#qq">Get this fixed fee quote</a></div></details>' for t, s, p, d in SV)
     RV = [("All queries were answered within minutes and they were using WhatsApp which made communication very easy.", "Bal Sidhu"),
           ("The pricing structure was completely transparent, clear, and provided upfront.", "S Watkin"),
           ("Professional, straightforward and really easy to deal with.", "Karen B"),
@@ -226,11 +273,12 @@ def render(slug):
     related = ''.join(f'<a href="{u}">{t}</a>' for u, t in rn)
     head = src[src.index('<head>')+6:src.index('</head>')]
     head, n1 = re.subn(r'<link rel="stylesheet" href="/css/wl\.css[^>]*><script>document\.documentElement\.setAttribute\("data-qqv".*?</script>',
-                       '<link rel="stylesheet" href="/css/light.css?v=20261217g"><script>document.documentElement.classList.add("js");document.documentElement.setAttribute("data-qqv","navy_light")</script>', head)
+                       '<link rel="stylesheet" href="/css/light.css?v=20261217h"><script>document.documentElement.classList.add("js");document.documentElement.setAttribute("data-qqv","navy_light")</script>', head)
     head = re.sub(r'(<link rel="preload" as="image" href="[^"]+" fetchpriority="high") media="[^"]*">', r'\1>', head)
     head = head.replace('<meta name="theme-color" content="#13294B">', '<meta name="theme-color" content="#FFFFFF">')
     assert n1 == 1, 'stylesheet line not found in source head'
-    X['folds'] = ''.join(f'<details class="fold reveal"><summary>{t}</summary><div class="fold-b {c}">{b}</div></details>' for t, c, b in (
+    head = re.sub(r'\n?<link rel="stylesheet" href="/css/home-i\.css[^>]*>', '', head)
+    X['folds'] = X.get('folds_html') or ''.join(f'<details class="fold reveal"><summary>{t}</summary><div class="fold-b {c}">{b}</div></details>' for t, c, b in (
         ('See all fees', 'schedule', fees_table + fee_notes + anchor), ('Common questions', 'faq', faq),
         ('About this service', 'about', X['about']), ('Related pages and guides', 'rel', related)) if b.strip())
     page = f'''<!doctype html><html lang="en-GB"><head>{head}</head>
@@ -255,7 +303,7 @@ def render(slug):
     <form class="qqform" id="qqform" novalidate onsubmit="return false" data-mode="short:true" data-endpoint="/api/lead">
     <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
     <input type="text" name="name" placeholder="Your name" autocomplete="name" aria-label="Your name">
-    <input type="text" name="contact" placeholder="WhatsApp or email" aria-label="WhatsApp or email">
+    <input type="text" name="contact" placeholder="WhatsApp or email" aria-label="WhatsApp or email">{X.get("need", "")}
     {X["hidden"]}
     <button type="submit" class="btn qq-btn">Get my fixed fee quote</button>
     </form>
@@ -268,8 +316,8 @@ def render(slug):
     </div>{herowaves}</section>
 
     <section class="sec"><div class="w">
-    <h2 class="reveal">What we do</h2>
-    <p class="sub">Choose one to see what it covers and the fee.</p>
+    <h2 class="reveal">{X.get("svc_h", "What we do")}</h2>
+    <p class="sub">{X.get("svc_sub", "Choose one to see what it covers and the fee.")}</p>
     <div class="svcs">{svc}</div>
     </div></section>
 

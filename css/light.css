@@ -423,3 +423,13 @@ footer.site h4,.tierlabel,.dmcol b,.readnext .k,select optgroup,.rname,footer.si
 .fold-b.about table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 14px}
 .fold-b.about td,.fold-b.about th{border-top:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
 .fold-b.about a{color:var(--navy)}
+
+/* homepage: third box in the quick form, area lists inside the expertise tiles */
+.qqform textarea{grid-column:1/-1;width:100%;font:inherit;font-size:16px;padding:13px 16px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--navy);resize:vertical;min-height:50px}
+.qqform textarea:focus{outline:0;border-color:transparent;background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box}
+.arealist{list-style:none;margin:0 0 16px;padding:0}
+.arealist li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid var(--line);font-size:14.5px}
+.arealist li a{font-weight:600;color:var(--navy);text-decoration:none}
+.arealist li a:hover{text-decoration:underline}
+.arealist li span{text-align:right;font-size:13px;white-space:nowrap}
+@media(max-width:560px){.arealist li{flex-direction:column;gap:2px}.arealist li span{text-align:left;white-space:normal}}
