@@ -98,13 +98,11 @@ def translate(src,slug,lang,have,built):
         parts=re.split(r'(<script.*?</script>)',out,flags=re.S)
         out=''.join(p if p.startswith('<script') else re.sub(r'(>[^<]*?)(\+44 7822 014 066)',r'\1<bdi dir="ltr">\2</bdi>',p) for p in parts)
     return place(out,slug,lang,have)
-# English pages rebuilt in the light design keep their old source here; translations are still made from it
-SRC={'commercial-lease-solicitor':'_held/commercial-lease-solicitor.src.html'}
 def main():
     report={}; built=set()
     srcs={}
     for slug in PAGES:
-        s=strip_markers(open(SRC.get(slug,slug+'.html'),encoding='utf-8').read()); srcs[slug]=s
+        s=strip_markers(open(slug+'.html',encoding='utf-8').read()); srcs[slug]=s
         soup=BeautifulSoup(s,'html.parser')
         for lang in LANGS:
             m=missing(soup,lang)
@@ -115,7 +113,7 @@ def main():
         for lang in have:
             os.makedirs(os.path.dirname(f'{lang}/{OUT(slug)}.html') or '.',exist_ok=True)
             open(f'{lang}/{OUT(slug)}.html','w',encoding='utf-8').write(translate(s,slug,lang,have,built))
-        open(SRC.get(slug,slug+'.html'),'w',encoding='utf-8').write(place(s,slug,'en',have) if have else s)
+        open(slug+'.html','w',encoding='utf-8').write(place(s,slug,'en',have) if have else s)
     json.dump(sorted(f'{l}/{OUT(p)}' for l,p in built),open('i18n/built.json','w'))
     sm=open('sitemap.xml',encoding='utf-8').read()
     sm=re.sub(r'\s*<url><loc>%s/(?:de|fr|ar)/[^<]*</loc>.*?</url>'%re.escape(BASE),'',sm,flags=re.S)
