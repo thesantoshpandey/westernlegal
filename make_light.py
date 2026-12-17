@@ -83,18 +83,47 @@ def extract_home(src, soup):
     X['wa'] = 'https://wa.me/447822014066'; X['walabel'] = 'Message us on WhatsApp'
     X['trust'] = 'Solicitor of England and Wales, SRA 641612'
     X['imgs'] = '<img src="/img/hero-city.jpg" alt="" fetchpriority="high"><img src="/img/hero-commercial-lease-2609.jpg" alt="" decoding="async"><img src="/img/band-night-offices-windows.jpg" alt="" decoding="async">'
-    groups = {}
-    for li in soup.select('.hi-rows > li'):
-        a = li.select_one('h3 a'); g = li.select_one('.hi-group').get_text(' ', strip=True)
-        fee = li.select_one('.hi-fee'); fee = fee.get_text(' ', strip=True).split(' · instruct')[0] if fee else ''
-        groups.setdefault(g, []).append((a['href'], a.get_text(' ', strip=True), fee))
-    order = ['Contracts & commercial', 'Corporate', 'Brand & intellectual property', 'Disputes & resolution', 'International desks', 'Direct access']
-    names = {'Contracts & commercial': 'Leases and contracts', 'Corporate': 'Companies and deals', 'Brand & intellectual property': 'Trademarks and brand', 'Disputes & resolution': 'Disputes', 'International desks': 'International', 'Direct access': 'For professionals'}
+    AREAS = [
+        ('Leases and property', ['commercial-lease-solicitor', 'commercial-lease-renewal', 'heads-of-terms-commercial-lease', 'licence-to-assign-alter-underlet', 'dilapidations-solicitor', 'landlord-solicitor', 'a/property-dispute-solicitor']),
+        ('Companies and deals', ['mergers-acquisitions', 'a/buying-or-selling-a-business-solicitor', 'a/venture-capital-solicitor', 'shareholders-agreement', 'corporate-company', 'companies-act-governance', 'shareholder-disputes', 'business-solicitor']),
+        ('Tax and private client', ['a/tax-solicitor', 'a/estate-planning-solicitor', 'swiss-tax']),
+        ('Contracts, data and people', ['commercial-contracts', 'creator-media-contracts', 'gdpr-website-legal', 'uk-gdpr-representative', 'eu-gdpr-compliance', 'employment-advisory', 'settlement-agreements']),
+        ('Trademarks and brand', ['trademarks', 'us-trademark-filing', 'international-trademarks', 'trademark-opposition-defence', 'ukipo-tribunal', 'cease-and-desist', 'domain-disputes']),
+        ('Disputes', ['disputes-debt-recovery', 'letter-before-action', 'arbitration-mediation', 'construction-adjudication', 'reputation-defamation', 'healthcare-regulatory-defence', 'ombudsman-complaints']),
+        ('International', ['uk-market-entry', 'eu-market-entry', 'germany', 'france', 'netherlands', 'nordics', 'southern-europe', 'ireland', 'united-states', 'gulf', 'latin-america', 'swiss-law', 'swiss-financial-regulation', 'dutch-law', 'finnish-law', 'swedish-law']),
+        ('International courts', ['difc-courts', 'adgm-courts', 'qfc-court', 'bahrain-commercial-court', 'aifc-court', 'sicc'])]
+    AD_T = {'a/property-dispute-solicitor': 'Property disputes', 'a/buying-or-selling-a-business-solicitor': 'Buying or selling a business', 'a/venture-capital-solicitor': 'Venture capital', 'a/tax-solicitor': 'Tax', 'a/estate-planning-solicitor': 'Estate planning'}
+    TITLES = {'us-trademark-filing': 'US trademark filing', 'international-trademarks': 'International trademarks', 'trademark-opposition-defence': 'Trademark opposition defence',
+              'ukipo-tribunal': 'UKIPO Tribunal', 'trademarks': 'Trademarks, UK and EU', 'disputes-debt-recovery': 'Disputes and debt recovery', 'arbitration-mediation': 'Arbitration and mediation',
+              'construction-adjudication': 'Construction adjudication', 'reputation-defamation': 'Reputation and defamation', 'healthcare-regulatory-defence': 'Regulatory defence for professionals',
+              'ombudsman-complaints': 'Ombudsman complaints', 'germany': 'Germany', 'france': 'France', 'netherlands': 'Netherlands', 'nordics': 'Nordics', 'southern-europe': 'Italy, Spain and Portugal',
+              'ireland': 'Ireland', 'united-states': 'United States', 'gulf': 'Gulf', 'latin-america': 'Latin America', 'corporate-company': 'Corporate and company law', 'creator-media-contracts': 'Creator and media contracts',
+              'gdpr-website-legal': 'GDPR and website legal', 'heads-of-terms-commercial-lease': 'Heads of terms', 'landlord-solicitor': 'Landlords', 'commercial-lease-renewal': 'Lease renewal and section 25 notices',
+              'bahrain-commercial-court': 'Bahrain International Commercial Court'}
+    def area(sl):
+        f = sl + '.html' if sl.startswith('a/') else f'_held/src/{sl}.html'
+        if not os.path.exists(f): return None
+        b = BeautifulSoup(open(f).read(), 'html.parser')
+        cr = b.select_one('.crumbs'); t = AD_T.get(sl) or TITLES.get(sl) or (cr.get_text(' ', strip=True).split('/')[-1].strip() if cr else sl)
+        fees = [d for d in b.select('.qq-fee') if 'qq-prov' not in (d.get('class') or []) and 'carried out by' not in d.get_text()]
+        fee = fees[0].get_text(' ', strip=True).split(' · ')[0] if fees else 'Fixed fee, quoted in writing'
+        if ':' in fee: fee = fee.split(':', 1)[1].strip()
+        if not re.search(r'[1-9]', fee) and 'per' not in fee: fee = 'Fixed fee, quoted in writing'
+        return ('/' + sl, t, fee[:1].upper() + fee[1:])
+    groups = {}; order = []; seen = set()
+    for g, sl in AREAS:
+        rows_ = [r for r in (area(s) for s in sl) if r]
+        seen.update(sl)
+        if rows_: groups[g] = rows_; order.append(g)
+    rest = [area(s) for s in SLUGS if s != 'index' and s not in seen]
+    if rest: groups['More'] = [r for r in rest if r]; order.append('More')
+    groups['For professionals'] = [('/for-law-firms', 'For law firms', 'Fixed fee, quoted in writing')]; order.append('For professionals')
+    names = {}
     tiles = []
     for g in order + [k for k in groups if k not in order]:
         if g not in groups: continue
         rows = ''.join(f'<li><a href="{h}">{H.escape(t, quote=False)}</a><span>{H.escape(f, quote=False)}</span></li>' for h, t, f in groups[g])
-        tiles.append(f'<details class="svc reveal" name="svc"><summary><span class="st">{H.escape(names.get(g, g), quote=False)}</span><span class="ss">{len(groups[g])} areas</span><i aria-hidden="true"></i></summary><div class="sv-b"><ul class="arealist">{rows}</ul><a class="btn" href="#qq">Get a fixed fee quote</a></div></details>')
+        tiles.append(f'<details class="svc reveal" name="svc"><summary><span class="st">{H.escape(names.get(g, g), quote=False)}</span><span class="ss">{len(groups[g])} {"area" if len(groups[g]) == 1 else "areas"}</span><i aria-hidden="true"></i></summary><div class="sv-b"><ul class="arealist">{rows}</ul><a class="btn" href="#qq">Get a fixed fee quote</a></div></details>')
     X['svc_html'] = ''.join(tiles); X['svc_h'] = 'Expertise'; X['svc_sub'] = 'Choose an area to see the work and the starting fees.'
     st = [('Send the details', 'Through the form or WhatsApp. One line is enough.'), ('Get a fixed fee in writing', 'Usually within the hour in business hours.'), ('The work is done in writing', 'Delivered by email on the date agreed.')]
     X['steps'] = ''.join(f'<li class="reveal"><b>{a}</b><span>{b}</span></li>' for a, b in st)
@@ -133,6 +162,12 @@ def render(slug):
     truemark = grab(r'(<span class="tm-note">.*?</span>)</p>')
     cols = re.findall(r'<div class="dmcol"><b>([^<]+)</b>(.*?)</div>', grab(r'<div class="dropmenu">(.*?)</div></div>\s*</div>\s*<a|<div class="dropmenu">(.*?)</nav>') or grab(r'<div class="dropmenu">(.*?)</nav>'), re.S)
     WAI = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.400000000000001L3 29l6.800000000000001-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1.1 1.1-3.9-.3-.4c-1.1-1.7-1.6-3.7-1.6-5.7C5.2 10 10 5.2 16 5.2S26.8 10 26.8 16 22 26.6 16 26.6zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.300000000000001-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.300000000000001-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8 0 1.6 1.2 3.2 1.4 3.5.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>'
+    EXTRA = {'Property': [('/commercial-lease-renewal', 'Lease renewal'), ('/heads-of-terms-commercial-lease', 'Heads of terms'), ('/licence-to-assign-alter-underlet', 'Licence to assign or alter'), ('/dilapidations-solicitor', 'Dilapidations')],
+             'Company': [('/mergers-acquisitions', 'Mergers and acquisitions'), ('/a/buying-or-selling-a-business-solicitor', 'Buying or selling a business'), ('/a/venture-capital-solicitor', 'Venture capital')],
+             'Brand & IP': [('/us-trademark-filing', 'US trademark filing')]}
+    allm = ''.join(l for _, l in cols)
+    cols = [(t, l + ''.join(f'<a href="{h}">{x}</a>' for h, x in EXTRA.get(H.unescape(t), []) if f'href="{h}"' not in allm)) for t, l in cols]
+    if cols and '/a/tax-solicitor' not in allm: cols.insert(4, ('Tax & private client', '<a href="/a/tax-solicitor">Tax</a><a href="/a/estate-planning-solicitor">Estate planning</a><a href="/swiss-tax">Swiss tax opinions</a>'))
     menu = ''.join('<div class="xg"><b>%s</b>%s</div>' % (t, re.sub(r'<a href="/%s"' % slug, '<a aria-current="page" href="/%s"' % slug, links)) for t, links in cols)
     SV_LEASE = [("Review a lease before you sign", "A marked up lease and a plain English risk report.", "From £750", "Repair, rent review, break, assignment and guarantee risk, with the amendments to ask for. Back in 3 working days."),
           ("Negotiate a new lease or renewal", "Terms agreed with the other side, start to finish.", "From £1,450", "Heads of terms to agreed final form. An authorised solicitor is instructed for the deed and Land Registry where the law requires."),
@@ -273,7 +308,7 @@ def render(slug):
     related = ''.join(f'<a href="{u}">{t}</a>' for u, t in rn)
     head = src[src.index('<head>')+6:src.index('</head>')]
     head, n1 = re.subn(r'<link rel="stylesheet" href="/css/wl\.css[^>]*><script>document\.documentElement\.setAttribute\("data-qqv".*?</script>',
-                       '<link rel="stylesheet" href="/css/light.css?v=20261217h"><script>document.documentElement.classList.add("js");document.documentElement.setAttribute("data-qqv","navy_light")</script>', head)
+                       '<link rel="stylesheet" href="/css/light.css?v=20261217i"><script>document.documentElement.classList.add("js");document.documentElement.setAttribute("data-qqv","navy_light")</script>', head)
     head = re.sub(r'(<link rel="preload" as="image" href="[^"]+" fetchpriority="high") media="[^"]*">', r'\1>', head)
     head = head.replace('<meta name="theme-color" content="#13294B">', '<meta name="theme-color" content="#FFFFFF">')
     assert n1 == 1, 'stylesheet line not found in source head'
