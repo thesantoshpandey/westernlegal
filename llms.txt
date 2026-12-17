@@ -107,12 +107,74 @@ The complete list, every row on every page, is https://westernlegal.co.uk/prices
 - AIFC Court Disputes: /aifc-court
 - US Trademark Filing (USPTO): /us-trademark-filing
 - Buying or Selling a Company or Business: /mergers-acquisitions
+- التمثيل في الوساطة والتحكيم: /ar/arbitration-mediation
+- Solicitor للأعمال: /ar/business-solicitor
+- Solicitor لتجديد عقد الإيجار التجاري: /ar/commercial-lease-renewal
+- Solicitor لأعمال Companies Act: /ar/companies-act-governance
 - اتصلوا بنا: /ar/contact
+- Solicitor للشركات: /ar/corporate-company
+- تحصيل الديون والمنازعات: /ar/disputes-debt-recovery
+- Solicitor لمنازعات أسماء النطاقات: /ar/domain-disputes
 - Western Legal: /ar/home
+- التسجيل الدولي للعلامات التجارية: /ar/international-trademarks
+- Solicitor للمؤجرين: /ar/landlord-solicitor
+- شراء شركة أو منشأة أو بيعها: /ar/mergers-acquisitions
+- ترخيص FINMA وطلبات SRO: /ar/swiss-financial-regulation
+- رأي في القانون السويسري بالإنجليزية: /ar/swiss-law
+- رأي في الضرائب السويسرية بالإنجليزية: /ar/swiss-tax
+- الدفاع ضد الاعتراض على العلامة في المملكة المتحدة: /ar/trademark-opposition-defence
+- Vertretung in Mediation & Schiedsverfahren: /de/arbitration-mediation
+- Solicitor für Unternehmen: /de/business-solicitor
+- Abmahnung (Cease and Desist): /de/cease-and-desist
+- Solicitor für Handelsverträge: /de/commercial-contracts
+- Solicitor für die Verlängerung von Gewerbemietverträgen: /de/commercial-lease-renewal
+- Solicitor für Gewerbemietverträge: /de/commercial-lease-solicitor
+- Solicitor für den Companies Act: /de/companies-act-governance
 - Kontakt: /de/contact
+- Solicitor für Gesellschaftsrecht: /de/corporate-company
+- Solicitor für Dilapidations: /de/dilapidations-solicitor
+- Forderungseinzug und Streitigkeiten: /de/disputes-debt-recovery
+- Solicitor für Domainstreitigkeiten: /de/domain-disputes
+- Solicitor für Heads of Terms: /de/heads-of-terms-commercial-lease
 - Western Legal: /de/home
+- Internationale Markenregistrierung: /de/international-trademarks
+- Solicitor für Vermieter: /de/landlord-solicitor
+- Mahnschreiben vor Klageerhebung: /de/letter-before-action
+- Licence to Assign, Alter oder Underlet: /de/licence-to-assign-alter-underlet
+- Kauf oder Verkauf einer Gesellschaft oder eines Unternehmens: /de/mergers-acquisitions
+- Streitigkeiten unter Gesellschaftern & Partnern: /de/shareholder-disputes
+- Solicitor für Gesellschaftervereinbarungen: /de/shareholders-agreement
+- FINMA Bewilligung und SRO Gesuche: /de/swiss-financial-regulation
+- Gutachten zum Schweizer Recht auf Englisch: /de/swiss-law
+- Gutachten zum Schweizer Steuerrecht auf Englisch: /de/swiss-tax
+- Verteidigung gegen Markenwiderspruch UK: /de/trademark-opposition-defence
+- Solicitor für UK & EU Marken: /de/trademarks
+- Représentation en médiation et arbitrage: /fr/arbitration-mediation
+- Solicitor d'affaires: /fr/business-solicitor
+- Lettre cease and desist: /fr/cease-and-desist
+- Solicitor en contrats commerciaux: /fr/commercial-contracts
+- Solicitor en renouvellement de bail commercial: /fr/commercial-lease-renewal
+- Solicitor en baux commerciaux: /fr/commercial-lease-solicitor
+- Solicitor Companies Act: /fr/companies-act-governance
 - Contact: /fr/contact
+- Solicitor en droit des sociétés: /fr/corporate-company
+- Solicitor en dilapidations: /fr/dilapidations-solicitor
+- Recouvrement de créances et litiges: /fr/disputes-debt-recovery
+- Solicitor en litiges de noms de domaine: /fr/domain-disputes
+- Solicitor pour heads of terms: /fr/heads-of-terms-commercial-lease
 - Western Legal: /fr/home
+- Enregistrement international de marque: /fr/international-trademarks
+- Solicitor pour bailleurs: /fr/landlord-solicitor
+- Mise en demeure: /fr/letter-before-action
+- Licence to assign, alter ou underlet: /fr/licence-to-assign-alter-underlet
+- Achat ou vente d’une société ou d’une entreprise: /fr/mergers-acquisitions
+- Litiges entre actionnaires et associés: /fr/shareholder-disputes
+- Solicitor en pactes d’actionnaires: /fr/shareholders-agreement
+- Autorisation FINMA et requêtes OAR: /fr/swiss-financial-regulation
+- Avis de droit suisse en anglais: /fr/swiss-law
+- Avis de droit fiscal suisse en anglais: /fr/swiss-tax
+- Défense contre une opposition de marque au Royaume-Uni: /fr/trademark-opposition-defence
+- Solicitor en marques Royaume-Uni & UE: /fr/trademarks
 
 ## Not offered
 Company formation and incorporation, share transfers, allotments and buybacks, buying or selling a business, mergers and acquisitions, advice to employees and employment tribunal proceedings, conveyancing, preparation or registration of land instruments and lease deeds over three years, probate grants, conduct of litigation in court, rights of audience in court, immigration, notarial acts, and holding client money. Court advocacy is referred to instructed counsel; reserved property steps are referred to instructed authorised solicitors.
