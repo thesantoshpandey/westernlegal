@@ -32,6 +32,16 @@ RV = [("All queries were answered within minutes and they were using WhatsApp wh
       ("Santosh is incredibly efficient.", "Cici Collins")]
 def rcards(hidden=False):
     return ''.join(f'<figure{" aria-hidden=\"true\"" if hidden else ""}><div class="stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>"{H.escape(q, quote=False)}"</blockquote><figcaption>{n}</figcaption></figure>' for q, n in RV)
+
+def strip(cls, d, fill, extra=''):
+    full = f"{d} L1440,200 L0,200 Z"
+    return f'<svg class="wv {cls}" viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"{extra}><path fill="{fill}" d="{full}"/><path fill="{fill}" transform="translate(1440 0)" d="{full}"/></svg>'
+WA1 = "M0,70 C110,26 250,18 380,58 C500,95 590,108 720,74 C850,40 980,8 1110,40 C1230,70 1330,104 1440,70"
+WA2 = "M0,84 C150,112 260,40 420,52 C560,62 640,118 800,96 C950,76 1020,30 1180,44 C1300,54 1360,70 1440,84"
+WA3 = "M0,96 C90,70 210,60 330,88 C470,120 560,128 700,104 C830,82 930,58 1070,80 C1210,102 1330,122 1440,96"
+herowaves = '<div class="waves hw" aria-hidden="true">' + strip('w1', WA1, 'url(#wg2)') + strip('w2', WA2, 'url(#wg1)') + strip('w3', WA3, '#FFFFFF') + '</div>'
+def edge(pos, fill):
+    return '<div class="edge %s" aria-hidden="true">%s</div>' % (pos, strip('e1', WA2 if pos == 'top' else WA3, fill))
 related = ''.join(f'<a href="{u}">{t}</a>' for u, t in rn)
 page = f'''<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -40,7 +50,7 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/hero-commercial-lease-2609.jpg" fetchpriority="high">
-<link rel="stylesheet" href="/css/light.css?v=20261217b"><script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/css/light.css?v=20261217c"><script>document.documentElement.classList.add("js")</script>
 {ld}
 <link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"></head>
 <body class="lt">
@@ -52,13 +62,13 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 <span class="lang"><b>EN</b><a href="/de/commercial-lease-solicitor" lang="de">DE</a><a href="/fr/commercial-lease-solicitor" lang="fr">FR</a><a href="/ar/commercial-lease-solicitor" lang="ar">ع</a></span>
 <a class="btn sm" href="#qq">Get a fixed fee quote</a>
 </nav></div>
-<div class="xmenu" id="xmenu" hidden><div class="w xgrid">{menu}</div></div>
+<i class="prog" aria-hidden="true"></i><div class="xmenu" id="xmenu" hidden><div class="w xgrid">{menu}</div></div>
 </header>
 <main>
 <section class="hero"><div class="w hgrid">
 <div class="hcopy">
 <p class="crumb"><a href="/">Western Legal</a> / Commercial leases</p>
-<h1>Commercial lease solicitor. Fixed fee.</h1>
+<h1><span class="ln1"><span>Commercial lease solicitor.</span></span> <span class="ln1"><span>Fixed fee.</span></span></h1>
 <p class="lede">Your lease reviewed, negotiated or renewed in writing by a solicitor of England and Wales. <b>From £750, no VAT.</b></p>
 <div class="qq" id="qq">
 <form class="qqform" id="qqform" novalidate onsubmit="return false" data-mode="short:true" data-endpoint="/api/lead">
@@ -75,26 +85,26 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 <p class="trust"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Rated <span role="img" aria-label="5 stars">★★★★★</span> on Trustpilot</a><span>Solicitor of England and Wales, SRA 641612</span></p>
 </div>
 <div class="hart" aria-hidden="true"><img src="/img/hero-commercial-lease-2609.jpg" alt="" fetchpriority="high" width="2816" height="1536"><img src="/img/hero-city.jpg" alt="" loading="lazy" decoding="async"><img src="/img/band-night-offices-windows.jpg" alt="" loading="lazy" decoding="async"></div>
-</div></section>
+</div>{herowaves}</section>
 
 <section class="sec"><div class="w">
-<h2>What we do</h2>
+<h2 class="reveal">What we do</h2>
 <p class="sub">Choose one to see what it covers and the fee.</p>
 <div class="svcs">{svc}</div>
 </div></section>
 
-<section class="sec silver rv"><div class="w"><h2>Rated five stars on Trustpilot</h2></div>
+<section class="sec silver rv">{edge("top","#FFFFFF")}<div class="w"><h2 class="reveal">Rated five stars on Trustpilot</h2></div>
 <div class="marq" tabindex="0" aria-label="Client reviews"><div class="mtrack">{rcards()}{rcards(True)}</div></div>
-<div class="w"><p class="rvl"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Read every review on Trustpilot</a></p></div>
+<div class="w"><p class="rvl"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Read every review on Trustpilot</a></p></div>{edge("bot","#FFFFFF")}
 </section>
 
 <section class="sec"><div class="w">
-<h2>How it works</h2>
-<ol class="steps"><li class="reveal"><b>Send the lease</b><span>Through the form or WhatsApp.</span></li><li class="reveal"><b>Get a fixed fee in writing</b><span>Usually within the hour.</span></li><li class="reveal"><b>Report in 3 working days</b><span>A marked up lease and a plain English report.</span></li></ol>
+<h2 class="reveal">How it works</h2>
+<ol class="steps draw"><li class="reveal"><b>Send the lease</b><span>Through the form or WhatsApp.</span></li><li class="reveal"><b>Get a fixed fee in writing</b><span>Usually within the hour.</span></li><li class="reveal"><b>Report in 3 working days</b><span>A marked up lease and a plain English report.</span></li></ol>
 </div></section>
 
-<section class="sec silver" id="fees"><div class="w narrow">
-<h2>More detail</h2>
+<section class="sec silver" id="fees">{edge("top","#FFFFFF")}<div class="w narrow">
+<h2 class="reveal">More detail</h2>
 <details class="fold reveal"><summary>See all fees</summary><div class="fold-b schedule">{fees_table}{fee_notes}{anchor}</div></details>
 <details class="fold reveal"><summary>Common questions</summary><div class="fold-b faq">{faq}</div></details>
 <details class="fold reveal"><summary>Related pages and guides</summary><div class="fold-b rel">{related}</div></details>
@@ -122,6 +132,15 @@ document.addEventListener('click',function(e){{if(!m.hidden&&!m.contains(e.targe
 document.addEventListener('keydown',function(e){{if(e.key==='Escape')set(false);}});}})();
 (function(){{var q=document.querySelector('.marq');if(!q)return;var t;function p(){{q.classList.add('paused');clearTimeout(t);}}function r(){{clearTimeout(t);t=setTimeout(function(){{q.classList.remove('paused');}},2500);}}
 q.addEventListener('pointerdown',p);q.addEventListener('pointerup',r);q.addEventListener('pointercancel',r);q.addEventListener('pointerleave',r);}})();
+(function(){{var p=document.querySelector('.prog');if(!p)return;var t=false;function u(){{t=false;var h=document.documentElement,m=h.scrollHeight-h.clientHeight;p.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')';}}
+addEventListener('scroll',function(){{if(!t){{t=true;requestAnimationFrame(u);}}}},{{passive:true}});u();}})();
+(function(){{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!Element.prototype.animate)return;
+document.querySelectorAll('details.svc,details.fold').forEach(function(d){{var s=d.querySelector('summary'),b=s.nextElementSibling,an;if(!b)return;
+s.addEventListener('click',function(e){{e.preventDefault();if(an)an.cancel();
+if(!d.open){{d.open=true;var h=b.offsetHeight;an=b.animate([{{height:'0px',opacity:0}},{{height:h+'px',opacity:1}}],{{duration:320,easing:'cubic-bezier(.2,.7,.2,1)'}});b.style.overflow='hidden';an.onfinish=an.oncancel=function(){{b.style.overflow='';an=null;}};}}
+else{{var h2=b.offsetHeight;b.style.overflow='hidden';an=b.animate([{{height:h2+'px',opacity:1}},{{height:'0px',opacity:0}}],{{duration:240,easing:'ease'}});an.onfinish=function(){{d.open=false;b.style.overflow='';an=null;}};an.oncancel=function(){{b.style.overflow='';an=null;}};}}}});}});}})();
+(function(){{var g=document.querySelector('.svcs');if(!g||!matchMedia('(hover:hover)').matches)return;g.addEventListener('pointermove',function(e){{var c=e.target.closest&&e.target.closest('.svc');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');}});}})();
+(function(){{var el=document.querySelector('.steps.draw');if(!el)return;if(!('IntersectionObserver' in window)){{el.classList.add('on');return;}}new IntersectionObserver(function(es,o){{es.forEach(function(e){{if(e.isIntersecting){{el.classList.add('on');o.disconnect();}}}});}},{{threshold:.35}}).observe(el);}})();
 </script>
 </body></html>'''
 open('preview-light.html', 'w').write(page)
