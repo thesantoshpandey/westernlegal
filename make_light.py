@@ -146,8 +146,48 @@ def extract_home(src, soup):
     X['close'] = 'Tell us what you need. Get a fixed fee in writing.'
     return X
 
-def render(slug):
-    src = open(f'_held/src/{slug}.html').read()
+def extract_lp(src, soup):
+    X = {}
+    hero = soup.select_one('section.hero')
+    eb = hero.select_one('.eyebrow'); t = eb.get_text(' ', strip=True).split(' · ')[0] if eb else ''
+    X['crumb'] = H.escape(t[:1].upper() + t[1:], quote=False)
+    X['h1'] = f'<span class="ln1"><span>{H.escape(hero.h1.get_text(" ", strip=True), quote=False)}</span></span>'
+    lede = hero.select_one('.lede').get_text(' ', strip=True)
+    allfee = hero.select('.qq .qq-fee')
+    fees = [d.get_text(' ', strip=True) for d in allfee if 'carried out by' not in d.get_text()]
+    prov = [d.get_text(' ', strip=True) for d in allfee if 'carried out by' in d.get_text()]
+    X['lede'] = H.escape(lede, quote=False) + (f' <b>{H.escape(fees[0].replace(" · ", ", "), quote=False)}.</b>' if fees else '')
+    X['vat'] = ''
+    X['prov'] = ''.join(f'<p class="micro prov">{H.escape(p, quote=False)}</p>' for p in prov)
+    form = hero.select_one('form.qqform')
+    X['hidden'] = '\n'.join(f'<input type="hidden" name="{i["name"]}" value="{H.escape(i.get("value", ""))}">' for i in form.select('input[type=hidden]'))
+    wa = hero.select_one('a.wa1-btn')
+    X['wa'] = H.escape(wa['href']) if wa else 'https://wa.me/447822014066'
+    X['walabel'] = wa.get_text(' ', strip=True) if wa else 'Message us on WhatsApp'
+    X['trust'] = 'Solicitor of England and Wales, SRA 641612'
+    im = hero.select_one('.lp-art img')
+    srcs = ([im['src']] if im else []) + [g for g in GEN_IMGS if not im or g != im['src']]
+    X['imgs'] = ''.join(f'<img src="{s}" alt=""' + (' fetchpriority="high"' if i == 0 else ' decoding="async"') + '>' for i, s in enumerate(srcs[:3]))
+    scope = hero.select_one('.qq-scope'); scope = scope.get_text(' ', strip=True) if scope else ''
+    lead = fees[0].split(':')[0].strip() if fees else ''
+    X['sv'] = [(r.span.get_text(' ', strip=True), '', r.b.get_text(' ', strip=True), scope if lead and r.span.get_text(' ', strip=True).startswith(lead[:18]) else 'Scope and fee confirmed in writing before any work starts.') for r in soup.select('#fees .fee-row') if r.span and r.b][:6]
+    st = [(s.b.get_text(' ', strip=True), s.p.get_text(' ', strip=True)) for s in soup.select('.steps .step') if s.b and s.p][:3]
+    X['steps'] = ''.join(f'<li class="reveal"><b>{H.escape(a, quote=False)}</b><span>{H.escape(b, quote=False)}</span></li>' for a, b in st)
+    X['lang'] = ''
+    faq = ''.join(str(_clean(BeautifulSoup(str(d), 'html.parser').find(True))) for d in soup.select('.mfold details'))
+    extra = ''.join(f'<p>{H.escape(p.get_text(" ", strip=True), quote=False)}</p>' for p in soup.select('.mfold p[style]'))
+    prom = ''.join(f'<h4>{H.escape(d.b.get_text(" ", strip=True), quote=False)}</h4><p>{H.escape(d.span.get_text(" ", strip=True), quote=False)}</p>' for d in hero.select('.promises > div') if d.b and d.span)
+    X['folds_html'] = ''.join(f'<details class="fold reveal"><summary>{t}</summary><div class="fold-b {c}">{b}</div></details>' for t, c, b in (
+        ('Common questions', 'faq', faq), ('How we work', 'about', prom + extra)) if b)
+    ll = soup.select_one('footer .legal-line')
+    X['legal'] = '<p class="fsm legal-line">%s</p>' % (ll.decode_contents().strip() if ll else '')
+    X['scripts'] = ''.join(str(s) for s in soup.body.find_all('script') if 'wl.js' not in (s.get('src') or '')).replace('></script>', '></script>\n')
+    X['about'] = ''
+    X['close'] = 'Tell us what you need. Get a fixed fee in writing.'
+    return X
+
+def render(slug, lp=False):
+    src = open(f'_held/lp/{slug}.html' if lp else f'_held/src/{slug}.html').read()
     soup = BeautifulSoup(src, 'html.parser')
     def grab(pat, s=None, fl=re.S):
         s = src if s is None else s
@@ -175,7 +215,7 @@ def render(slug):
           ("Section 25 notice", "Your deadline and your options, in writing.", "£495", "Notice and lease read, validity checked, termination date and court deadline identified."),
           ("Variation or surrender", "Change the lease or end it early.", "From £850", "The commercial terms advised and negotiated to agreed form."),
           ("Heads of terms", "Get the deal right before the lease is drafted.", "From £450", "Drafted or reviewed. The cheapest point to win every later argument.")]
-    X = extract_home(src, soup) if slug == 'index' else extract(slug, src, soup)
+    X = extract_lp(src, soup) if lp else extract_home(src, soup) if slug == 'index' else extract(slug, src, soup)
     SV = SV_LEASE if slug == LEASE else X['sv']
     svc = X.get('svc_html') or ''.join(f'<details class="svc reveal" name="svc"><summary><span class="st">{t}</span>{("<span class=ss>" + s + "</span>") if s else ""}<i aria-hidden="true"></i></summary><div class="sv-b"><p class="sv-p">{p}{X["vat"]}</p><p>{d}</p><a class="btn" href="#qq">Get this fixed fee quote</a></div></details>' for t, s, p, d in SV)
     RV = [("All queries were answered within minutes and they were using WhatsApp which made communication very easy.", "Bal Sidhu"),
@@ -308,7 +348,7 @@ def render(slug):
     related = ''.join(f'<a href="{u}">{t}</a>' for u, t in rn)
     head = src[src.index('<head>')+6:src.index('</head>')]
     head, n1 = re.subn(r'<link rel="stylesheet" href="/css/wl\.css[^>]*><script>document\.documentElement\.setAttribute\("data-qqv".*?</script>',
-                       '<link rel="stylesheet" href="/css/light.css?v=20261217i"><script>document.documentElement.classList.add("js");document.documentElement.setAttribute("data-qqv","navy_light")</script>', head)
+                       '<link rel="stylesheet" href="/css/light.css?v=20261217k"><script>document.documentElement.classList.add("js");document.documentElement.setAttribute("data-qqv","navy_light")</script>', head)
     head = re.sub(r'(<link rel="preload" as="image" href="[^"]+" fetchpriority="high") media="[^"]*">', r'\1>', head)
     head = head.replace('<meta name="theme-color" content="#13294B">', '<meta name="theme-color" content="#FFFFFF">')
     assert n1 == 1, 'stylesheet line not found in source head'
@@ -405,9 +445,20 @@ def render(slug):
     </script>
     </body></html>'''
     page = re.sub(r'^    ', '', page, flags=re.M)
-    open(slug + '.html', 'w').write(page)
+    if lp:
+        page = re.sub(r'<nav class="ln" aria-label="Main">.*?</nav>', lambda _: '<nav class="ln" aria-label="Main"><a class="lnk" href="%s" target="_blank" rel="noopener">WhatsApp</a><a class="btn sm" href="#qq">Get a fixed fee quote</a></nav>' % X['wa'], page, count=1, flags=re.S)
+        page = re.sub(r'<div class="xmenu" id="xmenu" hidden>.*?</div></div>\n', '', page, count=1, flags=re.S)
+        page = re.sub(r'<details class="fold freg">.*?<p class="fsm">.*?</p>', lambda _: X['legal'], page, count=1, flags=re.S)
+        page = page.replace('<body class="lt">', '<body class="lt adp">', 1)
+        page = page.replace('<script src="/js/wl.js', X['scripts'] + '<script src="/js/wl.js', 1)
+        page = re.sub(r'<style>\s*\.lp .*?</style>', '', page, count=1, flags=re.S)
+        assert 'xmenu' not in page.split('<script>')[0] and 'legal-line' in page
+    open(('a/' if lp else '') + slug + '.html', 'w').write(page)
 
 SLUGS = sorted(os.path.basename(f)[:-5] for f in glob.glob('_held/src/*.html'))
 if __name__ == '__main__':
     for s in SLUGS: render(s)
+    LPS = sorted(os.path.basename(f)[:-5] for f in glob.glob('_held/lp/*.html'))
+    for s in LPS: render(s, lp=True)
+    print('light ad pages:', len(LPS))
     print('light pages:', len(SLUGS))
