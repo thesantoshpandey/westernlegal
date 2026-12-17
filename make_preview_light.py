@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Light trial of one service page (17 Dec 2026). Builds preview-light.html from commercial-lease-solicitor.html.
+Preview only: noindex, not in the sitemap, never copied to main."""
+import re, html as H
+src = open('commercial-lease-solicitor.html').read()
+def grab(pat, s=src, fl=re.S):
+    m = re.search(pat, s, fl); return m.group(1) if m else ''
+ld = ''.join(re.findall(r'<script type="application/ld\+json">.*?</script>', src, re.S))
+fees_table = grab(r'(<table><thead>.*?</table>)')
+fee_notes = ''.join(re.findall(r'<p class="fee-confirm">.*?</p>', src, re.S)) + grab(r'(<div class="note">.*?</div>)')
+anchor = grab(r'(<p class="anchor-rate">.*?</p>)')
+faq = grab(r'<div class="faq reveal">(.*?)</div>\s*<div class="readnext')
+rn = re.findall(r'<a href="([^"]+)"><img[^>]*><span>([^<]+)</span></a>', grab(r'<div class="readnext rn-cards reveal">(.*?)</div></div></section>'))
+reg = grab(r'<div class="reg">(.*?)<p class="truemark"')
+truemark = grab(r'(<span class="tm-note">.*?</span>)</p>')
+cols = re.findall(r'<div class="dmcol"><b>([^<]+)</b>(.*?)</div>', grab(r'<div class="dropmenu">(.*?)</div></div>\s*</div>\s*<a|<div class="dropmenu">(.*?)</nav>') or grab(r'<div class="dropmenu">(.*?)</nav>'), re.S)
+WA = 'https://wa.me/447822014066?text=Hi%2C%20I%20need%20help%20with%3A%20Commercial%20lease%2C%20reviewing%20before%20signing.'
+WAI = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.400000000000001L3 29l6.800000000000001-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1.1 1.1-3.9-.3-.4c-1.1-1.7-1.6-3.7-1.6-5.7C5.2 10 10 5.2 16 5.2S26.8 10 26.8 16 22 26.6 16 26.6zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.300000000000001-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.300000000000001-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8 0 1.6 1.2 3.2 1.4 3.5.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>'
+menu = ''.join('<div class="xg"><b>%s</b>%s</div>' % (t, re.sub(r'<a href="/commercial-lease-solicitor"', '<a aria-current="page" href="/commercial-lease-solicitor"', links)) for t, links in cols)
+SV = [("Review a lease before you sign", "A marked up lease and a plain English risk report.", "From £750", "Repair, rent review, break, assignment and guarantee risk, with the amendments to ask for. Back in 3 working days."),
+      ("Negotiate a new lease or renewal", "Terms agreed with the other side, start to finish.", "From £1,450", "Heads of terms to agreed final form. An authorised solicitor is instructed for the deed and Land Registry where the law requires."),
+      ("Licence to assign, underlet or alter", "The landlord's consent, negotiated.", "From £850", "Consent terms advised and negotiated with the landlord or tenant to agreed form."),
+      ("Section 25 notice", "Your deadline and your options, in writing.", "£495", "Notice and lease read, validity checked, termination date and court deadline identified."),
+      ("Variation or surrender", "Change the lease or end it early.", "From £850", "The commercial terms advised and negotiated to agreed form."),
+      ("Heads of terms", "Get the deal right before the lease is drafted.", "From £450", "Drafted or reviewed. The cheapest point to win every later argument.")]
+svc = ''.join(f'<details class="svc" name="svc"><summary><span class="st">{t}</span><span class="ss">{s}</span><i aria-hidden="true"></i></summary><div class="sv-b"><p class="sv-p">{p} · No VAT</p><p>{d}</p><a class="btn" href="#qq">Get this fixed fee quote</a></div></details>' for t, s, p, d in SV)
+RV = [("All queries were answered within minutes and they were using WhatsApp which made communication very easy.", "Bal Sidhu"),
+      ("The pricing structure was completely transparent, clear, and provided upfront.", "S Watkin"),
+      ("Professional, straightforward and really easy to deal with.", "Karen B"),
+      ("His research was thorough, his advice was sound, and his response times were truly impressive.", "Paul Peters"),
+      ("Worth every penny and would use again.", "Andrew Wheddon"),
+      ("Santosh is incredibly efficient.", "Cici Collins")]
+def rcards(hidden=False):
+    return ''.join(f'<figure{" aria-hidden=\"true\"" if hidden else ""}><div class="stars" role="img" aria-label="5 stars">★★★★★</div><blockquote>"{H.escape(q, quote=False)}"</blockquote><figcaption>{n}</figcaption></figure>' for q, n in RV)
+related = ''.join(f'<a href="{u}">{t}</a>' for u, t in rn)
+page = f'''<!doctype html><html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Commercial Lease Solicitor | Fixed Fee from £750 (light trial)</title>
+<meta name="description" content="Preview of the light version of the commercial lease page. Not the live page.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/img/hero-commercial-lease-2609.jpg" fetchpriority="high">
+<link rel="stylesheet" href="/css/light.css?v=20261217a">
+{ld}
+<link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"></head>
+<body class="lt">
+<header class="lh"><div class="w">
+<a class="brand" href="/"><img src="/logo-wordmark-navy.svg" alt="Western Legal" width="1092" height="78"></a>
+<nav class="ln" aria-label="Main">
+<button type="button" class="xbtn" aria-expanded="false" aria-controls="xmenu">Expertise <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<a class="lnk" href="/track-record">Track record</a><a class="lnk" href="/insights">Insights</a>
+<span class="lang"><b>EN</b><a href="/de/commercial-lease-solicitor" lang="de">DE</a><a href="/fr/commercial-lease-solicitor" lang="fr">FR</a><a href="/ar/commercial-lease-solicitor" lang="ar">ع</a></span>
+<a class="btn sm" href="#qq">Get a fixed fee quote</a>
+</nav></div>
+<div class="xmenu" id="xmenu" hidden><div class="w xgrid">{menu}</div></div>
+</header>
+<main>
+<section class="hero"><div class="w hgrid">
+<div class="hcopy">
+<p class="crumb"><a href="/">Western Legal</a> / Commercial leases</p>
+<h1>Commercial lease solicitor. Fixed fee.</h1>
+<p class="lede">Your lease reviewed, negotiated or renewed in writing by a solicitor of England and Wales. <b>From £750, no VAT.</b></p>
+<div class="qq" id="qq">
+<form class="qqform" id="qqform" novalidate onsubmit="return false" data-mode="short:true" data-endpoint="/api/lead">
+<div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<input type="text" name="name" placeholder="Your name" autocomplete="name" aria-label="Your name">
+<input type="text" name="contact" placeholder="WhatsApp number" autocomplete="tel" inputmode="tel" aria-label="WhatsApp number">
+<input type="hidden" name="matter" value="Commercial lease, reviewing before signing">
+<input type="hidden" name="short" value="true">
+<button type="submit" class="btn qq-btn">Get my fixed fee quote</button>
+</form>
+<a class="btn ghost wa" href="{WA}" target="_blank" rel="noopener">{WAI}<span>Send your lease on WhatsApp</span></a>
+<p class="micro">Replies within the hour in business hours.</p>
+</div>
+<p class="trust"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Rated <span role="img" aria-label="5 stars">★★★★★</span> on Trustpilot</a><span>Solicitor of England and Wales, SRA 641612</span></p>
+</div>
+<div class="hart" aria-hidden="true"><img src="/img/hero-commercial-lease-2609.jpg" alt="" fetchpriority="high" width="2816" height="1536"><img src="/img/hero-city.jpg" alt="" loading="lazy" decoding="async"><img src="/img/band-night-offices-windows.jpg" alt="" loading="lazy" decoding="async"></div>
+</div></section>
+
+<section class="sec"><div class="w">
+<h2>What we do</h2>
+<p class="sub">Choose one to see what it covers and the fee.</p>
+<div class="svcs">{svc}</div>
+</div></section>
+
+<section class="sec silver rv"><div class="w"><h2>Rated five stars on Trustpilot</h2></div>
+<div class="marq" tabindex="0" aria-label="Client reviews"><div class="mtrack">{rcards()}{rcards(True)}</div></div>
+<div class="w"><p class="rvl"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Read every review on Trustpilot</a></p></div>
+</section>
+
+<section class="sec"><div class="w">
+<h2>How it works</h2>
+<ol class="steps"><li><b>Send the lease</b><span>Through the form or WhatsApp.</span></li><li><b>Get a fixed fee in writing</b><span>Usually within the hour.</span></li><li><b>Report in 3 working days</b><span>A marked up lease and a plain English report.</span></li></ol>
+</div></section>
+
+<section class="sec silver" id="fees"><div class="w narrow">
+<h2>More detail</h2>
+<details class="fold"><summary>See all fees</summary><div class="fold-b schedule">{fees_table}{fee_notes}{anchor}</div></details>
+<details class="fold"><summary>Common questions</summary><div class="fold-b faq">{faq}</div></details>
+<details class="fold"><summary>Related pages and guides</summary><div class="fold-b rel">{related}</div></details>
+</div></section>
+
+<section class="sec close"><div class="w">
+<h2>Send your lease. Get a fixed fee in writing.</h2>
+<div class="cta"><a class="btn" href="#qq">Get my fixed fee quote</a><a class="btn ghost wa" href="{WA}" target="_blank" rel="noopener">{WAI}<span>WhatsApp</span></a></div>
+</div></section>
+</main>
+<footer class="lf"><div class="w">
+<img class="flogo" src="/logo-wordmark-navy.svg" alt="Western Legal" width="1092" height="78" loading="lazy">
+<details class="fold freg"><summary>Company and regulatory information</summary><div class="fold-b"><p>{reg}</p><p>{truemark}</p></div></details>
+<p class="flinks"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/complaints">Complaints</a><a href="/about">About</a><a href="/contact">Contact</a></p>
+<p class="fsm">© 2026 Western Legal Corporation Limited. Legal services are provided by Santosh Pandey, Solicitor of England and Wales (SRA No. 641612). Western Legal Corporation Limited is not itself authorised by the Solicitors Regulation Authority; regulation is personal to the solicitor.</p>
+</div></footer>
+<nav class="abar" aria-label="Quick actions"><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a><a class="p" href="#qq">Get a quote</a></nav>
+<script src="/js/wl.js?v=20261217a" defer></script>
+<script>
+(function(){{var b=document.querySelector('.xbtn'),m=document.getElementById('xmenu');if(!b||!m)return;
+function set(o){{m.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.classList.toggle('x-open',o);}}
+b.addEventListener('click',function(e){{e.stopPropagation();set(m.hidden);}});
+document.addEventListener('click',function(e){{if(!m.hidden&&!m.contains(e.target))set(false);}});
+document.addEventListener('keydown',function(e){{if(e.key==='Escape')set(false);}});}})();
+(function(){{var q=document.querySelector('.marq');if(!q)return;var t;function p(){{q.classList.add('paused');clearTimeout(t);}}function r(){{clearTimeout(t);t=setTimeout(function(){{q.classList.remove('paused');}},2500);}}
+q.addEventListener('pointerdown',p);q.addEventListener('pointerup',r);q.addEventListener('pointercancel',r);q.addEventListener('pointerleave',r);}})();
+</script>
+</body></html>'''
+open('preview-light.html', 'w').write(page)
+print('ok', len(page), len(cols), len(rn), len(faq), len(fees_table))
