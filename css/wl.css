@@ -1686,7 +1686,6 @@ html[data-qqv=xmas_red] body .qq-btn.qq-btn.qq-btn:hover,html[data-qqv=xmas_red]
 html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn,html[data-qqv=gold] body #qq .qq-btn.qq-btn.qq-btn{background:#E8B54A !important;background-image:none !important;border-color:#E8B54A !important;color:#0A1830 !important;font-weight:600 !important;box-shadow:none !important}
 html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn *{color:#0A1830 !important}
 html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn:hover,html[data-qqv=gold] body #qq .qq-btn.qq-btn.qq-btn:hover{background:#F0C469 !important;background-image:none !important;border-color:#F0C469 !important}
-html[data-qqv=gold] @media(max-width:900px){
 /* ---------- 16 Dec 2026: desktop ad landing pages carry the page photograph large, behind the whole first screen, like the service pages ---------- */
 @media(min-width:901px){
   body.lp section.hero:has(.lp-art){position:relative;isolation:isolate;overflow:hidden;border-bottom:0}
@@ -1698,3 +1697,87 @@ html[data-qqv=gold] @media(max-width:900px){
 }
 
 .qq-hat{display:none !important}
+
+/* ---------- 17 Dec 2026: light skin for every page still on the old markup. White page, navy letters, navy buttons;
+   the footer stays navy. Service pages use css/light.css and are not affected. ---------- */
+body>:not(footer,.consent,.wa-float,.actionbar){background:#FFFFFF !important;color:#0A1B33; --ink:#0A1B33;--ink-dark:#0A1B33;--slate:#0A1B33;--slate-dark:#0A1B33;--tape:#0A1B33;--gold:#0A1B33;--goldfill:#0A1B33; --hair:rgba(10,27,51,.16);--rule:rgba(10,27,51,.16);--rule-dark:rgba(10,27,51,.16);--panel:#F3F5F8;--surface-hi:#F3F5F8}
+body>:not(footer,.consent,.wa-float,.actionbar) p,body>:not(footer,.consent,.wa-float,.actionbar) li,body>:not(footer,.consent,.wa-float,.actionbar) td,body>:not(footer,.consent,.wa-float,.actionbar) th,body>:not(footer,.consent,.wa-float,.actionbar) dd,body>:not(footer,.consent,.wa-float,.actionbar) dt,body>:not(footer,.consent,.wa-float,.actionbar) summary,body>:not(footer,.consent,.wa-float,.actionbar) h2,body>:not(footer,.consent,.wa-float,.actionbar) h3,body>:not(footer,.consent,.wa-float,.actionbar) h4,body>:not(footer,.consent,.wa-float,.actionbar) strong,body>:not(footer,.consent,.wa-float,.actionbar) b,body>:not(footer,.consent,.wa-float,.actionbar) label,body>:not(footer,.consent,.wa-float,.actionbar) .lede,body>:not(footer,.consent,.wa-float,.actionbar) .meta,body>:not(footer,.consent,.wa-float,.actionbar) .kicker,body>:not(footer,.consent,.wa-float,.actionbar) .k,body>:not(footer,.consent,.wa-float,.actionbar) .sub,body>:not(footer,.consent,.wa-float,.actionbar) span{color:#0A1B33 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) p[style*="--slate"],body>:not(footer,.consent,.wa-float,.actionbar) .meta,body>:not(footer,.consent,.wa-float,.actionbar) .qq-micro,body>:not(footer,.consent,.wa-float,.actionbar) .fine{color:#0A1B33 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) a{color:#0A1B33 !important;text-decoration:underline;text-decoration-color:#9AA6B8;text-underline-offset:3px}
+body>:not(footer,.consent,.wa-float,.actionbar) a:hover{text-decoration-color:#0A1B33}
+body>:not(footer,.consent,.wa-float,.actionbar) .gphoto{margin-top:0}
+body>:not(footer,.consent,.wa-float,.actionbar) .ribbon-rule{background:#D9DEE6}
+body>:not(footer,.consent,.wa-float,.actionbar) .faq,body>:not(footer,.consent,.wa-float,.actionbar) .schedule,body>:not(footer,.consent,.wa-float,.actionbar) .readnext,body>:not(footer,.consent,.wa-float,.actionbar) .faqnav a,body>:not(footer,.consent,.wa-float,.actionbar) .cell,body>:not(footer,.consent,.wa-float,.actionbar) .step,body>:not(footer,.consent,.wa-float,.actionbar) form.lead,body>:not(footer,.consent,.wa-float,.actionbar) .tquote{--ink:#0A1B33;--slate:#0A1B33;--tape:#0A1B33;--gold:#0A1B33;--rule:rgba(10,27,51,.16);--hair:rgba(10,27,51,.16)}
+body>:not(footer,.consent,.wa-float,.actionbar) .faq,body>:not(footer,.consent,.wa-float,.actionbar) .faq details,body>:not(footer,.consent,.wa-float,.actionbar) .schedule,body>:not(footer,.consent,.wa-float,.actionbar) .schedule td,body>:not(footer,.consent,.wa-float,.actionbar) .schedule th,body>:not(footer,.consent,.wa-float,.actionbar) .schedule .head,body>:not(footer,.consent,.wa-float,.actionbar) .schedule .note{border-color:rgba(10,27,51,.16) !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .schedule{border-top-color:#0A1B33 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .schedule tr:hover td{background:#F3F5F8}
+body>:not(footer,.consent,.wa-float,.actionbar) .callout{background:#F3F5F8 !important;border-left:3px solid #C4CAD3}
+body>:not(footer,.consent,.wa-float,.actionbar) .readnext a{text-decoration:none}
+body>:not(footer,.consent,.wa-float,.actionbar) .qq-guide{background:#F3F5F8 !important;border:1px solid #D9DEE6 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .qqform input[type=text],body>:not(footer,.consent,.wa-float,.actionbar) .qqform textarea,body>:not(footer,.consent,.wa-float,.actionbar) input[type=text],body>:not(footer,.consent,.wa-float,.actionbar) input[type=email],body>:not(footer,.consent,.wa-float,.actionbar) textarea,body>:not(footer,.consent,.wa-float,.actionbar) select{background:#FFFFFF !important;color:#0A1B33 !important;border:1px solid #B9C1CD !important}
+body>:not(footer,.consent,.wa-float,.actionbar) ::placeholder{color:#6B788C !important;opacity:1}
+body>:not(footer,.consent,.wa-float,.actionbar) .btn,body>:not(footer,.consent,.wa-float,.actionbar) .btn:not(.ghost),body>:not(footer,.consent,.wa-float,.actionbar) .qq-btn,body>:not(footer,.consent,.wa-float,.actionbar) #qq .qqform .qq-btn,body>:not(footer,.consent,.wa-float,.actionbar) .mfold-btn{background:#0A1B33 !important;background-image:none !important;color:#FFFFFF !important; border:2px solid #C4CAD3 !important;box-shadow:0 0 0 1px #0A1B33 !important;font-weight:600 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .btn:hover,body>:not(footer,.consent,.wa-float,.actionbar) .qq-btn:hover{background:#13294B !important;border-color:#EEF1F5 !important;text-decoration:none}
+body>:not(footer,.consent,.wa-float,.actionbar) .btn *,body>:not(footer,.consent,.wa-float,.actionbar) .qq-btn *{color:#FFFFFF !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .fastnote,body>:not(footer,.consent,.wa-float,.actionbar) .fastnote p,body>:not(footer,.consent,.wa-float,.actionbar) .fastnote .k,body>:not(footer,.consent,.wa-float,.actionbar) .fastnote span{color:#FFFFFF !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .fastnote a{color:#FFFFFF !important;text-decoration-color:#D9DEE6}
+body>:not(footer,.consent,.wa-float,.actionbar) .fastnote{--ink:#FFFFFF;--slate:#FFFFFF;--tape:#D9DEE6;--gold:#D9DEE6}
+body>:not(footer,.consent,.wa-float,.actionbar) #qq .qq-fee,body>:not(footer,.consent,.wa-float,.actionbar) .qq-fee{color:#0A1B33 !important;font-weight:600 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .faq summary::after{color:#0A1B33 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .faq *,body>:not(footer,.consent,.wa-float,.actionbar) .schedule *,body>:not(footer,.consent,.wa-float,.actionbar) .readnext *,body>:not(footer,.consent,.wa-float,.actionbar) form.lead *{color:#0A1B33}
+body>:not(footer,.consent,.wa-float,.actionbar) .readnext.rn-cards a:hover span{color:#0A1B33;text-decoration:underline}
+body>:not(footer,.consent,.wa-float,.actionbar) .qq-guide .qqform{background:transparent !important;border:0 !important;padding:0 !important;box-shadow:none !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .qq-guide .qq-micro,body>:not(footer,.consent,.wa-float,.actionbar) .qq-guide .qq-wa{color:#0A1B33 !important}
+html,body{background:#FFFFFF !important;color:#0A1B33}
+body>:not(footer,.consent,.wa-float,.actionbar){--navy:#FFFFFF;--paper:#FFFFFF;--night:#F1F3F6;--navy-2:#F3F5F8;--navy-3:#EEF1F5;--bone:#0A1B33;--mist:#0A1B33;--brass:#0A1B33;--brass-dark:#0A1B33;--hair2:rgba(10,27,51,.28);--surface:transparent}
+body>:not(footer,.consent,.wa-float,.actionbar),body>:not(footer,.consent,.wa-float,.actionbar) :is(h1,h2,h3,h4,h5,.eyebrow,.kicker,legend,figcaption,small,em,i,div,dt,dd,blockquote,cite,button){color:#0A1B33}
+body>:not(footer,.consent,.wa-float,.actionbar) :is(h1,h2,h3,h4){color:#0A1B33 !important}
+/* header: white, navy wordmark */
+header.site{background:#FFFFFF !important;border-bottom:1px solid #D5DAE2 !important;backdrop-filter:none !important}
+header.site .brand img,header.site img.brandmark{content:url(/logo-wordmark-navy.svg)}
+header.site a,header.site button,header.site small,header.site .langsw *{color:#0A1B33 !important}
+header.site .dropmenu{background:#FFFFFF !important;border:1px solid #D5DAE2 !important;box-shadow:0 18px 40px rgba(10,27,51,.12)}
+header.site .dropmenu a:hover{background:#F1F3F6 !important}
+header.site nav.main a.btn,header.site a.btn{background:#0A1B33 !important;background-image:none !important;color:#FFFFFF !important;border:1px solid #0A1B33 !important;box-shadow:none !important}
+header.site nav.main a.btn *,header.site a.btn *{color:#FFFFFF !important}
+.microbar{background:#F1F3F6 !important;color:#0A1B33 !important;border-bottom:1px solid #E6E9EE !important}
+.microbar *{color:#0A1B33 !important}
+/* bands */
+body>:not(footer,.consent,.wa-float,.actionbar):is(section,div,article,main),body>main>section,.rhead,.hi-record,.hi-promise,.cta3,.mfold,.mfold-bar,.jsec{background-color:#FFFFFF !important;background-image:none !important}
+section.tint,body>main>section.hb-tint,.hb-tint,section.jsec:nth-of-type(even),.faqnav{background-color:#F1F3F6 !important}
+.rhead{border-bottom:1px solid #E6E9EE}
+/* hero photograph: kept on the right, faded into white on the left */
+@media(min-width:901px){
+  body:not(.home):not(.lp) section.hero:has(.art img.photo)::after,body.lp section.hero:has(.lp-art)::after{background:linear-gradient(90deg,#FFFFFF 0,rgba(255,255,255,.97) 38%,rgba(255,255,255,.55) 66%,rgba(255,255,255,.08) 100%),linear-gradient(180deg,rgba(255,255,255,0) 72%,#FFFFFF 100%) !important}
+  body:not(.home):not(.lp) section.hero:has(.art img.photo) .art .qq,body.lp section.hero:has(.lp-art) #qq{background:rgba(255,255,255,.94) !important;border:1px solid #D5DAE2 !important;box-shadow:0 18px 44px rgba(10,27,51,.14)}
+}
+.hb-hero::before,.hb-hero::after,.hb-hero .hb-veil{background:linear-gradient(90deg,#FFFFFF 0,rgba(255,255,255,.96) 40%,rgba(255,255,255,.5) 70%,rgba(255,255,255,.1) 100%) !important}
+/* panels, cards, quote boxes */
+body>:not(footer,.consent,.wa-float,.actionbar) :is(.qq,#qq,.hb-quote,.card,.cell,.panel,.proof>div,.rv-card,.schedule,.faq details,.step,form.lead,.tquote,.hi-card,.hb-card,.callout,.note){background-color:#FFFFFF !important;background-image:none !important;border-color:#D5DAE2 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) :is(.qq,#qq,.hb-quote,form.lead){background-color:#F7F8FA !important}
+body>:not(footer,.consent,.wa-float,.actionbar) :is(.wa1-btn,.btn.ghost){background:#FFFFFF !important;color:#0A1B33 !important;border:1px solid #0A1B33 !important;box-shadow:none !important}
+body>:not(footer,.consent,.wa-float,.actionbar) :is(.wa1-btn,.btn.ghost) *{color:#0A1B33 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) .wa1-btn svg{fill:#0A1B33 !important}
+body>:not(footer,.consent,.wa-float,.actionbar) :is(.btn:not(.ghost),.qq-btn,.mfold-btn,.hb-tabs button[aria-selected=true]){border:1px solid #0A1B33 !important;box-shadow:none !important}
+html[data-qqv] body #qq .qq-btn.qq-btn.qq-btn.qq-btn,html[data-qqv] body .qq-btn.qq-btn.qq-btn.qq-btn,html[data-qqv] body .hb-quote form.qqform .btn.btn.btn{background:#0A1B33 !important;background-image:none !important;color:#FFFFFF !important;border:1px solid #0A1B33 !important;font-weight:600 !important}
+html[data-qqv] body .qq-btn.qq-btn.qq-btn.qq-btn *{color:#FFFFFF !important}
+html[data-qqv] body #qq .qq-btn.qq-btn.qq-btn.qq-btn:hover,html[data-qqv] body .qq-btn.qq-btn.qq-btn.qq-btn:hover{background:#13294B !important}
+body>:not(footer,.consent,.wa-float,.actionbar) svg.stamp{display:none}
+body>:not(footer,.consent,.wa-float,.actionbar) .fastnote{background:#F1F3F6 !important;background-image:none !important;border:1px solid #D5DAE2}
+body>:not(footer,.consent,.wa-float,.actionbar) .fastnote,body>:not(footer,.consent,.wa-float,.actionbar) .fastnote :is(p,span,a,.k){color:#0A1B33 !important;--ink:#0A1B33;--slate:#0A1B33}
+.actionbar{background:#FFFFFF !important;border-top:1px solid #D5DAE2 !important}
+.actionbar a{color:#0A1B33 !important;border-color:#0A1B33 !important;background:#FFFFFF !important}
+.actionbar a.primary{background:#0A1B33 !important;background-image:none !important;color:#FFFFFF !important}
+section.hero,.hb-hero{background-color:#FFFFFF !important}
+.hb-hero::before{background:linear-gradient(90deg,#FFFFFF 0,rgba(255,255,255,.97) 36%,rgba(255,255,255,.6) 64%,rgba(255,255,255,.1) 100%),linear-gradient(180deg,rgba(255,255,255,0) 70%,#FFFFFF 100%) !important}
+@media(max-width:900px){.hb-hero::before{background:linear-gradient(180deg,rgba(255,255,255,.2) 0,rgba(255,255,255,.85) 26%,#FFFFFF 46%) !important}}
+body .navdrop-t,body .navdrop,body .navdrop-m{background:#FFFFFF !important;color:#0A1B33 !important;border-color:#D5DAE2 !important}
+body .qq form.qqform,body .hb-quote form.qqform,body #qq form#qqform{background:transparent !important;background-image:none !important;border-color:#D5DAE2 !important}
+body .qq-scope,body .qq-scope *,body span.v,body span.v bdi{color:#0A1B33 !important}
+body section.hero .art::after,body .lp-art::after{background:linear-gradient(180deg,rgba(255,255,255,.1) 0,rgba(255,255,255,.72) 55%,#FFFFFF 100%) !important}
+body main.hb section.hb-tint,body main section.hb-sec.hb-tint{background:#F1F3F6 !important;background-image:none !important}
+body .hb-ph.hb-ph-fill::before{background:linear-gradient(90deg,rgba(255,255,255,.95) 0,rgba(255,255,255,.86) 55%,rgba(255,255,255,.6) 100%) !important}
+body .hb-ph,body .hb-ph.hb-ph-thumb,body .hb-ph.hb-ph-fill{background-color:#E6E9EE !important}
+body input#hi-q,body .hi-search input{background:#FFFFFF !important;color:#0A1B33 !important;border:1px solid #B9C1CD !important}
+@media(min-width:901px){body .hb-hero{background-image:url(/img/hero-city.jpg) !important;background-position:100% 35% !important;background-size:cover !important;background-repeat:no-repeat !important}}
+@media(max-width:900px){body .hb-hero{background-image:none !important}body .hb-hero::before{background:none !important}}
