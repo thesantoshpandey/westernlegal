@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Light trial of one service page (17 Dec 2026). Builds preview-light.html from commercial-lease-solicitor.html.
-Preview only: noindex, not in the sitemap, never copied to main."""
+"""Light design of the commercial lease page (live 17 Dec 2026). Builds commercial-lease-solicitor.html from the
+old page kept at _held/commercial-lease-solicitor.src.html, which stays the source for fees, FAQ, schema and translations."""
 import re, html as H
-src = open('commercial-lease-solicitor.html').read()
+src = open('_held/commercial-lease-solicitor.src.html').read()
 def grab(pat, s=src, fl=re.S):
     m = re.search(pat, s, fl); return m.group(1) if m else ''
 ld = ''.join(re.findall(r'<script type="application/ld\+json">.*?</script>', src, re.S))
@@ -152,22 +152,19 @@ skyline = _skyline()
 def edge(pos, fill):
     return '<div class="edge %s" aria-hidden="true">%s</div>' % (pos, strip('e1', WA2 if pos == 'top' else WA3, fill))
 related = ''.join(f'<a href="{u}">{t}</a>' for u, t in rn)
-page = f'''<!doctype html><html lang="en-GB"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Commercial Lease Solicitor | Fixed Fee from £750 (light trial)</title>
-<meta name="description" content="Preview of the light version of the commercial lease page. Not the live page.">
-<meta name="robots" content="noindex,nofollow">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/img/hero-commercial-lease-2609.jpg" fetchpriority="high">
-<link rel="stylesheet" href="/css/light.css?v=20261217e"><script>document.documentElement.classList.add("js")</script>
-{ld}
-<link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"></head>
+head = src[src.index('<head>')+6:src.index('</head>')]
+head, n1 = re.subn(r'<link rel="stylesheet" href="/css/wl\.css[^>]*><script>document\.documentElement\.setAttribute\("data-qqv".*?</script>',
+                   '<link rel="stylesheet" href="/css/light.css?v=20261217f"><script>document.documentElement.classList.add("js");document.documentElement.setAttribute("data-qqv","navy_light")</script>', head)
+head, n2 = re.subn(r'(<link rel="preload" as="image" href="/img/hero-commercial-lease-2609\.jpg" fetchpriority="high") media="[^"]*">', r'\1>', head)
+head = head.replace('<meta name="theme-color" content="#13294B">', '<meta name="theme-color" content="#FFFFFF">')
+assert n1 == 1, 'stylesheet line not found in source head'
+page = f'''<!doctype html><html lang="en-GB"><head>{head}</head>
 <body class="lt">
 <header class="lh"><div class="w">
 <a class="brand" href="/"><img src="/logo-wordmark-navy.svg" alt="Western Legal" width="1092" height="78"></a>
 <nav class="ln" aria-label="Main">
 <button type="button" class="xbtn" aria-expanded="false" aria-controls="xmenu">Expertise <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-<a class="lnk" href="/track-record">Track record</a><a class="lnk" href="/insights">Insights</a>
+<a class="lnk" href="/insights">Insights</a>
 <span class="lang"><b>EN</b><a href="/de/commercial-lease-solicitor" lang="de">DE</a><a href="/fr/commercial-lease-solicitor" lang="fr">FR</a><a href="/ar/commercial-lease-solicitor" lang="ar">ع</a></span>
 <a class="btn sm" href="#qq">Get a fixed fee quote</a>
 </nav></div>
@@ -252,5 +249,5 @@ else{{var h2=b.offsetHeight;b.style.overflow='hidden';an=b.animate([{{height:h2+
 (function(){{var el=document.querySelector('.steps.draw');if(!el)return;if(!('IntersectionObserver' in window)){{el.classList.add('on');return;}}new IntersectionObserver(function(es,o){{es.forEach(function(e){{if(e.isIntersecting){{el.classList.add('on');o.disconnect();}}}});}},{{threshold:.35}}).observe(el);}})();
 </script>
 </body></html>'''
-open('preview-light.html', 'w').write(page)
+open('commercial-lease-solicitor.html', 'w').write(page)
 print('ok', len(page), len(cols), len(rn), len(faq), len(fees_table))
