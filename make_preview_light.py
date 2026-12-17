@@ -39,9 +39,78 @@ def strip(cls, d, fill, extra=''):
 WA1 = "M0,70 C110,26 250,18 380,58 C500,95 590,108 720,74 C850,40 980,8 1110,40 C1230,70 1330,104 1440,70"
 WA2 = "M0,84 C150,112 260,40 420,52 C560,62 640,118 800,96 C950,76 1020,30 1180,44 C1300,54 1360,70 1440,84"
 WA3 = "M0,96 C90,70 210,60 330,88 C470,120 560,128 700,104 C830,82 930,58 1070,80 C1210,102 1330,122 1440,96"
-herowaves = '<div class="waves hw" aria-hidden="true">' + strip('w1', WA1, 'url(#wg2)') + strip('w2', WA2, 'url(#wg1)') + strip('w3', WA3, '#FFFFFF') + '</div>'
+import math, random
+def _silk():
+    T = 1440
+    def curve(base, amps, ph):
+        return [(x, base + sum(a*math.sin(2*math.pi*k*x/T + p) for (k, a), p in zip(amps, ph))) for x in range(0, T+1, 12)]
+    R = [(' s1', 58, 30, [(1,26),(2,10),(3,4)], [0.0,1.3,2.1], [0.9,2.2,0.4], 'url(#sg1)', .7),
+         (' s2', 82, 22, [(1,20),(2,12),(4,3)], [2.4,0.2,1.1], [3.3,1.0,2.0], 'url(#sg2)', .62),
+         (' s3', 70, 14, [(2,18),(1,12),(3,5)], [4.0,2.6,0.3], [4.6,3.4,1.2], 'url(#sg3)', .8),
+         (' s4', 104, 26, [(1,16),(3,8),(2,6)], [1.2,3.0,5.0], [2.0,3.6,5.5], 'url(#sg1)', .45)]
+    out = ['<div class="silk" aria-hidden="true"><svg width="0" height="0" style="position:absolute"><defs>'
+           '<linearGradient id="sg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9D3E0"/><stop offset=".3" stop-color="#2B5FA8"/><stop offset=".55" stop-color="#EEF2F7"/><stop offset=".8" stop-color="#5E86C2"/><stop offset="1" stop-color="#C9D3E0"/></linearGradient>'
+           '<linearGradient id="sg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0A1B33"/><stop offset=".35" stop-color="#2B5FA8"/><stop offset=".65" stop-color="#C9D3E0"/><stop offset="1" stop-color="#0A1B33"/></linearGradient>'
+           '<linearGradient id="sg3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#9DB4D6"/><stop offset=".7" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>'
+           '</defs></svg>']
+    for cls, base, thick, amps, p1, p2, fill, op in R:
+        top = curve(base, amps, p1)
+        bot = curve(base + thick, [(k, a*0.8) for k, a in amps], p2)
+        bot = [(x, max(y, t[1] + 3)) for (x, y), t in zip(bot, top)]
+        d = 'M' + ' L'.join(f'{x},{y:.1f}' for x, y in top) + ' L' + ' L'.join(f'{x},{y:.1f}' for x, y in reversed(bot)) + ' Z'
+        hl = 'M' + ' L'.join(f'{x},{y:.1f}' for x, y in top)
+        g = f'<path fill="{fill}" fill-opacity="{op}" d="{d}"/><path fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1" vector-effect="non-scaling-stroke" d="{hl}"/>'
+        out.append(f'<svg class="sk{cls}" viewBox="0 0 2880 170" preserveAspectRatio="none" focusable="false">{g}<g transform="translate(1440 0)">{g}</g></svg>')
+    return ''.join(out) + '</div>'
+
+def _skyline():
+    T, H = 2880, 260
+    def layer(seed, hmin, hmax, wmin, wmax, gap, detail):
+        rnd = random.Random(seed); x = 0; d = [f'M0,{H}']; wins = []
+        while x < T:
+            w = rnd.randint(wmin, wmax); w = min(w, T - x)
+            if T - x - w < wmin: w = T - x
+            h = rnd.randint(hmin, hmax); y = H - h; k = rnd.random()
+            if not detail or k < .30:
+                d.append(f'L{x},{y} L{x+w},{y}')
+            elif k < .45:
+                s = max(6, w//5); d.append(f'L{x},{y+26} L{x+s},{y+26} L{x+s},{y+10} L{x+2*s},{y+10} L{x+2*s},{y} L{x+w-2*s},{y} L{x+w-2*s},{y+10} L{x+w-s},{y+10} L{x+w-s},{y+26} L{x+w},{y+26}')
+            elif k < .58:
+                m = x + w/2; d.append(f'L{x},{y+18} L{m-3},{y+18} L{m-3},{y} L{m},{y-34} L{m+3},{y} L{m+3},{y+18} L{x+w},{y+18}')
+            elif k < .70:
+                r = w/2 - 4; m = x + w/2; d.append(f'L{x},{y+r+14} L{x+4},{y+r+14} A{r},{r} 0 0 1 {m-3},{y+14.5} L{m-3},{y+4} L{m},{y-10} L{m+3},{y+4} L{m+3},{y+14.5} A{r},{r} 0 0 1 {x+w-4},{y+r+14} L{x+w},{y+r+14}')
+            elif k < .80:
+                d.append(f'L{x},{y+int(w*.9)} L{x+w},{y}')
+            elif k < .90:
+                m = x + w/2; d.append(f'L{x},{y+16} L{m},{y} L{x+w},{y+16}')
+            else:
+                c = 10; d.append(f'L{x},{y+c} Q{x},{y} {x+c},{y} L{x+w-c},{y} Q{x+w},{y} {x+w},{y+c}')
+            if detail == 2 and w > 26 and h > 60:
+                for wy in range(y + 34, H - 14, 13):
+                    for wx in range(x + 7, x + w - 8, 9):
+                        if rnd.random() < .16: wins.append((wx, wy, rnd.random() < .22))
+            x += w
+            d.append(f'L{x},{H}')
+            if gap and x < T - wmin and rnd.random() < .25:
+                g = rnd.randint(4, gap); g = min(g, T - x - wmin)
+                if g > 0: x += g; d.append(f'L{x},{H}')
+        return ' '.join(d) + ' Z', wins
+    back, _ = layer(11, 70, 215, 22, 58, 0, 1)
+    mid, _ = layer(23, 50, 150, 30, 84, 10, 1)
+    front, wins = layer(37, 26, 96, 44, 120, 0, 2)
+    w = ''.join(f'<rect class="{"tw" if t else ""}" x="{x}" y="{y}" width="3.2" height="5" style="animation-delay:-{(x*7+y)%9}s"/>' for x, y, t in wins)
+    def svg(cls, body):
+        return f'<svg class="sl {cls}" viewBox="0 0 {2*T} {H}" focusable="false">{body}<g transform="translate({T} 0)">{body}</g></svg>'
+    defs = ('<svg width="0" height="0" style="position:absolute"><defs>'
+            '<linearGradient id="kg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D3DCE9"/><stop offset="1" stop-color="#B4C4DB"/></linearGradient>'
+            '<linearGradient id="kg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E86C2"/><stop offset=".55" stop-color="#2B5FA8"/><stop offset="1" stop-color="#17386B"/></linearGradient>'
+            '</defs></svg>')
+    return ('<div class="sky" aria-hidden="true">' + defs + svg('l1', f'<path fill="url(#kg1)" d="{back}"/>') + svg('l2', f'<path fill="url(#kg2)" d="{mid}"/>')
+            + svg('l3', f'<path fill="#0A1B33" d="{front}"/><g fill="#C9D3E0">{w}</g>') + '</div>')
+herowaves = _silk()
+skyline = _skyline()
 def edge(pos, fill):
-    return '<div class="edge %s" aria-hidden="true">%s</div>' % (pos, strip('e1', WA2 if pos == 'top' else WA3, fill))
+    return ''
 related = ''.join(f'<a href="{u}">{t}</a>' for u, t in rn)
 page = f'''<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -50,7 +119,7 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/hero-commercial-lease-2609.jpg" fetchpriority="high">
-<link rel="stylesheet" href="/css/light.css?v=20261217c"><script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/css/light.css?v=20261217d"><script>document.documentElement.classList.add("js")</script>
 {ld}
 <link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"></head>
 <body class="lt">
@@ -114,7 +183,7 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 <h2 class="reveal">Send your lease. Get a fixed fee in writing.</h2>
 <div class="cta reveal"><a class="btn" href="#qq">Get my fixed fee quote</a><a class="btn ghost wa" href="{WA}" target="_blank" rel="noopener">{WAI}<span>WhatsApp</span></a></div>
 </div>
-<div class="waves" aria-hidden="true"><svg width="0" height="0" style="position:absolute"><defs><linearGradient id="wg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9D3E0"/><stop offset=".5" stop-color="#8FA9CC"/><stop offset="1" stop-color="#C9D3E0"/></linearGradient><linearGradient id="wg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2B5FA8"/><stop offset=".5" stop-color="#1B3F78"/><stop offset="1" stop-color="#2B5FA8"/></linearGradient></defs></svg><svg class="wv w1" viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="url(#wg1)" d="M0,70 C110,26 250,18 380,58 C500,95 590,108 720,74 C850,40 980,8 1110,40 C1230,70 1330,104 1440,70 L1440,200 L0,200 Z"/><path fill="url(#wg1)" transform="translate(1440 0)" d="M0,70 C110,26 250,18 380,58 C500,95 590,108 720,74 C850,40 980,8 1110,40 C1230,70 1330,104 1440,70 L1440,200 L0,200 Z"/></svg><svg class="wv w2" viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="url(#wg2)" d="M0,84 C150,112 260,40 420,52 C560,62 640,118 800,96 C950,76 1020,30 1180,44 C1300,54 1360,70 1440,84 L1440,200 L0,200 Z"/><path fill="url(#wg2)" transform="translate(1440 0)" d="M0,84 C150,112 260,40 420,52 C560,62 640,118 800,96 C950,76 1020,30 1180,44 C1300,54 1360,70 1440,84 L1440,200 L0,200 Z"/></svg><svg class="wv w3" viewBox="0 0 2880 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#0A1B33" d="M0,96 C90,70 210,60 330,88 C470,120 560,128 700,104 C830,82 930,58 1070,80 C1210,102 1330,122 1440,96 L1440,200 L0,200 Z"/><path fill="#0A1B33" transform="translate(1440 0)" d="M0,96 C90,70 210,60 330,88 C470,120 560,128 700,104 C830,82 930,58 1070,80 C1210,102 1330,122 1440,96 L1440,200 L0,200 Z"/></svg></div></section>
+{skyline}</section>
 </main>
 <footer class="lf"><div class="w">
 <img class="flogo" src="/logo-wordmark-cream.svg" alt="Western Legal" width="1092" height="78" loading="lazy">

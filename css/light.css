@@ -331,3 +331,40 @@ body.lt{margin:0;background:var(--white);color:var(--navy);font-family:Montserra
 }
 .hcopy .lede{margin-top:28px}
 @media(max-width:900px){.hcopy .lede{margin-top:18px}}
+
+/* ---------- 17 Dec 2026, fourth pass: waves out. Silk under the hero, a drifting skyline into the navy footer ---------- */
+.hcopy{padding-bottom:120px}
+.silk{position:absolute;left:0;right:0;bottom:0;height:170px;z-index:2;pointer-events:none;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34%,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 34%,#000 62%,transparent 100%)}
+.sk{position:absolute;left:0;top:0;width:200%;height:100%;display:block;will-change:transform}
+.sk.s1{animation:roll 64s linear infinite}
+.sk.s2{animation:roll 88s linear infinite reverse}
+.sk.s3{animation:roll 50s linear infinite}
+.sk.s4{animation:roll 110s linear infinite reverse}
+.silk{animation:breathe 16s ease-in-out infinite alternate}
+@keyframes breathe{from{transform:scaleY(.88)}to{transform:scaleY(1.06)}}
+.sec.silver{padding-top:92px}
+.sec.silver.rv{padding-bottom:92px}
+
+.close{background:linear-gradient(180deg,#FFFFFF 0%,#F1F4F8 40%,#DCE4EF 78%,#CBD7E6 100%)}
+.close .w{padding-bottom:300px}
+.sky{position:absolute;left:0;right:0;bottom:-1px;height:260px;z-index:1;pointer-events:none;overflow:hidden}
+.sl{position:absolute;left:0;bottom:0;height:100%;width:auto;display:block;will-change:transform}
+.sl.l1{opacity:.85;animation:roll 420s linear infinite}
+.sl.l2{height:86%;animation:roll 300s linear infinite}
+.sl.l3{height:74%;animation:roll 200s linear infinite}
+.sl rect{opacity:.5}
+.sl rect.tw{animation:tw 9s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.95}}
+@media(max-width:900px){
+  .hcopy{padding-bottom:96px}
+  .silk{height:120px}
+  .sk{width:520%}
+  .sec.silver{padding-top:64px}
+  .sec.silver.rv{padding-bottom:64px}
+  .close .w{padding-bottom:210px}
+  .sky{height:180px}
+}
+@media(prefers-reduced-motion:reduce){
+  .silk,.sk,.sl,.sl rect.tw{animation:none !important}
+}
