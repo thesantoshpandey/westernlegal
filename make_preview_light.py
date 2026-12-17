@@ -65,52 +65,92 @@ def _silk():
 
 def _skyline():
     T, H = 2880, 260
-    def layer(seed, hmin, hmax, wmin, wmax, gap, detail):
-        rnd = random.Random(seed); x = 0; d = [f'M0,{H}']; wins = []
+    def P(x, pts): return ' '.join(f'{"M" if i == 0 else "L"}{x+dx:.1f},{H-h:.1f}' for i, (dx, h) in enumerate(pts)) + ' Z'
+    def R(x, dx, h0, w, h): return f'M{x+dx},{H-h0} h{w} v{-h} h{-w} Z'
+    def generic(seed, hmin, hmax, wmin, wmax, kinds, low=(), wins=None):
+        rnd = random.Random(seed); x = 0; d = [f'M0,{H}']
         while x < T:
-            w = rnd.randint(wmin, wmax); w = min(w, T - x)
+            w = min(rnd.randint(wmin, wmax), T - x)
             if T - x - w < wmin: w = T - x
-            h = rnd.randint(hmin, hmax); y = H - h; k = rnd.random()
-            if not detail or k < .30:
-                d.append(f'L{x},{y} L{x+w},{y}')
-            elif k < .45:
-                s = max(6, w//5); d.append(f'L{x},{y+26} L{x+s},{y+26} L{x+s},{y+10} L{x+2*s},{y+10} L{x+2*s},{y} L{x+w-2*s},{y} L{x+w-2*s},{y+10} L{x+w-s},{y+10} L{x+w-s},{y+26} L{x+w},{y+26}')
-            elif k < .58:
-                m = x + w/2; d.append(f'L{x},{y+18} L{m-3},{y+18} L{m-3},{y} L{m},{y-34} L{m+3},{y} L{m+3},{y+18} L{x+w},{y+18}')
-            elif k < .70:
-                r = w/2 - 4; m = x + w/2; d.append(f'L{x},{y+r+14} L{x+4},{y+r+14} A{r},{r} 0 0 1 {m-3},{y+14.5} L{m-3},{y+4} L{m},{y-10} L{m+3},{y+4} L{m+3},{y+14.5} A{r},{r} 0 0 1 {x+w-4},{y+r+14} L{x+w},{y+r+14}')
-            elif k < .80:
-                d.append(f'L{x},{y+int(w*.9)} L{x+w},{y}')
-            elif k < .90:
-                m = x + w/2; d.append(f'L{x},{y+16} L{m},{y} L{x+w},{y+16}')
-            else:
-                c = 10; d.append(f'L{x},{y+c} Q{x},{y} {x+c},{y} L{x+w-c},{y} Q{x+w},{y} {x+w},{y+c}')
-            if detail == 2 and w > 26 and h > 60:
-                for wy in range(y + 34, H - 14, 13):
+            h = rnd.randint(hmin, hmax)
+            if any(a <= x + w/2 <= b for a, b in low): h = rnd.randint(14, 24)
+            y = H - h; k = rnd.choice(kinds) if h > 30 else 'flat'
+            if k == 'flat': d.append(f'L{x},{y} L{x+w},{y}')
+            elif k == 'step':
+                s = max(6, w//5); d.append(f'L{x},{y+22} L{x+s},{y+22} L{x+s},{y+9} L{x+2*s},{y+9} L{x+2*s},{y} L{x+w-2*s},{y} L{x+w-2*s},{y+9} L{x+w-s},{y+9} L{x+w-s},{y+22} L{x+w},{y+22}')
+            elif k == 'slant': d.append(f'L{x},{y+int(w*.45)} L{x+w},{y}')
+            elif k == 'plant': d.append(f'L{x},{y+8} L{x+w*.3:.0f},{y+8} L{x+w*.3:.0f},{y} L{x+w*.62:.0f},{y} L{x+w*.62:.0f},{y+8} L{x+w},{y+8}')
+            elif k == 'mast': m = x + w*.7; d.append(f'L{x},{y} L{m-1:.0f},{y} L{m-1:.0f},{y-22} L{m+1:.0f},{y-22} L{m+1:.0f},{y} L{x+w},{y}')
+            elif k == 'terrace':
+                m = x + w/2; c = x + w*.78
+                d.append(f'L{x},{y+12} L{m},{y} L{c-3:.0f},{y+7} L{c-3:.0f},{y-8} L{c+3:.0f},{y-8} L{c+3:.0f},{y+10} L{x+w},{y+12}')
+            if wins is not None and w > 26 and h > 44:
+                for wy in range(y + 26, H - 12, 13):
                     for wx in range(x + 7, x + w - 8, 9):
                         if rnd.random() < .16: wins.append((wx, wy, rnd.random() < .22))
-            x += w
-            d.append(f'L{x},{H}')
-            if gap and x < T - wmin and rnd.random() < .25:
-                g = rnd.randint(4, gap); g = min(g, T - x - wmin)
-                if g > 0: x += g; d.append(f'L{x},{H}')
-        return ' '.join(d) + ' Z', wins
-    back, _ = layer(11, 70, 215, 22, 58, 0, 1)
-    mid, _ = layer(23, 50, 150, 30, 84, 10, 1)
-    front, wins = layer(37, 26, 96, 44, 120, 0, 2)
+            x += w; d.append(f'L{x},{H}')
+        return ' '.join(d) + ' Z'
+    L = []; S = []
+    # Tower Bridge
+    x = 90
+    for tx in (60, 190):
+        L.append(P(x+tx, [(0,0),(0,104),(-3,104),(-3,112),(0,112),(0,124),(3,124),(3,112),(6,116),(17,150),(28,116),(31,112),(31,124),(34,124),(34,112),(37,112),(37,104),(34,104),(34,0)]))
+        L.append(R(x+tx, 16.2, 150, 1.6, 14))
+    L += [R(x, 94, 84, 96, 5), R(x, 94, 94, 96, 3), R(x, -10, 26, 304, 7), R(x, -2, 0, 16, 40), R(x, 270, 0, 16, 40), R(x, 4, 40, 4, 12), R(x, 276, 40, 4, 12)]
+    S.append(f'M{x+6},{H-52} Q{x+34},{H-40} {x+60},{H-100} M{x+278},{H-52} Q{x+250},{H-40} {x+224},{H-100}')
+    S.append(' '.join(f'M{x+k},{H-33} v-{v}' for k, v in ((16,14),(26,12),(36,16),(46,28),(268,14),(258,12),(248,16),(238,28))))
+    # The Shard
+    L.append(P(500, [(0,0),(27,196),(29,214),(32,201),(34,218),(37,204),(40,212),(43,196),(72,0)]))
+    # Walkie Talkie
+    x = 690; L.append(f'M{x+8},{H} C{x+5},{H-50} {x},{H-88} {x},{H-110} Q{x+33},{H-126} {x+66},{H-110} C{x+66},{H-88} {x+61},{H-50} {x+58},{H} Z')
+    # Cheesegrater
+    L.append(P(820, [(0,0),(0,158),(9,166),(13,166),(54,0)]))
+    # Gherkin
+    x = 935; L.append(f'M{x+3},{H} C{x-8},{H-58} {x+1},{H-112} {x+23},{H-134} C{x+45},{H-112} {x+54},{H-58} {x+43},{H} Z')
+    # St Paul's
+    x = 1180
+    L += [R(x, 0, 0, 190, 44), P(x, [(60,44),(60,52),(130,52),(130,44)]), R(x, 70, 52, 50, 18), R(x, 66, 70, 58, 4)]
+    L.append(f'M{x+70},{H-74} C{x+70},{H-104} {x+82},{H-116} {x+92},{H-118} L{x+92},{H-128} L{x+89},{H-128} L{x+89},{H-132} L{x+94},{H-132} L{x+94},{H-142} L{x+96},{H-142} L{x+96},{H-132} L{x+101},{H-132} L{x+101},{H-128} L{x+98},{H-128} L{x+98},{H-118} C{x+108},{H-116} {x+120},{H-104} {x+120},{H-74} Z')
+    for tx in (4, 26):
+        L.append(P(x+tx, [(0,44),(0,72),(2,72),(2,82),(5,82),(8,94),(11,82),(14,82),(14,72),(16,72),(16,44)]))
+    S.append(' '.join(f'M{x+k},{H-53} v-16' for k in range(74, 118, 5)))
+    # BT Tower
+    x = 1560; L += [R(x, 6, 0, 10, 168), R(x, 0, 92, 22, 44), R(x, 2, 140, 18, 16), R(x, 10, 168, 2, 22)]
+    S.append(' '.join(f'M{x-1},{H-k} h24' for k in (100, 108, 116, 124, 132)))
+    # London Eye
+    x = 1800; cx, cy, r = x + 70, H - 74, 62
+    S.append(f'M{cx-r},{cy} a{r},{r} 0 1 0 {2*r},0 a{r},{r} 0 1 0 {-2*r},0')
+    S.append(' '.join(f'M{cx},{cy} L{cx + r*math.cos(a):.1f},{cy + r*math.sin(a):.1f}' for a in [i*math.pi/8 for i in range(16)]))
+    L.append(P(x, [(40,0),(68,74),(72,74),(46,0)])); L.append(P(x, [(100,0),(72,74),(68,74),(94,0)]))
+    L += [f'M{cx + (r+3)*math.cos(a) - 2.6:.1f},{cy + (r+3)*math.sin(a) - 1.8:.1f} h5.2 v3.6 h-5.2 Z' for a in [i*math.pi/12 for i in range(24)]]
+    # Parliament and the Elizabeth Tower
+    x = 2140
+    L.append(P(x, [(0,0),(0,112),(-2,112),(-2,126),(1,126),(1,116),(12,116),(12,128),(15,128),(15,116),(26,116),(26,126),(29,126),(29,112),(27,112),(27,0)]))
+    L.append(R(x, 27, 0, 250, 46))
+    L += [P(x+k, [(0,46),(0,56),(2,62),(4,56),(4,46)]) for k in range(36, 268, 13)]
+    L.append(P(x+140, [(0,46),(0,70),(4,70),(7,98),(10,70),(14,70),(14,46)]))
+    L.append(P(x+290, [(0,0),(0,150),(-2,150),(-2,172),(0,172),(3,180),(5,180),(5,192),(11,214),(12,214),(12,226),(13,226),(13,214),(14,214),(20,192),(20,180),(22,180),(25,172),(27,172),(27,150),(25,150),(25,0)]))
+    clock = f'<circle cx="{x+302.5}" cy="{H-161}" r="7.5" fill="#E6ECF4"/>'
+    low = [(60, 420), (1770, 1960)]
+    back = generic(11, 70, 190, 22, 58, ['flat', 'flat', 'step', 'slant', 'plant', 'mast'])
+    mid = generic(23, 34, 78, 30, 84, ['flat', 'flat', 'step', 'plant'], low=low)
+    wins = []
+    front = generic(37, 24, 74, 40, 110, ['flat', 'step', 'terrace', 'terrace', 'plant'], wins=wins)
     w = ''.join(f'<rect class="{"tw" if t else ""}" x="{x}" y="{y}" width="3.2" height="5" style="animation-delay:-{(x*7+y)%9}s"/>' for x, y, t in wins)
     def svg(cls, body):
         return f'<svg class="sl {cls}" viewBox="0 0 {2*T} {H}" focusable="false">{body}<g transform="translate({T} 0)">{body}</g></svg>'
     defs = ('<svg width="0" height="0" style="position:absolute"><defs>'
             '<linearGradient id="kg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D3DCE9"/><stop offset="1" stop-color="#B4C4DB"/></linearGradient>'
-            '<linearGradient id="kg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E86C2"/><stop offset=".55" stop-color="#2B5FA8"/><stop offset="1" stop-color="#17386B"/></linearGradient>'
+            f'<linearGradient id="kg2" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="{H}"><stop offset="0" stop-color="#5E86C2"/><stop offset=".55" stop-color="#2B5FA8"/><stop offset="1" stop-color="#17386B"/></linearGradient>'
             '</defs></svg>')
-    return ('<div class="sky" aria-hidden="true">' + defs + svg('l1', f'<path fill="url(#kg1)" d="{back}"/>') + svg('l2', f'<path fill="url(#kg2)" d="{mid}"/>')
+    midb = (f'<path fill="url(#kg2)" d="{mid}"/><path fill="url(#kg2)" d="{" ".join(L)}"/>'
+            f'<path fill="none" stroke="#3D6DB3" stroke-width="1.6" stroke-linecap="round" d="{" ".join(S)}"/>{clock}')
+    return ('<div class="sky" aria-hidden="true">' + defs + svg('l1', f'<path fill="url(#kg1)" d="{back}"/>') + svg('l2', midb)
             + svg('l3', f'<path fill="#0A1B33" d="{front}"/><g fill="#C9D3E0">{w}</g>') + '</div>')
 herowaves = _silk()
 skyline = _skyline()
 def edge(pos, fill):
-    return ''
+    return '<div class="edge %s" aria-hidden="true">%s</div>' % (pos, strip('e1', WA2 if pos == 'top' else WA3, fill))
 related = ''.join(f'<a href="{u}">{t}</a>' for u, t in rn)
 page = f'''<!doctype html><html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -119,7 +159,7 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/img/hero-commercial-lease-2609.jpg" fetchpriority="high">
-<link rel="stylesheet" href="/css/light.css?v=20261217d"><script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/css/light.css?v=20261217e"><script>document.documentElement.classList.add("js")</script>
 {ld}
 <link rel="icon" href="/logo-favicon.svg" type="image/svg+xml"></head>
 <body class="lt">
@@ -153,7 +193,7 @@ page = f'''<!doctype html><html lang="en-GB"><head>
 </div>
 <p class="trust"><a href="https://uk.trustpilot.com/review/westernlegal.co.uk" target="_blank" rel="noopener">Rated <span role="img" aria-label="5 stars">★★★★★</span> on Trustpilot</a><span>Solicitor of England and Wales, SRA 641612</span></p>
 </div>
-<div class="hart" aria-hidden="true"><img src="/img/hero-commercial-lease-2609.jpg" alt="" fetchpriority="high" width="2816" height="1536"><img src="/img/hero-city.jpg" alt="" loading="lazy" decoding="async"><img src="/img/band-night-offices-windows.jpg" alt="" loading="lazy" decoding="async"></div>
+<div class="hart" aria-hidden="true"><img src="/img/hero-commercial-lease-2609.jpg" alt="" fetchpriority="high" width="2816" height="1536"><img src="/img/hero-city.jpg" alt="" decoding="async"><img src="/img/band-night-offices-windows.jpg" alt="" decoding="async"></div>
 </div>{herowaves}</section>
 
 <section class="sec"><div class="w">

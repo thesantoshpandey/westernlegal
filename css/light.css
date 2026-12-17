@@ -343,8 +343,6 @@ body.lt{margin:0;background:var(--white);color:var(--navy);font-family:Montserra
 .sk.s4{animation:roll 110s linear infinite reverse}
 .silk{animation:breathe 16s ease-in-out infinite alternate}
 @keyframes breathe{from{transform:scaleY(.88)}to{transform:scaleY(1.06)}}
-.sec.silver{padding-top:92px}
-.sec.silver.rv{padding-bottom:92px}
 
 .close{background:linear-gradient(180deg,#FFFFFF 0%,#F1F4F8 40%,#DCE4EF 78%,#CBD7E6 100%)}
 .close .w{padding-bottom:300px}
@@ -360,11 +358,23 @@ body.lt{margin:0;background:var(--white);color:var(--navy);font-family:Montserra
   .hcopy{padding-bottom:96px}
   .silk{height:120px}
   .sk{width:520%}
-  .sec.silver{padding-top:64px}
-  .sec.silver.rv{padding-bottom:64px}
   .close .w{padding-bottom:210px}
   .sky{height:180px}
 }
 @media(prefers-reduced-motion:reduce){
   .silk,.sk,.sl,.sl rect.tw{animation:none !important}
 }
+
+/* 17 Dec, fifth pass: hero photos cross-fade slowly with a steady drift and no wipe; London skyline taller in the middle layer */
+.hart{clip-path:none;animation:none}
+.hart img{animation:kb2 30s linear infinite}
+.hart img:nth-child(1){animation-delay:-3s}
+.hart img:nth-child(2){animation-delay:7s}
+.hart img:nth-child(3){animation-delay:17s}
+@keyframes kb2{0%{opacity:0;transform:scale(1)}10%{opacity:1}33.3%{opacity:1}43.3%{opacity:0;transform:scale(1.055)}100%{opacity:0;transform:scale(1.055)}}
+.sky{height:280px}
+.sl.l2{height:96%;animation-duration:260s}
+.sl.l3{height:62%}
+.close .w{padding-bottom:320px}
+@media(max-width:900px){.sky{height:190px}.close .w{padding-bottom:220px}}
+@media(prefers-reduced-motion:reduce){.hart img{animation:none !important}.hart img:first-child{opacity:1}}
