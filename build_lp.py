@@ -351,13 +351,13 @@ html.vb .lp .qq-fixed{{display:block}}
 </div>
 <div class="qq" id="qq">
 <div class="qq-head">Get your fixed fee in writing</div>
-<div class="qq-sub">Your name and WhatsApp number. The fee and scope come back in writing, usually within the hour.</div>
+<div class="qq-sub">Your name and your WhatsApp or email. The fee and scope come back in writing, usually within the hour.</div>
 {lead_line}{prov}
 <div class="qq-fixed">Fixed fee, quoted in writing within the hour · No VAT</div>
 {wa1}<form class="qqform" id="qqform" novalidate onsubmit="return false" data-mode="short:true" data-endpoint="/api/lead">
 <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 <input type="text" name="name" placeholder="Your name" autocomplete="name" aria-label="Your name">
-<input type="text" name="contact" placeholder="WhatsApp number" autocomplete="tel" inputmode="tel" aria-label="WhatsApp number">
+<input type="text" name="contact" placeholder="WhatsApp or email" aria-label="WhatsApp or email">
 <input type="hidden" name="matter" value="{H.escape(L['matter'])}">
 <input type="hidden" name="short" value="true">
 <button type="submit" class="btn qq-btn">Get my fixed fee quote</button>
