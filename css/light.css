@@ -412,3 +412,14 @@ footer.site h4,.tierlabel,.dmcol b,.readnext .k,select optgroup,.rname,footer.si
 @media(max-width:767px){.consent{bottom:0 !important;max-height:72px !important;overflow:hidden !important;box-shadow:0 -6px 18px rgba(0,0,0,.35)}.consent-in{flex-wrap:nowrap !important;align-items:center;gap:8px !important;padding:7px 8px !important}.consent-copy{min-width:0 !important;flex:1}.consent-copy b,.consent-copy .cc-long{display:none !important}.consent-copy .cc-short{display:block;font-size:11px !important;line-height:1.25 !important;letter-spacing:0;margin:0;color:#FFFFFF}.consent-btns{width:auto !important;flex:none;gap:6px !important}.consent-btns .btn{flex:none !important;width:102px;min-width:0 !important;padding:11px 2px !important;font-size:12px !important;line-height:1;white-space:nowrap;letter-spacing:0}body.consent-open{padding-bottom:72px !important}html.cpending .actionbar,body.consent-open .actionbar{display:none !important}}
 @media(max-width:767px){.consent{max-height:136px !important}.consent-measure{padding:0 8px 7px;font-size:10.5px;line-height:1.3;color:#FFFFFF}body.consent-open{padding-bottom:136px !important}}
 @media(min-width:768px){.consent{bottom:0 !important;max-height:none !important;overflow:visible !important;box-shadow:0 -6px 18px rgba(0,0,0,.35)}body.consent-open .actionbar{display:none !important}.consent-in{max-width:1400px !important;flex-wrap:nowrap !important;align-items:center !important;gap:18px !important;padding:8px 24px !important}.consent-copy{min-width:0 !important}.consent-copy b,.consent-copy .cc-long,.consent-measure{display:none !important}.consent-copy .cc-short{display:block !important;font-size:13px !important;line-height:1.4 !important;max-width:none !important;margin:0;color:var(--slate)}.consent-copy .cc-opt{display:inline}.consent-btns{gap:10px !important}.consent-btns .btn{padding:9px 18px !important;font-size:13.5px !important;min-width:0 !important;white-space:nowrap}.consent:not(.top) .consent-in{padding-right:104px !important}.consent.top{position:static;transform:none !important;transition:none;border-top:0;border-bottom:2px solid var(--gold);box-shadow:none}}
+
+/* rollout to every service page: provider line under the form, long text behind one click */
+.qq .micro.prov{font-weight:400;font-size:12.5px;line-height:1.55;margin-top:10px;max-width:60ch}
+.fold-b.about{font-size:15px;line-height:1.65}
+.fold-b.about h3{font-size:19px;font-weight:500;margin:26px 0 8px}
+.fold-b.about h4{font-size:15.5px;font-weight:600;margin:18px 0 4px}
+.fold-b.about p{margin:0 0 12px}
+.fold-b.about ul,.fold-b.about ol{margin:0 0 12px;padding-left:20px}
+.fold-b.about table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 14px}
+.fold-b.about td,.fold-b.about th{border-top:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+.fold-b.about a{color:var(--navy)}
