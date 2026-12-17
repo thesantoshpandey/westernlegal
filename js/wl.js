@@ -481,5 +481,5 @@
   try{ if(location.hash){var el=d.getElementById(location.hash.slice(1)); if(el&&el.closest('.mfold')) open();} }catch(x){}
 })();
 
-/* 16 Dec 2026: quote button version (xmas_red until 27 Dec 2026 00:00 UK, then gold) and the Santa hat */
-(function(){var de=document.documentElement,v=de.getAttribute('data-qqv');if(!v){v=Date.now()<Date.UTC(2026,11,27)?'xmas_red':'gold';de.setAttribute('data-qqv',v);}if(v!=='xmas_red')return;var s='<svg class="qq-hat" viewBox="0 0 40 34" aria-hidden="true" focusable="false"><path d="M6 25C8 12 18 3 31 6C27 9 28 16 30 25Z" fill="#D4122F" stroke="#8E0A1F" stroke-width="1"/><circle cx="33" cy="7" r="4.6" fill="#FFFFFF" stroke="#C9CFD8" stroke-width=".8"/><rect x="3" y="22" width="30" height="8.5" rx="4.2" fill="#FFFFFF" stroke="#C9CFD8" stroke-width=".8"/></svg>';function put(){[].forEach.call(document.querySelectorAll('button.qq-btn'),function(b){if(!b.querySelector('.qq-hat'))b.insertAdjacentHTML('afterbegin',s);});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',put);else put();})();
+/* 16 Dec 2026: quote button version (xmas_red until 27 Dec 2026 00:00 UK, then gold). Santa hat removed 17 Dec 2026. */
+(function(){var de=document.documentElement;if(!de.getAttribute('data-qqv'))de.setAttribute('data-qqv',Date.now()<Date.UTC(2026,11,27)?'xmas_red':'gold');})();

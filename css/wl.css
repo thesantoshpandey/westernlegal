@@ -1686,10 +1686,7 @@ html[data-qqv=xmas_red] body .qq-btn.qq-btn.qq-btn:hover,html[data-qqv=xmas_red]
 html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn,html[data-qqv=gold] body #qq .qq-btn.qq-btn.qq-btn{background:#E8B54A !important;background-image:none !important;border-color:#E8B54A !important;color:#0A1830 !important;font-weight:600 !important;box-shadow:none !important}
 html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn *{color:#0A1830 !important}
 html[data-qqv=gold] body .qq-btn.qq-btn.qq-btn:hover,html[data-qqv=gold] body #qq .qq-btn.qq-btn.qq-btn:hover{background:#F0C469 !important;background-image:none !important;border-color:#F0C469 !important}
-.qq-btn .qq-hat{position:absolute;left:-10px;top:-16px;width:34px;height:29px;pointer-events:none;transform:rotate(-16deg);transform-origin:50% 100%}
-html[data-qqv=gold] .qq-btn .qq-hat{display:none}
-@media(max-width:900px){.qq-btn .qq-hat{left:-7px;top:-12px;width:26px;height:22px}}
-
+html[data-qqv=gold] @media(max-width:900px){
 /* ---------- 16 Dec 2026: desktop ad landing pages carry the page photograph large, behind the whole first screen, like the service pages ---------- */
 @media(min-width:901px){
   body.lp section.hero:has(.lp-art){position:relative;isolation:isolate;overflow:hidden;border-bottom:0}
@@ -1699,3 +1696,5 @@ html[data-qqv=gold] .qq-btn .qq-hat{display:none}
     background:linear-gradient(90deg,rgba(10,27,51,.92) 0,rgba(10,27,51,.80) 42%,rgba(10,27,51,.40) 76%,rgba(10,27,51,.28) 100%),linear-gradient(180deg,rgba(10,27,51,.55) 0,rgba(10,27,51,0) 22%,rgba(10,27,51,0) 70%,#0A1B33 100%)}
   body.lp section.hero:has(.lp-art) #qq{background:rgba(10,27,51,.90);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 }
+
+.qq-hat{display:none !important}
