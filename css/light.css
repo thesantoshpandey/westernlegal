@@ -433,3 +433,8 @@ footer.site h4,.tierlabel,.dmcol b,.readnext .k,select optgroup,.rname,footer.si
 .arealist li a:hover{text-decoration:underline}
 .arealist li span{text-align:right;font-size:13px;white-space:nowrap}
 @media(max-width:560px){.arealist li{flex-direction:column;gap:2px}.arealist li span{text-align:left;white-space:normal}}
+
+/* ad landing pages: legal line in the footer */
+.lf .fsm.legal-line{font-size:13px;line-height:1.6;max-width:80ch}
+.lf .fsm.legal-line a{color:inherit}
+@media(max-width:900px){body.adp .hart{display:none}body.adp .hero{padding-top:8px}}
