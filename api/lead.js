@@ -57,7 +57,7 @@ module.exports = async (req, res) => {
     const byDate = byIso ? new Date(byIso + 'T12:00:00Z') : null;
     const by = byDate && !isNaN(byDate) ? byDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
     const hasByTag = (has ? ' [HAS: ' + has + ']' : '') + (by ? ' [BY: ' + by + ']' : '');
-    const adSourced = d.msclkid ? ' [BING CLICK]' : ((d.gclid || d.gbraid || d.wbraid) ? ' [AD CLICK]' : '');
+    const adSourced = d.msclkid ? ' [BING CLICK]' : ((d.gclid || d.gbraid || d.wbraid) ? ' [AD CLICK]' : (String(d.utm_source || '').trim().toLowerCase() === 'google_ai' ? ' [GOOGLE AI]' : ''));
     const clean = v => String(v || '').replace(/[\r\n]/g, ' ').trim().slice(0, 80);
     const adTags = (d.utm_term ? ' [term: ' + clean(d.utm_term) + ']' : '') + (d.utm_campaign ? ' [campaign: ' + clean(d.utm_campaign) + ']' : '');
     // Where replies go. With an email, Reply-To is the client so "Reply" in Gmail reaches them (leads@ is not a mailbox).
