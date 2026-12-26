@@ -1,5 +1,5 @@
 # Western Legal master price list
-Generated 2026-12-20 from the live schedules. 435 rows across 71 pages. No VAT. If a figure is not here it is not a Western Legal price.
+Generated 2026-12-26 from the live schedules. 434 rows across 71 pages. No VAT. If a figure is not here it is not a Western Legal price.
 
 
 ## محامٍ في إنجلترا وويلز لعملاء الخليج  (/ar)
@@ -532,7 +532,6 @@ Generated 2026-12-20 from the live schedules. 435 rows across 71 pages. No VAT. 
 - UK distribution / reseller agreement | from £995 | Your route-to-market contract drafted under English law with enforcement in mind.
 
 ## UKIPO Tribunal Solicitor  (/ukipo-tribunal)
-- Free matter review | £0 | Your dispute assessed within 24 hours with a written view on prospects and the right procedure.
 - Opposition, defending or filing | from £1,200 | TM8 or TM7, evidence rounds and submissions through to decision.
 - Invalidation or revocation action | from £1,200 | Attack or defend a registration: non-use, bad faith, earlier rights.
 - Evidence of use bundle | from £750 | Witness statement and exhibits assembled to Tribunal standard, the stage where these cases are won and lost.
