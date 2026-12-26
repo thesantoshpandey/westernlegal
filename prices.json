@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-26",
  "source": "https://westernlegal.co.uk schedules",
  "rules": [
   "Quote only what appears here, at the fee shown. 'from' means the base tier; anything beyond the stated scope is quoted in writing before work.",
@@ -7,7 +7,7 @@
   "Instant pay exists for UK trade mark filing only (one, two or three classes). Everything else is quote first.",
   "If a figure is not in this file it is not a Western Legal price."
  ],
- "count": 435,
+ "count": 434,
  "rows": [
   {
    "page": "/ar",
@@ -2885,13 +2885,6 @@
    "product": "UK distribution / reseller agreement",
    "scope": "Your route-to-market contract drafted under English law with enforcement in mind.",
    "fee": "from £995"
-  },
-  {
-   "page": "/ukipo-tribunal",
-   "page_title": "UKIPO Tribunal Solicitor",
-   "product": "Free matter review",
-   "scope": "Your dispute assessed within 24 hours with a written view on prospects and the right procedure.",
-   "fee": "£0"
   },
   {
    "page": "/ukipo-tribunal",
